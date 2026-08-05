@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/*
+!backups/.gitkeep
+
+# Raw payload archives
+raw_payloads/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE/editor local settings
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Local Docker overrides
+compose.override.yml

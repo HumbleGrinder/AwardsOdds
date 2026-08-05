@@ -1,0 +1,5 @@
+﻿# Docker Compose services are added by build phase.
+# Phase 2: PostgreSQL
+# Later phases: API and scraper application containers
+
+services: {}

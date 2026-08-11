@@ -113,3 +113,28 @@ def upsert_odds(db, payload):
         "american_odds": payload.american_odds,
         "status": "ok",
     }
+
+
+def bulk_create_nominees(db, payload):
+    rows = [
+        {
+            "category_id": payload.category_id,
+            "slug": item.slug,
+            "name": item.name,
+            "display_order": item.display_order,
+        }
+        for item in payload.nominees
+    ]
+
+    stmt = insert(Nominee).values(rows)
+    stmt = stmt.on_conflict_do_nothing(
+        index_elements=["category_id", "slug"]
+    )
+
+    result = db.execute(stmt)
+    db.commit()
+
+    return {
+        "inserted": result.rowcount or 0,
+        "category_id": payload.category_id,
+    }

@@ -52,3 +52,8 @@ def post_nominee(payload: schemas.NomineeCreate, db: Session = Depends(get_db)):
 @app.post("/admin/odds/upsert", response_model=schemas.OddsUpsertOut)
 def post_odds(payload: schemas.OddsUpsert, db: Session = Depends(get_db)):
     return crud.upsert_odds(db, payload)
+
+
+@app.post("/admin/nominees/bulk", response_model=schemas.NomineeBulkOut)
+def post_nominees_bulk(payload: schemas.NomineeBulkCreate, db: Session = Depends(get_db)):
+    return crud.bulk_create_nominees(db, payload)

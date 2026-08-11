@@ -78,3 +78,18 @@ class OddsRowOut(BaseModel):
     source: str
     american_odds: int
     scraped_at: datetime
+
+class NomineeBulkItem(BaseModel):
+    slug: str
+    name: str
+    display_order: int = 0
+
+
+class NomineeBulkCreate(BaseModel):
+    category_id: int
+    nominees: list[NomineeBulkItem]
+
+
+class NomineeBulkOut(BaseModel):
+    inserted: int
+    category_id: int

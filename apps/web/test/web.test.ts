@@ -112,4 +112,25 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
     expect(pctHtml).toContain("—");
     expect(amHtml).toContain("—");
   });
+
+  it("injects show-specific OpenGraph metadata safely into emitted route HTML", async () => {
+    const { buildShowBoardSeo, injectRouteSeoIntoHtml } = await import("../src/lib/seo.js");
+    const baseHtml = fs.readFileSync(path.resolve(__dirname, "../index.html"), "utf8");
+    const boardRaw = JSON.parse(
+      fs.readFileSync(
+        path.resolve(__dirname, "../public/data/oscars/board.json"),
+        "utf8"
+      )
+    );
+    const board = BoardSnapshotSchema.parse(boardRaw);
+
+    const seo = buildShowBoardSeo("oscars", board, null, false);
+    const injected = injectRouteSeoIntoHtml(baseHtml, seo);
+
+    expect(injected).toContain("<title>99th Oscars Odds · awardsodds.com</title>");
+    expect(injected).toContain('property="og:title" content="🏆 99th Oscars — Market vs Sportsbook Odds"');
+    expect(injected).toContain("Best Picture: The Odyssey 35%");
+    expect(injected).toContain("Top outlier: Dune: Part Three +350 @ FanDuel (7.1% off poly)");
+    expect(injected).toContain('property="og:url" content="https://awardsodds.com/oscars"');
+  });
 });

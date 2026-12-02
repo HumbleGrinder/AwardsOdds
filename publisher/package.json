@@ -8,6 +8,7 @@
     "db:seed": "tsx src/seed.ts",
     "db:import-override": "tsx src/import-override.ts",
     "publish:data": "tsx src/publish.ts",
+    "pi:sync": "tsx src/pi-sync.ts",
     "map:list": "tsx src/map-cli.ts list",
     "map:link": "tsx src/map-cli.ts link",
     "test": "vitest run",

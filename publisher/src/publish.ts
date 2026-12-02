@@ -428,7 +428,7 @@ export function writeCompiledSnapshotsToDisk(
   }
 }
 
-async function fetchRawShowsFromPostgres(): Promise<RawShowDataInput[]> {
+export async function fetchRawShowsFromPostgres(): Promise<RawShowDataInput[]> {
   const sql = createDbClient();
   try {
     const shows = await sql<

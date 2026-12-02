@@ -1,0 +1,93 @@
+import type { BoardSnapshot, ShowSummary } from "@awardsodds/shared";
+import { esc } from "./escape.js";
+
+export interface RouteSeoMeta {
+  title: string;
+  ogTitle: string;
+  description: string;
+  url: string;
+}
+
+export function buildShowBoardSeo(
+  slug: string,
+  board: BoardSnapshot | null,
+  summary: ShowSummary | null,
+  isTable: boolean = false
+): RouteSeoMeta {
+  const showName = board?.showName ?? summary?.name ?? slug;
+  const baseUrl = `https://awardsodds.com/${encodeURIComponent(slug)}`;
+
+  if (isTable) {
+    const catCount = board?.categories.length ?? summary?.categoryCount ?? 8;
+    return {
+      title: `${showName} · Full Book Matrix · awardsodds.com`,
+      ogTitle: `${showName} — Full Sportsbook & Market Matrix`,
+      description: `Side-by-side Polymarket, Kalshi, FanDuel & DraftKings odds across ${catCount} film categories.`,
+      url: `${baseUrl}/table`,
+    };
+  }
+
+  if (!board) {
+    return {
+      title: `${showName} Odds · awardsodds.com`,
+      ogTitle: `${showName} — Live Market vs Sportsbook Odds`,
+      description:
+        summary?.subtitle ||
+        "Real-money prediction markets vs sportsbooks. Film categories only.",
+      url: baseUrl,
+    };
+  }
+
+  const bestPic =
+    board.categories.find((c) => c.slug === "best-picture") ?? board.categories[0];
+  const leader = bestPic?.contenders[0];
+  const topOutlier = board.outliers[0];
+
+  const parts: string[] = [];
+  if (bestPic && leader) {
+    parts.push(`${bestPic.name}: ${leader.name} ${Math.round(leader.pct)}%`);
+  }
+  if (topOutlier) {
+    parts.push(
+      `Top outlier: ${topOutlier.name} ${topOutlier.odds} @ ${topOutlier.book} (${topOutlier.off.toFixed(1)}% off poly)`
+    );
+  }
+  parts.push(`${board.categories.length} film categories tracked.`);
+
+  return {
+    title: `${showName} Odds · awardsodds.com`,
+    ogTitle: `🏆 ${showName} — Market vs Sportsbook Odds`,
+    description: parts.join(" · "),
+    url: baseUrl,
+  };
+}
+
+/**
+ * Safely injects escaped <title>, <meta name="description">, and OpenGraph tags
+ * into static route HTML using function replacers (preventing `$` replacement bugs).
+ */
+export function injectRouteSeoIntoHtml(baseHtml: string, meta: RouteSeoMeta): string {
+  const safeTitle = esc(meta.title);
+  const safeOgTitle = esc(meta.ogTitle);
+  const safeDesc = esc(meta.description);
+  const safeUrl = esc(meta.url);
+
+  return baseHtml
+    .replace(/<title>[\s\S]*?<\/title>/i, () => `<title>${safeTitle}</title>`)
+    .replace(
+      /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
+      () => `<meta name="description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i,
+      () => `<meta property="og:title" content="${safeOgTitle}" />`
+    )
+    .replace(
+      /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i,
+      () => `<meta property="og:description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i,
+      () => `<meta property="og:url" content="${safeUrl}" />`
+    );
+}

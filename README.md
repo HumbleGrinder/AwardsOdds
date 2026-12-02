@@ -69,9 +69,34 @@ pnpm publish:data
 pnpm --filter @awardsodds/publisher publish:data -- --from-overrides
 ```
 
+## Raspberry Pi Local PostgreSQL & Delta-Gated Sync (`pnpm pi:sync`)
+
+No cloud Postgres (Neon/Supabase) or inbound Tailscale exposure to GitHub Actions is needed when running PostgreSQL directly on your Raspberry Pi:
+
+1. **Start local Postgres on the Pi** (`127.0.0.1:5432`):
+   ```bash
+   cp .env.example .env
+   docker compose up -d
+   pnpm db:migrate
+   pnpm db:seed
+   ```
+2. **Run R&D bots against local Pi Postgres** (`DATABASE_URL=postgresql://awardsodds:awardsodds@localhost:5432/awardsodds`), writing into `market_snapshots` and `sportsbook_quotes`.
+3. **Run delta-gated sync after each bot poll:**
+   ```bash
+   # On 2027 (pre-launch testing):
+   pnpm pi:sync -- --push
+
+   # On main (post-cutover production):
+   ALLOW_MAIN_PUSH=1 pnpm pi:sync -- --push
+   ```
+   `pi:sync` compares the newly compiled snapshot against `apps/web/public/data/` and **only commits/pushes (triggering GitHub Pages deploy)** when at least one condition holds:
+   - Any contender's market probability moved `>= 1.0%` (`--min-delta 1.0`), **or**
+   - Any sportsbook quote (`book:odds`) changed (e.g. daily Ontario FD/DK scrape), **or**
+   - Show/category/contender roster changed, **or**
+   - Snapshot age reached `>= 6h` (`--max-age-hours 6` heartbeat so the site's `⟳ updated` pill stays fresh).
+
 ## Production Cutover Checklist (`2027` → `main`)
 
-1. Set `DATABASE_URL` repository secret in GitHub Settings → Secrets and variables → Actions (optional if committing precompiled `apps/web/public/data/`).
-2. In GitHub Settings → Pages, switch **Build and deployment → Source** to **GitHub Actions**.
-3. Tag or branch current `main` as `legacy-2026` for archival backup.
-4. Merge/fast-forward `2027` into `main` — `deploy.yml` will test, build clean route HTMLs + `CNAME`, and publish live to `https://awardsodds.com`.
+1. In GitHub Settings → Pages, switch **Build and deployment → Source** to **GitHub Actions**.
+2. Tag or branch current `main` as `legacy-2026` for archival backup.
+3. Merge/fast-forward `2027` into `main` — `deploy.yml` will test, build clean route HTMLs with per-show Discord OpenGraph embeds + `CNAME`, and publish live to `https://awardsodds.com`.

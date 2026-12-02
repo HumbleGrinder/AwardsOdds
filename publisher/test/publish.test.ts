@@ -77,3 +77,83 @@ describe("publish.ts static snapshot compiler", () => {
     expect(compiled.boards["bafta"]).toBeUndefined();
   });
 });
+
+import { evaluatePublishGate } from "../src/pi-sync.js";
+
+describe("pi-sync delta gate (workflow_dispatch / git push gating)", () => {
+  const refDate = new Date("2026-12-01T18:00:00Z");
+  const ccRaw = OverrideShowSchema.parse(
+    JSON.parse(
+      fs.readFileSync(path.join(REPO_ROOT, "publisher/overrides/critics-choice.json"), "utf8")
+    )
+  );
+  const baseCompiled = compileAllSnapshots(overridesToRawInputs([ccRaw], refDate), refDate);
+
+  it("skips publish when max Δprob < 1.0%, zero book changes, and snapshot age < 6h", () => {
+    const slightlyMoved = structuredClone(ccRaw);
+    slightlyMoved.categories[0]!.contenders[0]!.polyPct = 39.8; // +0.4% (< 1.0% threshold)
+    const nextDate = new Date("2026-12-01T20:00:00Z"); // 2h later (< 6h heartbeat)
+    const nextCompiled = compileAllSnapshots(
+      overridesToRawInputs([slightlyMoved], nextDate),
+      nextDate
+    );
+
+    const decision = evaluatePublishGate(baseCompiled.boards, nextCompiled.boards, {
+      minProbDelta: 1.0,
+      maxAgeHours: 6.0,
+      nowMs: nextDate.getTime(),
+    });
+    expect(decision.shouldPublish).toBe(false);
+    expect(decision.maxProbDelta).toBeCloseTo(0.4, 2);
+    expect(decision.bookChanges).toBe(0);
+  });
+
+  it("triggers publish immediately when any contender moves >= 1.0%", () => {
+    const moved = structuredClone(ccRaw);
+    moved.categories[0]!.contenders[0]!.polyPct = 41.0; // +1.6% (>= 1.0%)
+    const nextDate = new Date("2026-12-01T19:00:00Z");
+    const nextCompiled = compileAllSnapshots(overridesToRawInputs([moved], nextDate), nextDate);
+
+    const decision = evaluatePublishGate(baseCompiled.boards, nextCompiled.boards, {
+      minProbDelta: 1.0,
+      maxAgeHours: 6.0,
+      nowMs: nextDate.getTime(),
+    });
+    expect(decision.shouldPublish).toBe(true);
+    expect(decision.maxProbDelta).toBeCloseTo(1.6, 2);
+  });
+
+  it("triggers publish immediately when any sportsbook quote changes even if poly is flat", () => {
+    const bookUpdated = structuredClone(ccRaw);
+    bookUpdated.categories[0]!.contenders[0]!.books[0]!.oddsAmerican = 215; // FD +205 -> +215
+    const nextDate = new Date("2026-12-01T18:30:00Z");
+    const nextCompiled = compileAllSnapshots(
+      overridesToRawInputs([bookUpdated], nextDate),
+      nextDate
+    );
+
+    const decision = evaluatePublishGate(baseCompiled.boards, nextCompiled.boards, {
+      minProbDelta: 1.0,
+      maxAgeHours: 6.0,
+      nowMs: nextDate.getTime(),
+    });
+    expect(decision.shouldPublish).toBe(true);
+    expect(decision.bookChanges).toBe(1);
+  });
+
+  it("triggers heartbeat publish when snapshot age >= maxAgeHours (6h) even on flat days", () => {
+    const sevenHoursLater = new Date("2026-12-02T01:00:00Z");
+    const nextCompiled = compileAllSnapshots(
+      overridesToRawInputs([ccRaw], sevenHoursLater),
+      sevenHoursLater
+    );
+
+    const decision = evaluatePublishGate(baseCompiled.boards, nextCompiled.boards, {
+      minProbDelta: 1.0,
+      maxAgeHours: 6.0,
+      nowMs: sevenHoursLater.getTime(),
+    });
+    expect(decision.shouldPublish).toBe(true);
+    expect(decision.oldestAgeHours).toBeCloseTo(7.0, 1);
+  });
+});

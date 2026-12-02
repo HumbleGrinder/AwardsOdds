@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
+import type { BoardSnapshot, ShowSummary, ShowsIndex } from "@awardsodds/shared";
+import { buildShowBoardSeo, injectRouteSeoIntoHtml } from "./src/lib/seo.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -14,18 +16,21 @@ function githubPagesCleanRoutesPlugin(): Plugin {
       const indexHtmlPath = path.join(distDir, "index.html");
       if (!fs.existsSync(indexHtmlPath)) return;
 
-      const html = fs.readFileSync(indexHtmlPath, "utf8");
+      const baseHtml = fs.readFileSync(indexHtmlPath, "utf8");
+      const dataDir = path.resolve(__dirname, "public/data");
 
-      // Collect core slugs + any additional slugs present in public/data/shows.json
       const slugs = new Set<string>(["critics-choice", "oscars"]);
-      const showsJsonPath = path.resolve(__dirname, "public/data/shows.json");
+      const summaryBySlug = new Map<string, ShowSummary>();
+
+      const showsJsonPath = path.join(dataDir, "shows.json");
       if (fs.existsSync(showsJsonPath)) {
         try {
-          const parsed = JSON.parse(fs.readFileSync(showsJsonPath, "utf8")) as {
-            shows?: Array<{ slug?: string }>;
-          };
+          const parsed = JSON.parse(fs.readFileSync(showsJsonPath, "utf8")) as ShowsIndex;
           for (const show of parsed.shows ?? []) {
-            if (show.slug) slugs.add(show.slug);
+            if (show.slug) {
+              slugs.add(show.slug);
+              summaryBySlug.set(show.slug, show);
+            }
           }
         } catch {
           // Keep default slugs if shows.json cannot be parsed
@@ -33,16 +38,36 @@ function githubPagesCleanRoutesPlugin(): Plugin {
       }
 
       for (const slug of slugs) {
+        let board: BoardSnapshot | null = null;
+        const boardPath = path.join(dataDir, slug, "board.json");
+        if (fs.existsSync(boardPath)) {
+          try {
+            board = JSON.parse(fs.readFileSync(boardPath, "utf8")) as BoardSnapshot;
+          } catch {
+            board = null;
+          }
+        }
+
+        const summary = summaryBySlug.get(slug) ?? null;
+        const boardHtml = injectRouteSeoIntoHtml(
+          baseHtml,
+          buildShowBoardSeo(slug, board, summary, false)
+        );
+        const tableHtml = injectRouteSeoIntoHtml(
+          baseHtml,
+          buildShowBoardSeo(slug, board, summary, true)
+        );
+
         const showRouteDir = path.join(distDir, slug);
         const tableRouteDir = path.join(distDir, slug, "table");
         fs.mkdirSync(showRouteDir, { recursive: true });
         fs.mkdirSync(tableRouteDir, { recursive: true });
-        fs.writeFileSync(path.join(showRouteDir, "index.html"), html, "utf8");
-        fs.writeFileSync(path.join(tableRouteDir, "index.html"), html, "utf8");
+        fs.writeFileSync(path.join(showRouteDir, "index.html"), boardHtml, "utf8");
+        fs.writeFileSync(path.join(tableRouteDir, "index.html"), tableHtml, "utf8");
       }
 
       // Emit 404.html SPA fallback for future shows added dynamically
-      fs.writeFileSync(path.join(distDir, "404.html"), html, "utf8");
+      fs.writeFileSync(path.join(distDir, "404.html"), baseHtml, "utf8");
     },
   };
 }

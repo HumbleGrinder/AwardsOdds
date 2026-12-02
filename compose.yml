@@ -1,5 +1,16 @@
-﻿# Docker Compose services are added by build phase.
-# Phase 2: PostgreSQL
-# Later phases: API and scraper application containers
-
-services: {}
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: awardsodds-pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: awardsodds
+      POSTGRES_PASSWORD: awardsodds
+      POSTGRES_DB: awardsodds
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U awardsodds -d awardsodds"]
+      interval: 3s
+      timeout: 3s
+      retries: 10

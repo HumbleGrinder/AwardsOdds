@@ -1,0 +1,48 @@
+{
+  "version": "5.2",
+  "generatedAt": "2026-12-02T02:52:07.173Z",
+  "shows": [
+    {
+      "slug": "critics-choice",
+      "name": "32nd Critics Choice Awards",
+      "shortName": "Critics Choice",
+      "subtitle": "film categories only · pundit bellwether",
+      "ceremonyDate": "2027-01-10",
+      "status": "live",
+      "categoryCount": 8,
+      "generatedAt": "2026-12-02T02:52:07.167Z",
+      "headline": {
+        "category": "Best Picture",
+        "leader": "The Odyssey",
+        "pct": 39
+      },
+      "topOutlier": {
+        "name": "The Odyssey",
+        "book": "FanDuel",
+        "odds": "+205",
+        "off": 6.6
+      }
+    },
+    {
+      "slug": "oscars",
+      "name": "99th Oscars",
+      "shortName": "Oscars",
+      "subtitle": "film categories only · 99th academy awards",
+      "ceremonyDate": "2027-03-14",
+      "status": "live",
+      "categoryCount": 8,
+      "generatedAt": "2026-12-02T02:52:07.167Z",
+      "headline": {
+        "category": "Best Picture",
+        "leader": "The Odyssey",
+        "pct": 35
+      },
+      "topOutlier": {
+        "name": "Dune: Part Three",
+        "book": "FanDuel",
+        "odds": "+350",
+        "off": 7.1
+      }
+    }
+  ]
+}

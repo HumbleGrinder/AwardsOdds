@@ -1,0 +1,989 @@
+{
+  "slug": "critics-choice",
+  "name": "32nd Critics Choice Awards",
+  "shortName": "Critics Choice",
+  "subtitle": "film categories only · pundit bellwether",
+  "ceremonyDate": "2027-01-10",
+  "status": "live",
+  "sortOrder": 10,
+  "staleAfterHours": 30,
+  "catalysts": [
+    { "eventDate": "2026-10-18", "label": "Fest Buzz · Oct 18", "shortLabel": "Fest" },
+    { "eventDate": "2026-11-12", "label": "Screeners · Nov 12", "shortLabel": "Scr" },
+    { "eventDate": "2026-11-28", "label": "NYFCC · Nov 28", "shortLabel": "NYFCC" },
+    { "eventDate": "2026-12-11", "label": "CC Noms · Dec 11", "shortLabel": "Noms" }
+  ],
+  "categories": [
+    {
+      "slug": "best-picture",
+      "name": "Best Picture",
+      "shortName": "Best Picture",
+      "subtitle": "the big one",
+      "sortOrder": 10,
+      "isPersonCat": false,
+      "contenders": [
+        {
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "filmSub": "Christopher Nolan · Universal",
+          "polyPct": 39.4,
+          "polyPrev24hPct": 36.2,
+          "kalshiPct": 38.0,
+          "polyHistory": [
+            ["2026-10-05", 29.0],
+            ["2026-10-20", 31.5],
+            ["2026-11-05", 33.0],
+            ["2026-11-15", 34.8],
+            ["2026-11-25", 35.9],
+            ["2026-11-29", 36.2]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 28.0],
+            ["2026-10-20", 30.0],
+            ["2026-11-05", 32.0],
+            ["2026-11-15", 34.0],
+            ["2026-11-25", 35.0],
+            ["2026-11-29", 36.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 205 },
+            { "book": "DraftKings", "oddsAmerican": 180 },
+            { "book": "BetMGM", "oddsAmerican": 165 },
+            { "book": "theScore", "oddsAmerican": 175 },
+            { "book": "BetOnline", "oddsAmerican": 170 }
+          ]
+        },
+        {
+          "slug": "wild-horse-nine",
+          "name": "Wild Horse Nine",
+          "filmSub": "Martin McDonagh · Searchlight",
+          "polyPct": 22.8,
+          "polyPrev24hPct": 21.1,
+          "kalshiPct": 22.0,
+          "polyHistory": [
+            ["2026-10-05", 18.0],
+            ["2026-10-20", 19.5],
+            ["2026-11-05", 20.0],
+            ["2026-11-15", 20.4],
+            ["2026-11-25", 20.8],
+            ["2026-11-29", 21.1]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 17.0],
+            ["2026-10-20", 18.5],
+            ["2026-11-05", 19.5],
+            ["2026-11-15", 20.0],
+            ["2026-11-25", 20.5],
+            ["2026-11-29", 21.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 360 },
+            { "book": "FanDuel", "oddsAmerican": 340 },
+            { "book": "BetMGM", "oddsAmerican": 325 },
+            { "book": "theScore", "oddsAmerican": 330 }
+          ]
+        },
+        {
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "filmSub": "Denis Villeneuve · Warner Bros.",
+          "polyPct": 16.5,
+          "polyPrev24hPct": 18.9,
+          "kalshiPct": 17.0,
+          "polyHistory": [
+            ["2026-10-05", 24.0],
+            ["2026-10-20", 22.0],
+            ["2026-11-05", 20.5],
+            ["2026-11-15", 19.8],
+            ["2026-11-25", 19.2],
+            ["2026-11-29", 18.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 23.0],
+            ["2026-10-20", 21.5],
+            ["2026-11-05", 20.0],
+            ["2026-11-15", 19.0],
+            ["2026-11-25", 18.5],
+            ["2026-11-29", 18.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 450 },
+            { "book": "DraftKings", "oddsAmerican": 425 },
+            { "book": "BetOnline", "oddsAmerican": 400 }
+          ]
+        },
+        {
+          "slug": "disclosure-day",
+          "name": "Disclosure Day",
+          "filmSub": "Steven Spielberg · Universal",
+          "polyPct": 10.2,
+          "polyPrev24hPct": 10.6,
+          "kalshiPct": 10.0,
+          "polyHistory": [
+            ["2026-10-05", 12.0],
+            ["2026-10-20", 11.5],
+            ["2026-11-05", 11.0],
+            ["2026-11-15", 10.8],
+            ["2026-11-25", 10.7],
+            ["2026-11-29", 10.6]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 11.5],
+            ["2026-10-20", 11.0],
+            ["2026-11-05", 10.5],
+            ["2026-11-15", 10.5],
+            ["2026-11-25", 10.0],
+            ["2026-11-29", 10.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 850 },
+            { "book": "FanDuel", "oddsAmerican": 800 },
+            { "book": "BetMGM", "oddsAmerican": 750 }
+          ]
+        },
+        {
+          "slug": "digger",
+          "name": "Digger",
+          "filmSub": "Alejandro G. Iñárritu · Warner Bros.",
+          "polyPct": 6.8,
+          "polyPrev24hPct": 8.4,
+          "kalshiPct": 7.0,
+          "polyHistory": [
+            ["2026-10-05", 11.0],
+            ["2026-10-20", 10.5],
+            ["2026-11-05", 9.8],
+            ["2026-11-15", 9.1],
+            ["2026-11-25", 8.6],
+            ["2026-11-29", 8.4]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 10.5],
+            ["2026-10-20", 10.0],
+            ["2026-11-05", 9.5],
+            ["2026-11-15", 9.0],
+            ["2026-11-25", 8.0],
+            ["2026-11-29", 7.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 1200 },
+            { "book": "DraftKings", "oddsAmerican": 1100 }
+          ]
+        },
+        {
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "filmSub": "Phil Lord & Christopher Miller · Amazon MGM",
+          "polyPct": 4.3,
+          "polyPrev24hPct": 4.0,
+          "kalshiPct": 4.0,
+          "polyHistory": [
+            ["2026-10-05", 3.5],
+            ["2026-10-20", 3.8],
+            ["2026-11-05", 3.9],
+            ["2026-11-15", 4.0],
+            ["2026-11-25", 4.0],
+            ["2026-11-29", 4.0]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 3.5],
+            ["2026-11-05", 4.0],
+            ["2026-11-29", 4.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 2000 },
+            { "book": "FanDuel", "oddsAmerican": 1800 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-director",
+      "name": "Best Director",
+      "shortName": "Best Director",
+      "subtitle": "behind the camera · auteur race",
+      "sortOrder": 20,
+      "isPersonCat": true,
+      "contenders": [
+        {
+          "slug": "christopher-nolan",
+          "name": "Christopher Nolan",
+          "filmSub": "The Odyssey",
+          "polyPct": 46.2,
+          "polyPrev24hPct": 43.8,
+          "kalshiPct": 45.0,
+          "polyHistory": [
+            ["2026-10-05", 36.0],
+            ["2026-10-20", 39.0],
+            ["2026-11-05", 41.0],
+            ["2026-11-15", 42.5],
+            ["2026-11-29", 43.8]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 35.0],
+            ["2026-10-20", 38.0],
+            ["2026-11-05", 40.0],
+            ["2026-11-15", 42.0],
+            ["2026-11-29", 43.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 145 },
+            { "book": "DraftKings", "oddsAmerican": 130 },
+            { "book": "BetMGM", "oddsAmerican": 120 },
+            { "book": "theScore", "oddsAmerican": 125 }
+          ]
+        },
+        {
+          "slug": "martin-mcdonagh",
+          "name": "Martin McDonagh",
+          "filmSub": "Wild Horse Nine",
+          "polyPct": 21.5,
+          "polyPrev24hPct": 20.3,
+          "kalshiPct": 21.0,
+          "polyHistory": [
+            ["2026-10-05", 17.0],
+            ["2026-10-20", 18.0],
+            ["2026-11-05", 19.0],
+            ["2026-11-15", 19.8],
+            ["2026-11-29", 20.3]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 16.5],
+            ["2026-11-05", 18.5],
+            ["2026-11-29", 20.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 380 },
+            { "book": "FanDuel", "oddsAmerican": 350 },
+            { "book": "BetOnline", "oddsAmerican": 330 }
+          ]
+        },
+        {
+          "slug": "denis-villeneuve",
+          "name": "Denis Villeneuve",
+          "filmSub": "Dune: Part Three",
+          "polyPct": 16.0,
+          "polyPrev24hPct": 17.4,
+          "kalshiPct": 16.0,
+          "polyHistory": [
+            ["2026-10-05", 22.0],
+            ["2026-10-20", 20.5],
+            ["2026-11-05", 19.0],
+            ["2026-11-15", 18.1],
+            ["2026-11-29", 17.4]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 21.0],
+            ["2026-11-05", 18.5],
+            ["2026-11-29", 17.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 490 },
+            { "book": "DraftKings", "oddsAmerican": 460 }
+          ]
+        },
+        {
+          "slug": "steven-spielberg",
+          "name": "Steven Spielberg",
+          "filmSub": "Disclosure Day",
+          "polyPct": 9.4,
+          "polyPrev24hPct": 9.9,
+          "kalshiPct": 9.0,
+          "polyHistory": [
+            ["2026-10-05", 12.0],
+            ["2026-11-05", 10.5],
+            ["2026-11-29", 9.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 11.0],
+            ["2026-11-05", 10.0],
+            ["2026-11-29", 9.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 900 },
+            { "book": "FanDuel", "oddsAmerican": 850 }
+          ]
+        },
+        {
+          "slug": "alejandro-g-inarritu",
+          "name": "Alejandro G. Iñárritu",
+          "filmSub": "Digger",
+          "polyPct": 6.9,
+          "polyPrev24hPct": 8.6,
+          "kalshiPct": 7.0,
+          "polyHistory": [
+            ["2026-10-05", 13.0],
+            ["2026-11-05", 10.5],
+            ["2026-11-29", 8.6]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 12.0],
+            ["2026-11-05", 10.0],
+            ["2026-11-29", 8.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 1200 },
+            { "book": "DraftKings", "oddsAmerican": 1100 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-actor",
+      "name": "Best Actor",
+      "shortName": "Best Actor",
+      "subtitle": "leading actor · critics darling",
+      "sortOrder": 30,
+      "isPersonCat": true,
+      "contenders": [
+        {
+          "slug": "matt-damon",
+          "name": "Matt Damon",
+          "filmSub": "The Odyssey",
+          "polyPct": 35.8,
+          "polyPrev24hPct": 33.0,
+          "kalshiPct": 35.0,
+          "polyHistory": [
+            ["2026-10-05", 26.0],
+            ["2026-10-20", 28.5],
+            ["2026-11-05", 30.5],
+            ["2026-11-15", 31.8],
+            ["2026-11-29", 33.0]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 25.0],
+            ["2026-11-05", 30.0],
+            ["2026-11-29", 33.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 225 },
+            { "book": "FanDuel", "oddsAmerican": 200 },
+            { "book": "BetMGM", "oddsAmerican": 190 }
+          ]
+        },
+        {
+          "slug": "colin-farrell",
+          "name": "Colin Farrell",
+          "filmSub": "Wild Horse Nine",
+          "polyPct": 24.4,
+          "polyPrev24hPct": 22.9,
+          "kalshiPct": 24.0,
+          "polyHistory": [
+            ["2026-10-05", 19.0],
+            ["2026-10-20", 20.0],
+            ["2026-11-05", 21.2],
+            ["2026-11-15", 22.0],
+            ["2026-11-29", 22.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 18.5],
+            ["2026-11-05", 21.0],
+            ["2026-11-29", 22.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 320 },
+            { "book": "DraftKings", "oddsAmerican": 300 },
+            { "book": "theScore", "oddsAmerican": 290 }
+          ]
+        },
+        {
+          "slug": "ryan-gosling",
+          "name": "Ryan Gosling",
+          "filmSub": "Project Hail Mary",
+          "polyPct": 17.6,
+          "polyPrev24hPct": 18.2,
+          "kalshiPct": 17.0,
+          "polyHistory": [
+            ["2026-10-05", 20.0],
+            ["2026-11-05", 19.0],
+            ["2026-11-29", 18.2]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 19.0],
+            ["2026-11-05", 18.5],
+            ["2026-11-29", 17.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 450 },
+            { "book": "FanDuel", "oddsAmerican": 430 }
+          ]
+        },
+        {
+          "slug": "timothee-chalamet",
+          "name": "Timothée Chalamet",
+          "filmSub": "Dune: Part Three",
+          "polyPct": 12.9,
+          "polyPrev24hPct": 14.8,
+          "kalshiPct": 13.0,
+          "polyHistory": [
+            ["2026-10-05", 19.0],
+            ["2026-11-05", 16.5],
+            ["2026-11-29", 14.8]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 18.0],
+            ["2026-11-05", 16.0],
+            ["2026-11-29", 14.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 550 },
+            { "book": "DraftKings", "oddsAmerican": 525 }
+          ]
+        },
+        {
+          "slug": "tom-cruise",
+          "name": "Tom Cruise",
+          "filmSub": "Digger",
+          "polyPct": 9.3,
+          "polyPrev24hPct": 11.1,
+          "kalshiPct": 9.0,
+          "polyHistory": [
+            ["2026-10-05", 16.0],
+            ["2026-11-05", 13.0],
+            ["2026-11-29", 11.1]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 15.0],
+            ["2026-11-05", 12.5],
+            ["2026-11-29", 10.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 850 },
+            { "book": "FanDuel", "oddsAmerican": 800 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-actress",
+      "name": "Best Actress",
+      "shortName": "Best Actress",
+      "subtitle": "leading actress · photo finish",
+      "sortOrder": 40,
+      "isPersonCat": true,
+      "contenders": [
+        {
+          "slug": "zendaya",
+          "name": "Zendaya",
+          "filmSub": "The Drama",
+          "polyPct": 33.6,
+          "polyPrev24hPct": 31.4,
+          "kalshiPct": 33.0,
+          "polyHistory": [
+            ["2026-10-05", 24.0],
+            ["2026-10-20", 26.5],
+            ["2026-11-05", 28.5],
+            ["2026-11-15", 30.1],
+            ["2026-11-29", 31.4]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 23.0],
+            ["2026-11-05", 28.0],
+            ["2026-11-29", 31.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 240 },
+            { "book": "DraftKings", "oddsAmerican": 215 },
+            { "book": "BetMGM", "oddsAmerican": 200 }
+          ]
+        },
+        {
+          "slug": "renate-reinsve",
+          "name": "Renate Reinsve",
+          "filmSub": "Fjord",
+          "polyPct": 27.9,
+          "polyPrev24hPct": 26.8,
+          "kalshiPct": 27.0,
+          "polyHistory": [
+            ["2026-10-05", 22.0],
+            ["2026-11-05", 25.0],
+            ["2026-11-29", 26.8]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 21.0],
+            ["2026-11-05", 24.5],
+            ["2026-11-29", 26.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 275 },
+            { "book": "FanDuel", "oddsAmerican": 260 },
+            { "book": "BetOnline", "oddsAmerican": 250 }
+          ]
+        },
+        {
+          "slug": "emily-blunt",
+          "name": "Emily Blunt",
+          "filmSub": "Disclosure Day",
+          "polyPct": 19.2,
+          "polyPrev24hPct": 20.5,
+          "kalshiPct": 19.0,
+          "polyHistory": [
+            ["2026-10-05", 24.0],
+            ["2026-11-05", 21.5],
+            ["2026-11-29", 20.5]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 23.0],
+            ["2026-11-05", 21.0],
+            ["2026-11-29", 20.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 410 },
+            { "book": "DraftKings", "oddsAmerican": 390 }
+          ]
+        },
+        {
+          "slug": "sandra-huller",
+          "name": "Sandra Hüller",
+          "filmSub": "Digger",
+          "polyPct": 11.4,
+          "polyPrev24hPct": 11.9,
+          "kalshiPct": 11.0,
+          "polyHistory": [
+            ["2026-10-05", 14.0],
+            ["2026-11-05", 12.5],
+            ["2026-11-29", 11.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 13.5],
+            ["2026-11-05", 12.0],
+            ["2026-11-29", 11.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 750 },
+            { "book": "FanDuel", "oddsAmerican": 700 }
+          ]
+        },
+        {
+          "slug": "scarlett-johansson",
+          "name": "Scarlett Johansson",
+          "filmSub": "Project Hail Mary",
+          "polyPct": 7.9,
+          "polyPrev24hPct": 7.6,
+          "kalshiPct": 8.0,
+          "polyHistory": [
+            ["2026-10-05", 7.0],
+            ["2026-11-05", 7.4],
+            ["2026-11-29", 7.6]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 7.0],
+            ["2026-11-05", 7.5],
+            ["2026-11-29", 7.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 1100 },
+            { "book": "DraftKings", "oddsAmerican": 1000 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-supporting-actor",
+      "name": "Best Supporting Actor",
+      "shortName": "Best Supp. Actor",
+      "subtitle": "scene stealers · supporting actor",
+      "sortOrder": 50,
+      "isPersonCat": true,
+      "contenders": [
+        {
+          "slug": "sam-rockwell",
+          "name": "Sam Rockwell",
+          "filmSub": "Wild Horse Nine",
+          "polyPct": 41.5,
+          "polyPrev24hPct": 38.9,
+          "kalshiPct": 40.0,
+          "polyHistory": [
+            ["2026-10-05", 30.0],
+            ["2026-10-20", 33.5],
+            ["2026-11-05", 36.0],
+            ["2026-11-15", 37.5],
+            ["2026-11-29", 38.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 29.0],
+            ["2026-11-05", 35.0],
+            ["2026-11-29", 38.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 185 },
+            { "book": "DraftKings", "oddsAmerican": 160 },
+            { "book": "theScore", "oddsAmerican": 150 }
+          ]
+        },
+        {
+          "slug": "robert-pattinson",
+          "name": "Robert Pattinson",
+          "filmSub": "The Odyssey",
+          "polyPct": 26.2,
+          "polyPrev24hPct": 25.4,
+          "kalshiPct": 26.0,
+          "polyHistory": [
+            ["2026-10-05", 22.0],
+            ["2026-11-05", 24.0],
+            ["2026-11-29", 25.4]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 21.5],
+            ["2026-11-05", 23.5],
+            ["2026-11-29", 25.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 290 },
+            { "book": "FanDuel", "oddsAmerican": 275 }
+          ]
+        },
+        {
+          "slug": "jeremy-strong",
+          "name": "Jeremy Strong",
+          "filmSub": "The Social Reckoning",
+          "polyPct": 16.8,
+          "polyPrev24hPct": 18.0,
+          "kalshiPct": 17.0,
+          "polyHistory": [
+            ["2026-10-05", 21.0],
+            ["2026-11-05", 19.5],
+            ["2026-11-29", 18.0]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 20.0],
+            ["2026-11-05", 19.0],
+            ["2026-11-29", 17.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 470 },
+            { "book": "DraftKings", "oddsAmerican": 440 }
+          ]
+        },
+        {
+          "slug": "jesse-plemons",
+          "name": "Jesse Plemons",
+          "filmSub": "Digger",
+          "polyPct": 9.5,
+          "polyPrev24hPct": 9.8,
+          "kalshiPct": 9.0,
+          "polyHistory": [
+            ["2026-10-05", 11.0],
+            ["2026-11-05", 10.2],
+            ["2026-11-29", 9.8]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 10.5],
+            ["2026-11-29", 9.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 900 },
+            { "book": "FanDuel", "oddsAmerican": 850 }
+          ]
+        },
+        {
+          "slug": "colman-domingo",
+          "name": "Colman Domingo",
+          "filmSub": "Disclosure Day",
+          "polyPct": 6.0,
+          "polyPrev24hPct": 5.9,
+          "kalshiPct": 6.0,
+          "polyHistory": [
+            ["2026-10-05", 5.5],
+            ["2026-11-29", 5.9]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 5.5],
+            ["2026-11-29", 6.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 1400 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-supporting-actress",
+      "name": "Best Supporting Actress",
+      "shortName": "Best Supp. Actress",
+      "subtitle": "scene stealers · supporting actress",
+      "sortOrder": 60,
+      "isPersonCat": true,
+      "contenders": [
+        {
+          "slug": "anne-hathaway",
+          "name": "Anne Hathaway",
+          "filmSub": "The Odyssey",
+          "polyPct": 37.4,
+          "polyPrev24hPct": 35.5,
+          "kalshiPct": 37.0,
+          "polyHistory": [
+            ["2026-10-05", 29.0],
+            ["2026-10-20", 31.5],
+            ["2026-11-05", 33.5],
+            ["2026-11-15", 34.8],
+            ["2026-11-29", 35.5]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 28.0],
+            ["2026-11-05", 33.0],
+            ["2026-11-29", 35.0]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 205 },
+            { "book": "FanDuel", "oddsAmerican": 185 },
+            { "book": "BetMGM", "oddsAmerican": 175 }
+          ]
+        },
+        {
+          "slug": "parker-posey",
+          "name": "Parker Posey",
+          "filmSub": "Wild Horse Nine",
+          "polyPct": 25.1,
+          "polyPrev24hPct": 23.6,
+          "kalshiPct": 24.0,
+          "polyHistory": [
+            ["2026-10-05", 18.0],
+            ["2026-11-05", 21.5],
+            ["2026-11-29", 23.6]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 17.5],
+            ["2026-11-05", 21.0],
+            ["2026-11-29", 23.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 310 },
+            { "book": "DraftKings", "oddsAmerican": 290 }
+          ]
+        },
+        {
+          "slug": "lupita-nyongo",
+          "name": "Lupita Nyong'o",
+          "filmSub": "The Odyssey",
+          "polyPct": 18.3,
+          "polyPrev24hPct": 19.1,
+          "kalshiPct": 18.0,
+          "polyHistory": [
+            ["2026-10-05", 21.0],
+            ["2026-11-05", 19.8],
+            ["2026-11-29", 19.1]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 20.5],
+            ["2026-11-29", 18.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 440 },
+            { "book": "FanDuel", "oddsAmerican": 420 }
+          ]
+        },
+        {
+          "slug": "danielle-deadwyler",
+          "name": "Danielle Deadwyler",
+          "filmSub": "Cry to Heaven",
+          "polyPct": 11.2,
+          "polyPrev24hPct": 11.5,
+          "kalshiPct": 11.0,
+          "polyHistory": [
+            ["2026-10-05", 12.5],
+            ["2026-11-29", 11.5]
+          ],
+          "kalshiHistory": [
+            ["2026-10-05", 12.0],
+            ["2026-11-29", 11.0]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 750 },
+            { "book": "DraftKings", "oddsAmerican": 700 }
+          ]
+        },
+        {
+          "slug": "isabella-rossellini",
+          "name": "Isabella Rossellini",
+          "filmSub": "Fjord",
+          "polyPct": 8.0,
+          "polyPrev24hPct": 8.2,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 8.5],
+            ["2026-11-29", 8.2]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 1000 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "best-original-screenplay",
+      "name": "Best Original Screenplay",
+      "shortName": "Orig. Screenplay",
+      "subtitle": "written straight from scratch",
+      "sortOrder": 70,
+      "isPersonCat": false,
+      "contenders": [
+        {
+          "slug": "wild-horse-nine",
+          "name": "Wild Horse Nine",
+          "filmSub": "Martin McDonagh",
+          "polyPct": 44.6,
+          "polyPrev24hPct": 42.8,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 38.0],
+            ["2026-11-05", 41.0],
+            ["2026-11-29", 42.8]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 140 },
+            { "book": "DraftKings", "oddsAmerican": 125 }
+          ]
+        },
+        {
+          "slug": "the-drama",
+          "name": "The Drama",
+          "filmSub": "Kristoffer Borgli",
+          "polyPct": 22.4,
+          "polyPrev24hPct": 21.5,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 18.0],
+            ["2026-11-05", 20.0],
+            ["2026-11-29", 21.5]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 350 },
+            { "book": "FanDuel", "oddsAmerican": 330 }
+          ]
+        },
+        {
+          "slug": "disclosure-day",
+          "name": "Disclosure Day",
+          "filmSub": "David Koepp & Steven Spielberg",
+          "polyPct": 16.5,
+          "polyPrev24hPct": 17.2,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 19.0],
+            ["2026-11-05", 18.0],
+            ["2026-11-29", 17.2]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 480 }
+          ]
+        },
+        {
+          "slug": "fjord",
+          "name": "Fjord",
+          "filmSub": "Cristian Mungiu",
+          "polyPct": 10.8,
+          "polyPrev24hPct": 10.9,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 11.5],
+            ["2026-11-29", 10.9]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 800 }
+          ]
+        },
+        {
+          "slug": "digger",
+          "name": "Digger",
+          "filmSub": "Alejandro G. Iñárritu & Sabina Berman",
+          "polyPct": 5.7,
+          "polyPrev24hPct": 6.4,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 8.0],
+            ["2026-11-29", 6.4]
+          ],
+          "books": []
+        }
+      ]
+    },
+    {
+      "slug": "best-adapted-screenplay",
+      "name": "Best Adapted Screenplay",
+      "shortName": "Adapted Screenplay",
+      "subtitle": "page to screen · book & sequel scripts",
+      "sortOrder": 80,
+      "isPersonCat": false,
+      "contenders": [
+        {
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "filmSub": "Christopher Nolan · after Homer",
+          "polyPct": 36.5,
+          "polyPrev24hPct": 35.2,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 31.0],
+            ["2026-11-05", 34.0],
+            ["2026-11-29", 35.2]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 195 },
+            { "book": "FanDuel", "oddsAmerican": 180 }
+          ]
+        },
+        {
+          "slug": "the-social-reckoning",
+          "name": "The Social Reckoning",
+          "filmSub": "Aaron Sorkin",
+          "polyPct": 28.1,
+          "polyPrev24hPct": 29.5,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 33.0],
+            ["2026-11-05", 31.0],
+            ["2026-11-29", 29.5]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 260 },
+            { "book": "DraftKings", "oddsAmerican": 245 }
+          ]
+        },
+        {
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "filmSub": "Drew Goddard · after Andy Weir",
+          "polyPct": 19.4,
+          "polyPrev24hPct": 18.8,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 16.0],
+            ["2026-11-05", 17.5],
+            ["2026-11-29", 18.8]
+          ],
+          "books": [
+            { "book": "FanDuel", "oddsAmerican": 420 }
+          ]
+        },
+        {
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "filmSub": "Denis Villeneuve & Jon Spaihts",
+          "polyPct": 10.6,
+          "polyPrev24hPct": 11.2,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 13.0],
+            ["2026-11-29", 11.2]
+          ],
+          "books": [
+            { "book": "DraftKings", "oddsAmerican": 800 }
+          ]
+        },
+        {
+          "slug": "the-adventures-of-cliff-booth",
+          "name": "The Adventures of Cliff Booth",
+          "filmSub": "Quentin Tarantino",
+          "polyPct": 5.4,
+          "polyPrev24hPct": 5.3,
+          "kalshiPct": null,
+          "polyHistory": [
+            ["2026-10-05", 5.0],
+            ["2026-11-29", 5.3]
+          ],
+          "books": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@awardsodds/publisher",
+  "version": "5.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:migrate": "tsx src/migrate.ts",
+    "db:seed": "tsx src/seed.ts",
+    "db:import-override": "tsx src/import-override.ts",
+    "publish:data": "tsx src/publish.ts",
+    "map:list": "tsx src/map-cli.ts list",
+    "map:link": "tsx src/map-cli.ts link",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@awardsodds/shared": "workspace:*",
+    "postgres": "^3.4.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}

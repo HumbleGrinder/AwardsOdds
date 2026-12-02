@@ -1,0 +1,22 @@
+{
+  "name": "awardsodds-monorepo",
+  "version": "5.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "preview": "pnpm --filter web preview",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "db:migrate": "pnpm --filter @awardsodds/publisher db:migrate",
+    "db:seed": "pnpm --filter @awardsodds/publisher db:seed",
+    "db:import-override": "pnpm --filter @awardsodds/publisher db:import-override",
+    "publish:data": "pnpm --filter @awardsodds/publisher publish:data",
+    "map:list": "pnpm --filter @awardsodds/publisher map:list",
+    "map:link": "pnpm --filter @awardsodds/publisher map:link"
+  }
+}

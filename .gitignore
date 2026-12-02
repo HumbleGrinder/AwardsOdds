@@ -1,50 +1,35 @@
-﻿# Python
-__pycache__/
-*.py[cod]
-*.pyo
-.venv/
-venv/
-env/
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
 dist/
 build/
-*.egg-info/
-.eggs/
+*.tsbuildinfo
 
 # Environment / secrets
 .env
 .env.*
 !.env.example
 
-# Local databases
-*.sqlite
-*.sqlite3
-*.db
+# Test & coverage
+coverage/
+.vitest/
 
 # Logs
 logs/
 *.log
+npm-debug.log*
+pnpm-debug.log*
 
-# Backups
-backups/*
-!backups/.gitkeep
-
-# Raw payload archives
-raw_payloads/
-
-# Test and coverage output
-.pytest_cache/
-.coverage
-htmlcov/
-
-# OS
+# OS & Editor
 .DS_Store
 Thumbs.db
-
-# IDE/editor local settings
-.vscode/
+.vscode/*
 !.vscode/extensions.json
 .idea/
 *.swp
 
 # Local Docker overrides
 compose.override.yml
+postgres-data/

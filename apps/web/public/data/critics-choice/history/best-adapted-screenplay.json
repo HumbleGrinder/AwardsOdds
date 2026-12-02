@@ -1,0 +1,152 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-adapted-screenplay",
+  "generatedAt": "2026-12-02T02:52:07.173Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 37,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-10-05",
+          31
+        ],
+        [
+          "2026-11-05",
+          34
+        ],
+        [
+          "2026-11-29",
+          35.2
+        ],
+        [
+          "2026-12-01",
+          35.2
+        ],
+        [
+          "2026-12-02",
+          36.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-social-reckoning": {
+      "contenderId": 38,
+      "name": "The Social Reckoning",
+      "polymarket": [
+        [
+          "2026-10-05",
+          33
+        ],
+        [
+          "2026-11-05",
+          31
+        ],
+        [
+          "2026-11-29",
+          29.5
+        ],
+        [
+          "2026-12-01",
+          29.5
+        ],
+        [
+          "2026-12-02",
+          28.1
+        ]
+      ],
+      "kalshi": []
+    },
+    "project-hail-mary": {
+      "contenderId": 39,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-10-05",
+          16
+        ],
+        [
+          "2026-11-05",
+          17.5
+        ],
+        [
+          "2026-11-29",
+          18.8
+        ],
+        [
+          "2026-12-01",
+          18.8
+        ],
+        [
+          "2026-12-02",
+          19.4
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 40,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-10-05",
+          13
+        ],
+        [
+          "2026-11-29",
+          11.2
+        ],
+        [
+          "2026-12-01",
+          11.2
+        ],
+        [
+          "2026-12-02",
+          10.6
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 41,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-10-05",
+          5
+        ],
+        [
+          "2026-11-29",
+          5.3
+        ],
+        [
+          "2026-12-01",
+          5.3
+        ],
+        [
+          "2026-12-02",
+          5.4
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

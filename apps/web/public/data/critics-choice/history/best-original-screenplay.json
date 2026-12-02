@@ -1,0 +1,152 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-original-screenplay",
+  "generatedAt": "2026-12-02T02:52:07.173Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "wild-horse-nine": {
+      "contenderId": 32,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-10-05",
+          38
+        ],
+        [
+          "2026-11-05",
+          41
+        ],
+        [
+          "2026-11-29",
+          42.8
+        ],
+        [
+          "2026-12-01",
+          42.8
+        ],
+        [
+          "2026-12-02",
+          44.6
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-drama": {
+      "contenderId": 33,
+      "name": "The Drama",
+      "polymarket": [
+        [
+          "2026-10-05",
+          18
+        ],
+        [
+          "2026-11-05",
+          20
+        ],
+        [
+          "2026-11-29",
+          21.5
+        ],
+        [
+          "2026-12-01",
+          21.5
+        ],
+        [
+          "2026-12-02",
+          22.4
+        ]
+      ],
+      "kalshi": []
+    },
+    "disclosure-day": {
+      "contenderId": 34,
+      "name": "Disclosure Day",
+      "polymarket": [
+        [
+          "2026-10-05",
+          19
+        ],
+        [
+          "2026-11-05",
+          18
+        ],
+        [
+          "2026-11-29",
+          17.2
+        ],
+        [
+          "2026-12-01",
+          17.2
+        ],
+        [
+          "2026-12-02",
+          16.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "fjord": {
+      "contenderId": 35,
+      "name": "Fjord",
+      "polymarket": [
+        [
+          "2026-10-05",
+          11.5
+        ],
+        [
+          "2026-11-29",
+          10.9
+        ],
+        [
+          "2026-12-01",
+          10.9
+        ],
+        [
+          "2026-12-02",
+          10.8
+        ]
+      ],
+      "kalshi": []
+    },
+    "digger": {
+      "contenderId": 36,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-10-05",
+          8
+        ],
+        [
+          "2026-11-29",
+          6.4
+        ],
+        [
+          "2026-12-01",
+          6.4
+        ],
+        [
+          "2026-12-02",
+          5.7
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

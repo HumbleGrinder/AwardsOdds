@@ -1,0 +1,115 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { describe, expect, it } from "vitest";
+import { BoardSnapshotSchema } from "@awardsodds/shared";
+import { badge, BOOKS, getBookStyle } from "../src/lib/books.js";
+import { FILTERS, headshot, renderHeroVisual } from "../src/lib/portrait.js";
+import {
+  daysUntilCeremony,
+  formatLiveHubCountdown,
+  formatSmartAge,
+  isSnapshotStale,
+} from "../src/lib/time.js";
+import { normalizePath, parseRoute } from "../src/router.js";
+import { renderTerminalTablesHtml } from "../src/views/terminal.js";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+describe("frontend routing, badges, portraits, and terminal parity", () => {
+  it("parses clean URLs, trailing slashes, and ?view query params", () => {
+    expect(normalizePath("/")).toBe("/");
+    expect(normalizePath("/critics-choice/")).toBe("/critics-choice");
+    expect(parseRoute("/", "")).toEqual({ kind: "hub" });
+    expect(parseRoute("/critics-choice", "")).toEqual({
+      kind: "board",
+      showSlug: "critics-choice",
+      view: "cinema",
+    });
+    expect(parseRoute("/oscars/", "?view=terminal")).toEqual({
+      kind: "board",
+      showSlug: "oscars",
+      view: "terminal",
+    });
+    expect(parseRoute("/critics-choice/table", "")).toEqual({
+      kind: "table",
+      showSlug: "critics-choice",
+    });
+    expect(parseRoute("/unknown/deep/path", "").kind).toBe("notfound");
+  });
+
+  it("preserves canonical BOOKS registry and fallback badge style", () => {
+    expect(Object.keys(BOOKS)).toEqual([
+      "FanDuel",
+      "DraftKings",
+      "BetMGM",
+      "theScore",
+      "BetOnline",
+      "PointsBet",
+      "Betano",
+      "Kambi",
+      "Bookmaker",
+      "Polymarket",
+      "Kalshi",
+    ]);
+    expect(BOOKS.FanDuel).toEqual({ a: "FD", c: "#2b8cff", t: "#fff" });
+    expect(BOOKS.DraftKings).toEqual({ a: "DK", c: "#3ecf4e", t: "#0b0b0d" });
+    expect(getBookStyle("CaesarBook")).toEqual({ a: "CAE", c: "#555", t: "#fff" });
+    expect(badge("FanDuel")).toContain(">FD<");
+  });
+
+  it("renders strictly inline SVG pixel portraits and zero external images", () => {
+    expect(FILTERS.length).toBeGreaterThanOrEqual(4);
+    for (let i = 0; i < 8; i++) {
+      const svg = headshot(i);
+      expect(svg).toContain("<svg");
+      expect(svg).toContain('shape-rendering="crispEdges"');
+      expect(svg).not.toContain("https://");
+      expect(svg).not.toContain("<image");
+      expect(svg).not.toContain("tmdb");
+    }
+    const filmHero = renderHeroVisual("The Odyssey", false, 0);
+    expect(filmHero).toContain("phbg");
+  });
+
+  it("computes timezone-safe countdowns and stale flags", () => {
+    const refNow = new Date(2026, 11, 1, 12, 0, 0); // Dec 1, 2026 12:00 local
+    expect(daysUntilCeremony("2027-01-10", refNow)).toBe(40);
+    expect(formatLiveHubCountdown("2027-01-10", refNow)).toContain("T-40d ·");
+    expect(formatLiveHubCountdown("2027-03-14", refNow)).toBe("T-103d");
+
+    const nowUtc = new Date("2026-12-02T18:00:00Z");
+    expect(formatSmartAge("2026-12-02T14:00:00Z", nowUtc)).toBe("4h ago");
+    expect(isSnapshotStale("2026-12-02T14:00:00Z", 30, nowUtc)).toBe(false);
+    expect(isSnapshotStale("2026-11-30T10:00:00Z", 30, nowUtc)).toBe(true);
+  });
+
+  it("renders Terminal tables in % and American modes while keeping 24h in percentage points", () => {
+    const boardRaw = JSON.parse(
+      fs.readFileSync(
+        path.resolve(__dirname, "../public/data/critics-choice/board.json"),
+        "utf8"
+      )
+    );
+    const board = BoardSnapshotSchema.parse(boardRaw);
+
+    const pctHtml = renderTerminalTablesHtml(board, "pct");
+    const amHtml = renderTerminalTablesHtml(board, "american");
+
+    // Exact colgroup widths
+    expect(pctHtml).toContain('<col style="width:32px">');
+    expect(pctHtml).toContain('<col style="width:125px">');
+
+    // % mode displays integer % while American mode displays +205 / +180
+    expect(pctHtml).toContain("39%");
+    expect(amHtml).toContain("+205");
+
+    // 24h delta stays in percentage points in BOTH modes
+    expect(pctHtml).toContain("▲ +3.2%");
+    expect(amHtml).toContain("▲ +3.2%");
+
+    // Missing Kalshi / books render graceful muted dash
+    expect(pctHtml).toContain("—");
+    expect(amHtml).toContain("—");
+  });
+});

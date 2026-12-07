@@ -1,3 +1,6 @@
+# Local dev / CI PostgreSQL container.
+# For Raspberry Pi 3B+ (1 GB RAM), use native Debian apt PostgreSQL via deploy/pi/setup-pi.sh
+# and docs/pi-database-setup.md to avoid ~120 MB Docker daemon RAM overhead.
 services:
   postgres:
     image: postgres:16-alpine
@@ -8,7 +11,7 @@ services:
       POSTGRES_PASSWORD: awardsodds
       POSTGRES_DB: awardsodds
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U awardsodds -d awardsodds"]
       interval: 3s

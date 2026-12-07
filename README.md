@@ -20,6 +20,8 @@ AwardsOdds/
 │   ├── public/CNAME                 # awardsodds.com
 │   ├── public/.nojekyll             # Disable Jekyll on GitHub Pages
 │   └── public/data/                 # Zod-validated static JSON snapshots
+├── deploy/pi/                       # Pi 3B+ (1 GB RAM) native Postgres tuning, setup, backup, restore & healthcheck
+├── docs/pi-database-setup.md        # Complete Raspberry Pi 3B+ copy-paste PostgreSQL setup runbook
 ├── packages/shared/                 # Shared odds math, Discord exporter, Zod schemas & Vitest tests
 ├── publisher/                       # PostgreSQL migrations, seed/override importer, map-cli & publish.ts
 │   └── overrides/                   # Manual JSON snapshots (critics-choice.json, oscars.json)
@@ -46,7 +48,7 @@ pnpm --filter web preview
 
 ## PostgreSQL & Static Snapshot Publisher Commands
 
-Configure `DATABASE_URL` in `.env` (see `.env.example` or spin up local Postgres with `docker compose up -d`):
+Configure `DATABASE_URL` in `.env` (see `.env.example`, spin up local dev Postgres with `docker compose up -d`, or use native `apt` Postgres on Raspberry Pi via `deploy/pi/setup-pi.sh`):
 
 ```bash
 # Apply supabase/migrations/001_init.sql
@@ -71,23 +73,26 @@ pnpm --filter @awardsodds/publisher publish:data -- --from-overrides
 
 ## Raspberry Pi Local PostgreSQL & Delta-Gated Sync (`pnpm pi:sync`)
 
-No cloud Postgres (Neon/Supabase) or inbound Tailscale exposure to GitHub Actions is needed when running PostgreSQL directly on your Raspberry Pi:
+No cloud Postgres (Neon/Supabase) or inbound Tailscale exposure to GitHub Actions is needed when running **native Debian 12 `apt` PostgreSQL** directly on your **Raspberry Pi 3B+ (1 GB RAM, microSD)** — avoiding Docker's ~120 MB RAM overhead and overlay2 SD wear. See [`docs/pi-database-setup.md`](docs/pi-database-setup.md) for the complete copy-paste runbook.
 
-1. **Start local Postgres on the Pi** (`127.0.0.1:5432`):
+1. **Provision tuned native PostgreSQL on the Pi** (`127.0.0.1:5432`, using `deploy/pi/99-awardsodds-pi3.conf`):
    ```bash
-   cp .env.example .env
-   docker compose up -d
-   pnpm db:migrate
-   pnpm db:seed
+   ./deploy/pi/setup-pi.sh --install-cron
+   ./deploy/pi/healthcheck.sh
    ```
-2. **Run R&D bots against local Pi Postgres** (`DATABASE_URL=postgresql://awardsodds:awardsodds@localhost:5432/awardsodds`), writing into `market_snapshots` and `sportsbook_quotes`.
-3. **Run delta-gated sync after each bot poll:**
+   *(On a 1 GB Pi 3B+, always keep `NODE_OPTIONS="--max-old-space-size=384"` set for `pnpm` / `tsx` commands.)*
+2. **Expose privately to your PC over Tailscale (zero boot-order fragility):**
+   ```bash
+   sudo tailscale serve --bg --tcp=5432 tcp://127.0.0.1:5432
+   ```
+3. **Run R&D bots against local Pi Postgres** (`DATABASE_URL` in `.env` pointing to `127.0.0.1:5432`), writing into `market_snapshots` and `sportsbook_quotes`.
+4. **Run delta-gated sync after each bot poll:**
    ```bash
    # On 2027 (pre-launch testing):
-   pnpm pi:sync -- --push
+   NODE_OPTIONS="--max-old-space-size=384" pnpm pi:sync -- --push
 
    # On main (post-cutover production):
-   ALLOW_MAIN_PUSH=1 pnpm pi:sync -- --push
+   ALLOW_MAIN_PUSH=1 NODE_OPTIONS="--max-old-space-size=384" pnpm pi:sync -- --push
    ```
    `pi:sync` compares the newly compiled snapshot against `apps/web/public/data/` and **only commits/pushes (triggering GitHub Pages deploy)** when at least one condition holds:
    - Any contender's market probability moved `>= 1.0%` (`--min-delta 1.0`), **or**

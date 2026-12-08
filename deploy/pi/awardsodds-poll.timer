@@ -1,0 +1,12 @@
+[Unit]
+Description=Run AwardsOdds Polymarket & Kalshi poll every 30 minutes (DB-only)
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30min
+RandomizedDelaySec=60
+Persistent=false
+Unit=awardsodds-poll.service
+
+[Install]
+WantedBy=timers.target

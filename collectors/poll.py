@@ -69,6 +69,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Bypass snapshot write-deduplication and insert all active matched quotes",
     )
     parser.add_argument(
+        "--bootstrap-locked",
+        action="store_true",
+        help="One-time bootstrap: auto-add all unmatched live nominees for phase='locked' shows",
+    )
+    parser.add_argument(
         "--include-disabled",
         action="store_true",
         help="Also poll shows with enabled=false or status='archived'",
@@ -115,6 +120,8 @@ def _fetch_category_quotes(
 def _print_dry_run_details(plan: SourceRunPlan, ctx: ShowContext, verbose: bool) -> None:
     if not verbose:
         return
+    for c in plan.new_contenders:
+        print(f"    [auto-add] {c.category_slug}::{c.slug} ('{c.name}', temp_id={c.temp_id})")
     for s in plan.snapshots:
         rec = ctx.contenders_by_id.get(s.contender_id)
         label = f"{rec.category_slug}::{rec.name}" if rec else f"contender_id={s.contender_id}"
@@ -270,7 +277,7 @@ def main(argv: list[str] | None = None) -> int:
                     continue
 
                 assert ctx is not None
-                snapshots, new_mappings, unmapped, stats = resolve_quotes_for_source(
+                snapshots, new_contenders, new_mappings, unmapped, stats = resolve_quotes_for_source(
                     ctx=ctx,
                     show_cfg=scfg,
                     source=source,
@@ -279,6 +286,7 @@ def main(argv: list[str] | None = None) -> int:
                     min_delta_pct=min_delta_pct,
                     heartbeat_hours=heartbeat_hours,
                     force_write=args.force_write,
+                    bootstrap_locked=args.bootstrap_locked,
                 )
 
                 plan = SourceRunPlan(
@@ -287,6 +295,7 @@ def main(argv: list[str] | None = None) -> int:
                     source=source,
                     status=status,
                     fetched_count=len(all_quotes),
+                    new_contenders=new_contenders,
                     snapshots=snapshots,
                     new_mappings=new_mappings,
                     unmapped=unmapped,
@@ -304,9 +313,10 @@ def main(argv: list[str] | None = None) -> int:
                 print(
                     f"[poll {mode_tag}] {show_slug}/{source} status={plan.status} "
                     f"fetched={plan.fetched_count} write_snaps={len(plan.snapshots)} "
-                    f"auto_linked={len(plan.new_mappings)} unmapped={len(plan.unmapped)} "
-                    f"dedup_skip={plan.skipped_dedup} ignored={plan.skipped_ignored} "
-                    f"below_floor={plan.skipped_below_floor} inactive={plan.skipped_inactive}"
+                    f"auto_added={len(plan.new_contenders)} auto_linked={len(plan.new_mappings)} "
+                    f"unmapped={len(plan.unmapped)} dedup_skip={plan.skipped_dedup} "
+                    f"ignored={plan.skipped_ignored} below_floor={plan.skipped_below_floor} "
+                    f"inactive={plan.skipped_inactive}"
                 )
                 if args.dry_run:
                     _print_dry_run_details(plan, ctx, args.verbose)
@@ -326,12 +336,13 @@ def main(argv: list[str] | None = None) -> int:
             for msg in db_errors:
                 print(f"[poll] DB write error: {msg}", file=sys.stderr)
             return 1
+        total_contenders = sum(len(p.new_contenders) for p in plans)
         total_snaps = sum(len(p.snapshots) for p in plans)
         total_links = sum(len(p.new_mappings) for p in plans)
         total_unmapped = sum(len(p.unmapped) for p in plans)
         print(
-            f"[poll] Committed {len(plans)} run(s): {total_snaps} snapshot(s), "
-            f"{total_links} new mapping(s), {total_unmapped} quarantined outcome(s)."
+            f"[poll] Committed {len(plans)} run(s): {total_contenders} new contender(s), "
+            f"{total_snaps} snapshot(s), {total_links} new mapping(s), {total_unmapped} quarantined outcome(s)."
         )
 
     if total_attempted > 0 and total_errored == total_attempted:

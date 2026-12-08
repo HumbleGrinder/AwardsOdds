@@ -2,8 +2,6 @@
 
 Lean, single-shot Python 3.11+ collectors for **Polymarket** (Gamma public API) and **Kalshi** (Trade API v2 public endpoints), designed for a 1 GB RAM **Raspberry Pi 3 Model B+** running native PostgreSQL 15.
 
-> **Manual-first rule:** No cron job or `systemd` timer is enabled by default. Run manually while testing slugs, verifying mappings, and tuning thresholds.
-
 ---
 
 ## 1. Setup on the Raspberry Pi
@@ -17,85 +15,88 @@ python3 -m venv ~/bots-venv
 ~/bots-venv/bin/pip install -r ~/AwardsOdds/collectors/requirements.txt
 ```
 
-*(Future `ao-update` runs will automatically sync `~/bots-venv` whenever `collectors/requirements.txt` changes.)*
+*(Future `ao-update` runs automatically sync `~/bots-venv` whenever `collectors/requirements.txt` changes.)*
 
 ---
 
-## 2. Going Live Cleanly (Clearing Seeded Mock Data)
+## 2. Going Live Cleanly (Bootstrap Real 2027 Contenders)
 
-Before collecting live odds, inspect and wipe the placeholder snapshots/quotes seeded by `pnpm db:seed` (preserves `award_shows`, `categories`, `catalysts`, and your canonical `contenders` roster):
+### Step A — Reset Seeded Placeholder Data
+- For `oscars` (`phase: "open"`), keep canonical contenders or wipe mock snapshots first:
+  ```bash
+  cd ~/AwardsOdds
+  NODE_OPTIONS="--max-old-space-size=384" pnpm db:clear-mock -- --show oscars --confirm
+  ```
+- For `critics-choice` (`phase: "locked"`), wipe the guessed seed contenders (`--include-contenders`) so you can bootstrap today's real official nominees cleanly:
+  ```bash
+  NODE_OPTIONS="--max-old-space-size=384" pnpm db:clear-mock -- --show critics-choice --include-contenders --confirm
+  ~/bots-venv/bin/python collectors/poll.py --show critics-choice --bootstrap-locked --verbose
+  ```
 
-```bash
-cd ~/AwardsOdds
-
-# 1. Dry-run preview (makes zero DB changes)
-NODE_OPTIONS="--max-old-space-size=384" pnpm db:clear-mock -- --show oscars
-
-# 2. Confirm wipe of mock snapshots/quotes/unmapped rows for Oscars
-NODE_OPTIONS="--max-old-space-size=384" pnpm db:clear-mock -- --show oscars --confirm
-```
+### Step B — Open-Field Auto-Onboarding (`oscars`)
+In `collectors/markets.json`, `oscars` sets `"auto_add_min_prob_pct": 2.0` and `"quarantine_min_prob_pct": 1.5`:
+- Emerging contenders `>= 2.0%` auto-create their canonical `contenders` row, bind **both** Polymarket and Kalshi via `external_mappings` (including cross-exchange aliases like `"La Bola Negra"` ↔ `"The Black Ball"`), and record `market_snapshots` immediately.
+- Outcomes in `[1.5%, 2.0%)` land in `unmapped_outcomes` for review.
+- Noise tail `< 1.5%` and ignored labels (`"Other"`, `"Field"`, `"Tie"`, etc.) are skipped silently.
+- Deactivated contenders (`is_active = FALSE`) are never resurrected on future polls.
 
 ---
 
-## 3. Manual Poll & Mapping Workflow
+## 3. Manual Poll & Mapping Commands
 
-### Test Live APIs Without Touching PostgreSQL
 ```bash
+# Test live APIs without touching PostgreSQL
 ~/bots-venv/bin/python collectors/poll.py --dry-run --no-db --verbose
-```
 
-### Dry-Run Against Local PostgreSQL Matching Rules
-```bash
+# Dry-run matching against local PostgreSQL
 ~/bots-venv/bin/python collectors/poll.py --dry-run --verbose
+
+# Live poll (batched market_snapshots, auto-links, unmapped_outcomes, ingest_runs)
+~/bots-venv/bin/python collectors/poll.py --verbose
 ```
 
-### Run Live Poll (Writes Batched `market_snapshots`, Auto-Links, `unmapped_outcomes`, `ingest_runs`)
+Manage quarantined outcomes manually when needed:
 ```bash
-~/bots-venv/bin/python collectors/poll.py
-```
-
-Useful flags:
-- `--show oscars` — poll a single show
-- `--source polymarket` / `--source kalshi` — poll a single exchange
-- `--force-write` — bypass the `0.30%` / `4h` snapshot write deduplicator
-- `--verbose` — print detailed fetch & resolution counts
-
-### Curate Unmapped Outcomes (Quarantine Queue)
-```bash
-# List unresolved outcomes + canonical contenders
 NODE_OPTIONS="--max-old-space-size=384" pnpm map:list -- --show oscars
-
-# Option A: Link to an existing contender
 NODE_OPTIONS="--max-old-space-size=384" pnpm map:link -- --unmapped-id 12 --contender-id 5
-
-# Option B: Promote an emerging pre-nom contender into `contenders` + auto-link
 NODE_OPTIONS="--max-old-space-size=384" pnpm map:promote -- --unmapped-id 15 --film-sub "Director · Studio"
-
-# Option C: Permanently mute noise ("Other", "Field", longshots)
 NODE_OPTIONS="--max-old-space-size=384" pnpm map:ignore -- --unmapped-id 18,19
 ```
 
 ---
 
-## 4. Sequential Poll + Static JSON Sync (`pi:sync`)
+## 4. Background 30-Minute DB-Only Scheduling (`systemd` Timer)
 
-Use `deploy/pi/run-poll-and-sync.sh` so Python exits completely before Node (`NODE_OPTIONS="--max-old-space-size=384"`) boots:
+Once manual dry-runs look clean, install the 30-minute DB-only timer (`run-poll-and-sync.sh --no-sync` — writes snapshots into PostgreSQL every 30 min with **zero automatic git pushes**):
 
 ```bash
-# Compile static JSON locally (no git push)
-~/AwardsOdds/deploy/pi/run-poll-and-sync.sh --show oscars
-
-# Compile and push snapshots to branch 2027
-~/AwardsOdds/deploy/pi/run-poll-and-sync.sh --show oscars --push
+cd ~/AwardsOdds
+./deploy/pi/install-poll-timer.sh
 ```
+
+Useful operational commands:
+```bash
+# Trigger one immediate poll via systemd
+sudo systemctl start awardsodds-poll.service
+
+# Watch collector logs
+sudo journalctl -u awardsodds-poll.service -n 50 -f
+
+# Check timer schedule
+systemctl list-timers --all awardsodds-poll.timer
+
+# Remove timer cleanly
+./deploy/pi/install-poll-timer.sh --uninstall
+```
+
+*(When you explicitly want to compile and push static JSON snapshots to `2027`, run `NODE_OPTIONS="--max-old-space-size=384" pnpm pi:sync -- --push` or `./deploy/pi/run-poll-and-sync.sh --push`.)*
 
 ---
 
 ## 5. Adding Slugs/Tickers & Nomination-Day Transition
 
-- **Adding Polymarket events:** Copy the event slug directly from the live Polymarket URL (do not guess slugs) and set `"polymarket": { "event_slug": "..." }` in [`collectors/markets.json`](./markets.json).
-- **Adding Kalshi markets:** Set `"kalshi": { "event_ticker": "..." }` (or `"series_ticker": "..."`) only for categories that actually exist on Kalshi; leave unsupported categories as `null`.
+- **Polymarket:** Copy event slugs directly from live URLs into `collectors/markets.json`.
+- **Kalshi:** Set `event_ticker` (or `series_ticker`) only for categories that exist on Kalshi; leave unsupported ones `null`.
 - **Pre-nom (`"phase": "open"`) → Official Nominees (`"phase": "locked"`):**
-  1. Deactivate non-nominated contenders (`UPDATE contenders SET is_active = FALSE WHERE ...`). Already-mapped eliminated contenders are silently skipped on future polls while retaining historical chart data.
-  2. Promote any surprise nominees via `pnpm map:promote`.
-  3. Set `"phase": "locked"` and `"quarantine_min_prob_pct": 0.0` for that show in `collectors/markets.json`.
+  1. Deactivate non-nominated contenders (`UPDATE contenders SET is_active = FALSE WHERE ...`).
+  2. Set `"phase": "locked"`, `"auto_add_min_prob_pct": null`, and `"quarantine_min_prob_pct": 0.0` in `collectors/markets.json`.

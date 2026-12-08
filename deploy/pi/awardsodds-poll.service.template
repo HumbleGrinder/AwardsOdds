@@ -1,0 +1,19 @@
+[Unit]
+Description=AwardsOdds Polymarket & Kalshi DB-Only Poll
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=__USER__
+Group=__GROUP__
+WorkingDirectory=__REPO_ROOT__
+Environment=HOME=__HOME__
+Environment=BOTS_VENV=__HOME__/bots-venv
+ExecStart=__REPO_ROOT__/deploy/pi/run-poll-and-sync.sh --no-sync
+Nice=10
+IOSchedulingClass=idle
+MemoryMax=256M
+TimeoutStartSec=180
+StandardOutput=journal
+StandardError=journal

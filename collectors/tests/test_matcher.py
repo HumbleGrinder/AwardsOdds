@@ -106,7 +106,6 @@ class MatcherTests(unittest.TestCase):
         self.assertTrue(
             should_write_snapshot(last, Decimal("35.05"), t0 + timedelta(hours=4))
         )
-        # UTC midnight rollover triggers write even if < 4h and flat
         late_night = LastSnapshot(
             prob_pct=Decimal("35.00"),
             captured_at=datetime(2026, 12, 7, 23, 30, tzinfo=timezone.utc),
@@ -122,37 +121,34 @@ class MatcherTests(unittest.TestCase):
             )
         )
 
-    def test_three_tier_resolution_open_phase(self) -> None:
+    def test_open_phase_quarantine_and_inactive_non_resurrection(self) -> None:
         ctx = _make_context()
         now = datetime(2026, 12, 7, 18, 0, tzinfo=timezone.utc)
         show_cfg = {
             "phase": "open",
+            "auto_add_min_prob_pct": 2.0,
             "quarantine_min_prob_pct": 1.5,
-            "ignore_labels": ["Other", "Field"],
+            "ignore_labels": ["Other", "Field", "Tie"],
         }
 
         quotes = [
-            # Tier 1 active hit
             MarketQuote("polymarket", "oscars", "best-picture", "pm-mapped-active", "The Odyssey", Decimal("34.50")),
-            # Tier 1 inactive contender -> silently skipped
             MarketQuote("polymarket", "oscars", "best-picture", "pm-dropped", "Dropped Film", Decimal("0.50")),
-            # Tier 2 unambiguous accent match
+            # Unmapped quote matching an inactive contender by name must NOT resurrect or quarantine
+            MarketQuote("kalshi", "oscars", "best-picture", "KX-DROPPED", "Dropped Film", Decimal("5.00")),
             MarketQuote("polymarket", "oscars", "best-actor", "pm-chalamet", "Timothee Chalamet (Dune)", Decimal("19.00")),
-            # Tier 2 unambiguous conjunction match
             MarketQuote("polymarket", "oscars", "best-director", "pm-lord", "Phil Lord or Christopher Miller", Decimal("8.00")),
-            # Tier 2 ambiguous match -> falls through to Tier 3 quarantine
+            # Ambiguous match stays quarantined instead of auto-adding duplicate
             MarketQuote("polymarket", "oscars", "best-picture", "pm-ambig", "Avatar", Decimal("6.00")),
-            # Tier 3 ignored label
             MarketQuote("polymarket", "oscars", "best-picture", "pm-other", "Other", Decimal("12.00")),
-            # Tier 3 previously resolved=TRUE
             MarketQuote("polymarket", "oscars", "best-picture", "pm-muted-before", "Old Noise", Decimal("5.00")),
-            # Tier 3 below open floor (1.5%)
+            # Between [1.5%, 2.0%) -> quarantined without auto-adding
+            MarketQuote("polymarket", "oscars", "best-picture", "pm-mid", "Mid Quarantine", Decimal("1.75")),
+            # Below 1.5% -> dropped silently
             MarketQuote("polymarket", "oscars", "best-picture", "pm-tiny", "Tiny Longshot", Decimal("0.90")),
-            # Tier 3 above open floor -> quarantined
-            MarketQuote("polymarket", "oscars", "best-picture", "pm-emerging", "Emerging Indie", Decimal("4.20")),
         ]
 
-        snaps, new_maps, unmapped, stats = resolve_quotes_for_source(
+        snaps, new_contenders, new_maps, unmapped, stats = resolve_quotes_for_source(
             ctx=ctx,
             show_cfg=show_cfg,
             source="polymarket",
@@ -163,34 +159,129 @@ class MatcherTests(unittest.TestCase):
         )
 
         self.assertEqual([s.contender_id for s in snaps], [1, 3, 4])
-        self.assertEqual([(m.external_id, m.contender_id) for m in new_maps], [("pm-chalamet", 3), ("pm-lord", 4)])
-        self.assertEqual([(u.external_id, u.raw_odds) for u in unmapped], [("pm-ambig", "6.0%"), ("pm-emerging", "4.2%")])
-        self.assertEqual(stats["skipped_inactive"], 1)
+        self.assertEqual(new_contenders, [])
+        self.assertEqual(
+            [(m.external_id, m.contender_id) for m in new_maps],
+            [("pm-chalamet", 3), ("pm-lord", 4)],
+        )
+        self.assertEqual(
+            [(u.external_id, u.raw_odds) for u in unmapped],
+            [("pm-ambig", "6.0%"), ("pm-mid", "1.8%")],
+        )
+        self.assertEqual(stats["skipped_inactive"], 2)
         self.assertEqual(stats["skipped_ignored"], 2)
         self.assertEqual(stats["skipped_below_floor"], 1)
 
-    def test_locked_phase_quarantines_all_unmapped_even_low_prob(self) -> None:
+    def test_open_phase_auto_add_and_cross_exchange_aliases_share_temp_id(self) -> None:
         ctx = _make_context()
         now = datetime(2026, 12, 7, 18, 0, tzinfo=timezone.utc)
         show_cfg = {
-            "phase": "locked",
-            "quarantine_min_prob_pct": 0.0,
-            "ignore_labels": ["Other"],
+            "phase": "open",
+            "auto_add_min_prob_pct": 2.0,
+            "quarantine_min_prob_pct": 1.5,
+            "ignore_labels": ["Other", "Tie"],
+            "aliases": {
+                "the-black-ball": {
+                    "canonical_slug": "la-bola-negra",
+                    "canonical_name": "La Bola Negra",
+                },
+                "lance-oppenheim": {
+                    "canonical_slug": "nathan-fielder-and-lance-oppenheim",
+                    "canonical_name": "Nathan Fielder & Lance Oppenheim",
+                },
+            },
         }
-        quotes = [
-            MarketQuote("kalshi", "oscars", "best-picture", "KX-SURPRISE", "Surprise Nominee", Decimal("0.80")),
+
+        pm_quotes = [
+            MarketQuote("polymarket", "oscars", "best-picture", "pm-bola", "La Bola Negra", Decimal("10.50")),
+            MarketQuote("polymarket", "oscars", "best-director", "pm-lance", "Lance Oppenheim", Decimal("10.65")),
         ]
-        _, _, unmapped, _ = resolve_quotes_for_source(
+        pm_snaps, pm_new_contenders, pm_new_maps, pm_unmapped, _ = resolve_quotes_for_source(
             ctx=ctx,
+            show_cfg=show_cfg,
+            source="polymarket",
+            quotes=pm_quotes,
+            now=now,
+            min_delta_pct=Decimal("0.30"),
+            heartbeat_hours=4.0,
+        )
+
+        self.assertEqual(len(pm_new_contenders), 2)
+        self.assertEqual(pm_new_contenders[0].slug, "la-bola-negra")
+        self.assertEqual(pm_new_contenders[0].temp_id, -1)
+        self.assertEqual(pm_new_contenders[1].slug, "nathan-fielder-and-lance-oppenheim")
+        self.assertEqual(pm_new_contenders[1].name, "Nathan Fielder & Lance Oppenheim")
+        self.assertEqual(pm_new_contenders[1].temp_id, -2)
+        self.assertEqual(pm_unmapped, [])
+        self.assertEqual([s.contender_id for s in pm_snaps], [-1, -2])
+
+        # Same run: Kalshi sees alias "The Black Ball" and comma co-directors -> binds to shared temp_ids -1 and -2!
+        kx_quotes = [
+            MarketQuote("kalshi", "oscars", "best-picture", "KX-BLA", "The Black Ball", Decimal("10.50")),
+            MarketQuote("kalshi", "oscars", "best-director", "KX-NAT", "Nathan Fielder, Lance Oppenheim", Decimal("25.50")),
+        ]
+        kx_snaps, kx_new_contenders, kx_new_maps, kx_unmapped, _ = resolve_quotes_for_source(
+            ctx=ctx,
+            show_cfg=show_cfg,
+            source="kalshi",
+            quotes=kx_quotes,
+            now=now,
+            min_delta_pct=Decimal("0.30"),
+            heartbeat_hours=4.0,
+        )
+
+        self.assertEqual(kx_new_contenders, [])
+        self.assertEqual(kx_unmapped, [])
+        self.assertEqual([(m.external_id, m.contender_id) for m in kx_new_maps], [("KX-BLA", -1), ("KX-NAT", -2)])
+        self.assertEqual([s.contender_id for s in kx_snaps], [-1, -2])
+        self.assertEqual(len(pm_new_maps), 2)
+
+    def test_locked_phase_quarantines_normally_and_auto_adds_when_bootstrap_locked(self) -> None:
+        show_cfg = {
+            "phase": "locked",
+            "auto_add_min_prob_pct": None,
+            "quarantine_min_prob_pct": 0.0,
+            "ignore_labels": ["Other", "Tie"],
+        }
+        now = datetime(2026, 12, 7, 18, 0, tzinfo=timezone.utc)
+        quotes = [
+            MarketQuote("kalshi", "critics-choice", "best-picture", "KX-TIE", "Tie", Decimal("1.00")),
+            MarketQuote("kalshi", "critics-choice", "best-picture", "KX-SURPRISE", "Surprise Nominee", Decimal("0.80")),
+        ]
+
+        ctx_normal = _make_context()
+        _, new_contenders, _, unmapped, stats = resolve_quotes_for_source(
+            ctx=ctx_normal,
             show_cfg=show_cfg,
             source="kalshi",
             quotes=quotes,
             now=now,
             min_delta_pct=Decimal("0.30"),
             heartbeat_hours=4.0,
+            bootstrap_locked=False,
         )
+        self.assertEqual(new_contenders, [])
         self.assertEqual(len(unmapped), 1)
         self.assertEqual(unmapped[0].external_id, "KX-SURPRISE")
+        self.assertEqual(stats["skipped_ignored"], 1)
+
+        ctx_boot = _make_context()
+        snaps, new_contenders_b, new_maps_b, unmapped_b, stats_b = resolve_quotes_for_source(
+            ctx=ctx_boot,
+            show_cfg=show_cfg,
+            source="kalshi",
+            quotes=quotes,
+            now=now,
+            min_delta_pct=Decimal("0.30"),
+            heartbeat_hours=4.0,
+            bootstrap_locked=True,
+        )
+        self.assertEqual(unmapped_b, [])
+        self.assertEqual(len(new_contenders_b), 1)
+        self.assertEqual(new_contenders_b[0].slug, "surprise-nominee")
+        self.assertEqual(len(new_maps_b), 1)
+        self.assertEqual(len(snaps), 1)
+        self.assertEqual(stats_b["skipped_ignored"], 1)
 
 
 if __name__ == "__main__":

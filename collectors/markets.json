@@ -11,16 +11,32 @@
     "oscars": {
       "enabled": true,
       "phase": "open",
+      "auto_add_min_prob_pct": 2.0,
       "quarantine_min_prob_pct": 1.5,
       "ignore_labels": [
         "Other",
         "Field",
+        "Tie",
         "Any Other",
         "Any Other Film",
         "Any Other Person",
         "None of the above",
         "No Winner"
       ],
+      "aliases": {
+        "the-black-ball": {
+          "canonical_slug": "la-bola-negra",
+          "canonical_name": "La Bola Negra"
+        },
+        "lance-oppenheim": {
+          "canonical_slug": "nathan-fielder-and-lance-oppenheim",
+          "canonical_name": "Nathan Fielder & Lance Oppenheim"
+        },
+        "the-further-mis-adventures-of-cliff-booth": {
+          "canonical_slug": "the-adventures-of-cliff-booth",
+          "canonical_name": "The Adventures of Cliff Booth"
+        }
+      },
       "categories": {
         "best-picture": {
           "polymarket": {
@@ -55,25 +71,33 @@
           }
         },
         "best-supporting-actor": {
-          "polymarket": null,
+          "polymarket": {
+            "event_slug": "oscars-2027-best-supporting-actor-winner-1754500000000"
+          },
           "kalshi": {
             "event_ticker": "KXOSCARSUPACTO-27"
           }
         },
         "best-supporting-actress": {
-          "polymarket": null,
+          "polymarket": {
+            "event_slug": "oscars-2027-best-supporting-actress-winner-1754500000000"
+          },
           "kalshi": {
             "event_ticker": "KXOSCARSUPACTR-27"
           }
         },
         "best-original-screenplay": {
-          "polymarket": null,
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-screenplay-winner-1754500000000"
+          },
           "kalshi": {
             "event_ticker": "KXOSCARSPLAY-27"
           }
         },
         "best-adapted-screenplay": {
-          "polymarket": null,
+          "polymarket": {
+            "event_slug": "oscars-2027-best-adapted-screenplay-winner-1754500000000"
+          },
           "kalshi": {
             "event_ticker": "KXOSCARASPLAY-27"
           }
@@ -83,11 +107,19 @@
     "critics-choice": {
       "enabled": true,
       "phase": "locked",
+      "auto_add_min_prob_pct": null,
       "quarantine_min_prob_pct": 0.0,
       "ignore_labels": [
         "Other",
-        "Field"
+        "Field",
+        "Tie"
       ],
+      "aliases": {
+        "the-black-ball": {
+          "canonical_slug": "la-bola-negra",
+          "canonical_name": "La Bola Negra"
+        }
+      },
       "categories": {
         "best-picture": {
           "polymarket": {

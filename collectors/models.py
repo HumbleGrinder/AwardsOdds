@@ -30,6 +30,17 @@ class ContenderRecord:
 
 
 @dataclass(frozen=True)
+class ContenderCreate:
+    temp_id: int
+    category_id: int
+    category_slug: str
+    slug: str
+    name: str
+    film_sub: str
+    has_pic: bool
+
+
+@dataclass(frozen=True)
 class LastSnapshot:
     prob_pct: Decimal
     captured_at: datetime
@@ -46,6 +57,7 @@ class ShowContext:
     mappings: dict[tuple[str, str], int]
     resolved_unmapped: set[tuple[str, str]]
     latest_snapshots: dict[tuple[int, str], LastSnapshot]
+    next_temp_id: int = -1
 
 
 @dataclass(frozen=True)
@@ -85,6 +97,7 @@ class SourceRunPlan:
     source: str
     status: str
     fetched_count: int = 0
+    new_contenders: list[ContenderCreate] = field(default_factory=list)
     snapshots: list[SnapshotInsert] = field(default_factory=list)
     new_mappings: list[MappingInsert] = field(default_factory=list)
     unmapped: list[UnmappedUpsert] = field(default_factory=list)

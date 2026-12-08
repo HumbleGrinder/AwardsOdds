@@ -189,10 +189,42 @@ def load_show_contexts(dsn: str, show_slugs: list[str]) -> dict[str, ShowContext
     return contexts
 
 
-def persist_source_run(conn: Any, plan: SourceRunPlan) -> None:
+def persist_source_run(
+    conn: Any,
+    plan: SourceRunPlan,
+    resolved_temp_ids: dict[int, int] | None = None,
+) -> None:
     error_message = "; ".join(plan.errors)[:2000] if plan.errors else None
+    local_resolved: dict[int, int] = {}
+
+    def _resolve_id(contender_id: int) -> int:
+        if contender_id >= 0:
+            return contender_id
+        if contender_id in local_resolved:
+            return local_resolved[contender_id]
+        if resolved_temp_ids is not None and contender_id in resolved_temp_ids:
+            return resolved_temp_ids[contender_id]
+        raise RuntimeError(f"Unresolved temporary contender_id={contender_id}")
+
     with conn.transaction():
         with conn.cursor() as cur:
+            for c in plan.new_contenders:
+                cur.execute(
+                    """
+                    INSERT INTO contenders (category_id, slug, name, film_sub, has_pic, is_active)
+                    VALUES (%s, %s, %s, %s, %s, TRUE)
+                    ON CONFLICT (category_id, slug) DO UPDATE SET
+                      name = EXCLUDED.name,
+                      film_sub = CASE WHEN EXCLUDED.film_sub <> '' THEN EXCLUDED.film_sub ELSE contenders.film_sub END
+                    RETURNING id
+                    """,
+                    (c.category_id, c.slug, c.name, c.film_sub, c.has_pic),
+                )
+                row = cur.fetchone()
+                if not row:
+                    raise RuntimeError(f"Failed to upsert contender {c.category_slug}::{c.slug}")
+                local_resolved[c.temp_id] = int(row[0])
+
             if plan.new_mappings:
                 cur.executemany(
                     """
@@ -203,9 +235,23 @@ def persist_source_run(conn: Any, plan: SourceRunPlan) -> None:
                       contender_id = EXCLUDED.contender_id
                     """,
                     [
-                        (m.show_id, m.source, m.external_id, m.external_name, m.contender_id)
+                        (
+                            m.show_id,
+                            m.source,
+                            m.external_id,
+                            m.external_name,
+                            _resolve_id(m.contender_id),
+                        )
                         for m in plan.new_mappings
                     ],
+                )
+                cur.executemany(
+                    """
+                    UPDATE unmapped_outcomes
+                    SET resolved = TRUE
+                    WHERE show_id = %s AND source = %s AND external_id = %s AND resolved = FALSE
+                    """,
+                    [(m.show_id, m.source, m.external_id) for m in plan.new_mappings],
                 )
 
             if plan.snapshots:
@@ -216,7 +262,7 @@ def persist_source_run(conn: Any, plan: SourceRunPlan) -> None:
                     """,
                     [
                         (
-                            s.contender_id,
+                            _resolve_id(s.contender_id),
                             s.source,
                             s.prob_pct,
                             s.bid_pct,
@@ -269,15 +315,19 @@ def persist_source_run(conn: Any, plan: SourceRunPlan) -> None:
                 ),
             )
 
+    if resolved_temp_ids is not None and local_resolved:
+        resolved_temp_ids.update(local_resolved)
+
 
 def persist_all_runs(dsn: str, plans: list[SourceRunPlan]) -> list[str]:
     if not plans:
         return []
     db_errors: list[str] = []
+    resolved_temp_ids: dict[int, int] = {}
     with open_connection(dsn) as conn:
         for plan in plans:
             try:
-                persist_source_run(conn, plan)
+                persist_source_run(conn, plan, resolved_temp_ids=resolved_temp_ids)
             except Exception as exc:
                 db_errors.append(f"{plan.show_slug}/{plan.source}: {exc}")
     return db_errors

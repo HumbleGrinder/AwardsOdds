@@ -13,6 +13,9 @@ _HUNDRED = Decimal("100.00")
 _LEADING_ARTICLE_RE = re.compile(r"^(?:the|a|an)\s+", re.IGNORECASE)
 _CONJUNCTION_RE = re.compile(r"\s+(?:&|and|or)\s+", re.IGNORECASE)
 _TRAILING_PAREN_RE = re.compile(r"^(.*?)\s*\(([^()]+)\)\s*$")
+_COMMA_PAIR_RE = re.compile(r"\s*,\s*")
+_PERSON_CONJ_DISPLAY_RE = re.compile(r"\s+(?:and|or)\s+", re.IGNORECASE)
+_NAME_SUFFIXES = frozenset({"jr", "sr", "ii", "iii", "iv", "v"})
 
 
 def strip_accents(value: str) -> str:
@@ -39,17 +42,43 @@ def extract_parenthetical_hint(value: str) -> tuple[str, str]:
     return prefix, hint
 
 
-def _keys_for_text(text: str) -> set[str]:
+def preferred_display_name(raw_name: str, is_person_cat: bool = False) -> tuple[str, str]:
+    if not is_person_cat:
+        return raw_name.strip(), ""
+
+    clean, hint = extract_parenthetical_hint(raw_name)
+    normalized = _PERSON_CONJ_DISPLAY_RE.sub(" & ", clean)
+    if "," in normalized:
+        parts = [p.strip() for p in normalized.split(",") if p.strip()]
+        if len(parts) >= 2:
+            rebuilt = [parts[0]]
+            for part in parts[1:]:
+                if part.rstrip(".").lower() in _NAME_SUFFIXES:
+                    rebuilt[-1] = f"{rebuilt[-1]}, {part}"
+                else:
+                    rebuilt.append(f"& {part}")
+            normalized = " ".join(rebuilt)
+    return normalized.strip(), hint
+
+
+def _keys_for_text(text: str, is_person_cat: bool = False) -> set[str]:
     cleaned = text.strip()
     if not cleaned:
         return set()
 
-    keys: set[str] = set()
+    candidates: list[str] = []
     no_article = _LEADING_ARTICLE_RE.sub("", cleaned).strip()
     conj_full = _CONJUNCTION_RE.sub(" and ", cleaned)
     conj_no_article = _LEADING_ARTICLE_RE.sub("", conj_full).strip()
+    candidates.extend((cleaned, no_article, conj_full, conj_no_article))
 
-    for candidate in (cleaned, no_article, conj_full, conj_no_article):
+    if is_person_cat and "," in cleaned:
+        comma_as_and = _CONJUNCTION_RE.sub(" and ", _COMMA_PAIR_RE.sub(" and ", cleaned))
+        comma_no_article = _LEADING_ARTICLE_RE.sub("", comma_as_and).strip()
+        candidates.extend((comma_as_and, comma_no_article))
+
+    keys: set[str] = set()
+    for candidate in candidates:
         slug = canonical_slug(candidate)
         if slug:
             keys.add(slug)
@@ -57,11 +86,11 @@ def _keys_for_text(text: str) -> set[str]:
 
 
 def match_keys(value: str, is_person_cat: bool = False) -> set[str]:
-    keys = _keys_for_text(value)
+    keys = _keys_for_text(value, is_person_cat=is_person_cat)
     if is_person_cat:
         prefix, _ = extract_parenthetical_hint(value)
         if prefix and prefix != value.strip():
-            keys.update(_keys_for_text(prefix))
+            keys.update(_keys_for_text(prefix, is_person_cat=True))
     return keys
 
 
@@ -132,8 +161,8 @@ def normalize_probability(
         not empty_book
         and clean_bid is not None
         and clean_ask is not None
-        and clean_bid > 0.0
-        and clean_ask < 100.0
+        and clean_ask > 0.0
+        and clean_bid < 100.0
         and (clean_ask - clean_bid) <= max_spread_pct
     ):
         prob = (clean_bid + clean_ask) / 2.0
@@ -145,6 +174,11 @@ def normalize_probability(
         ):
             return None, clean_bid_dec, clean_ask_dec
         prob = clean_last
+        if not empty_book:
+            if clean_bid is not None and prob < clean_bid:
+                prob = clean_bid
+            if clean_ask is not None and prob > clean_ask:
+                prob = clean_ask
     else:
         return None, clean_bid_dec, clean_ask_dec
 

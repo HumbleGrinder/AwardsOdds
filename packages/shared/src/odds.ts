@@ -248,6 +248,7 @@ export interface OutlierCandidateInput {
   cat: string;
   catSlug: string;
   pic: boolean;
+  img?: string;
   poly: number | null;
   bestBook: BookOffer | null;
 }
@@ -275,20 +276,22 @@ export function computeOutliers(
     if (off <= 0) continue;
 
     const dir: "LONG" | "SHORT" = diff > 0 ? "LONG" : "SHORT";
+    const item: OutlierItem = {
+      contenderId: c.contenderId,
+      name: c.name,
+      cat: c.cat,
+      catSlug: c.catSlug,
+      book: c.bestBook.book,
+      odds: c.bestBook.odds,
+      poly: roundTo(c.poly, 2),
+      off,
+      dir,
+      pic: c.pic,
+      ...(c.img ? { img: c.img } : {}),
+    };
     results.push({
       exactOff,
-      item: {
-        contenderId: c.contenderId,
-        name: c.name,
-        cat: c.cat,
-        catSlug: c.catSlug,
-        book: c.bestBook.book,
-        odds: c.bestBook.odds,
-        poly: roundTo(c.poly, 2),
-        off,
-        dir,
-        pic: c.pic,
-      },
+      item,
     });
   }
 

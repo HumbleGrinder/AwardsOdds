@@ -26,7 +26,9 @@
           "poly": 98.4,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-odyssey.jpg",
+          "backdrop": "/images/backdrops/the-odyssey.jpg"
         },
         {
           "id": 43,
@@ -40,7 +42,9 @@
           "poly": 97,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
         },
         {
           "id": 44,
@@ -54,7 +58,9 @@
           "poly": 95.7,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/project-hail-mary.jpg",
+          "backdrop": "/images/backdrops/project-hail-mary.jpg"
         },
         {
           "id": 45,
@@ -68,7 +74,9 @@
           "poly": 94.9,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/la-bola-negra.jpg",
+          "backdrop": "/images/backdrops/la-bola-negra.jpg"
         },
         {
           "id": 46,
@@ -82,7 +90,9 @@
           "poly": 94,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-invite.jpg",
+          "backdrop": "/images/backdrops/the-invite.jpg"
         },
         {
           "id": 47,
@@ -96,7 +106,9 @@
           "poly": 86.2,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/fjording.jpg",
+          "backdrop": "/images/backdrops/fjording.jpg"
         },
         {
           "id": 48,
@@ -110,7 +122,9 @@
           "poly": 81.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/disclosure-day.jpg",
+          "backdrop": "/images/backdrops/disclosure-day.jpg"
         },
         {
           "id": 49,
@@ -124,7 +138,9 @@
           "poly": 76,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-social-reckoning.jpg",
+          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
         },
         {
           "id": 50,
@@ -138,7 +154,9 @@
           "poly": 68.4,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
+          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
         },
         {
           "id": 51,
@@ -152,7 +170,9 @@
           "poly": 33.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/dune-part-three.jpg",
+          "backdrop": "/images/backdrops/dune-part-three.jpg"
         },
         {
           "id": 52,
@@ -166,7 +186,9 @@
           "poly": 13.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/digger.jpg",
+          "backdrop": "/images/backdrops/digger.jpg"
         },
         {
           "id": 53,
@@ -180,7 +202,9 @@
           "poly": 8.4,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/werwulf.jpg",
+          "backdrop": "/images/backdrops/werwulf.jpg"
         },
         {
           "id": 54,
@@ -194,7 +218,9 @@
           "poly": 4.2,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/misty-green.jpg",
+          "backdrop": "/images/backdrops/misty-green.jpg"
         }
       ],
       "slotLimit": 10
@@ -217,7 +243,8 @@
           "poly": 94,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/christopher-nolan.jpg"
         },
         {
           "id": 56,
@@ -231,7 +258,8 @@
           "poly": 82,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/martin-mcdonagh.jpg"
         },
         {
           "id": 57,
@@ -245,7 +273,8 @@
           "poly": 74.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/steven-spielberg.jpg"
         },
         {
           "id": 58,
@@ -259,7 +288,8 @@
           "poly": 58,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/denis-villeneuve.jpg"
         },
         {
           "id": 59,
@@ -273,7 +303,8 @@
           "poly": 49.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/alejandro-g-inarritu.jpg"
         },
         {
           "id": 60,
@@ -287,7 +318,8 @@
           "poly": 34,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/pedro-almodovar.jpg"
         },
         {
           "id": 61,
@@ -301,7 +333,8 @@
           "poly": 16.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/robert-eggers.jpg"
         }
       ],
       "slotLimit": 5
@@ -324,7 +357,8 @@
           "poly": 88.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/matt-damon.jpg"
         },
         {
           "id": 63,
@@ -338,7 +372,8 @@
           "poly": 79,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/colin-farrell.jpg"
         },
         {
           "id": 64,
@@ -352,7 +387,8 @@
           "poly": 72,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/ryan-gosling.jpg"
         },
         {
           "id": 65,
@@ -366,7 +402,8 @@
           "poly": 61.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/timothee-chalamet.jpg"
         },
         {
           "id": 66,
@@ -380,7 +417,8 @@
           "poly": 44,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/tom-cruise.jpg"
         },
         {
           "id": 67,
@@ -394,7 +432,8 @@
           "poly": 38,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/jeremy-strong.jpg"
         },
         {
           "id": 68,
@@ -408,7 +447,8 @@
           "poly": 24.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/brad-pitt.jpg"
         }
       ],
       "slotLimit": 5
@@ -431,7 +471,8 @@
           "poly": 84,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/zendaya.jpg"
         },
         {
           "id": 70,
@@ -445,7 +486,8 @@
           "poly": 76.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/emily-blunt.jpg"
         },
         {
           "id": 71,
@@ -459,7 +501,8 @@
           "poly": 69,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/olivia-wilde.jpg"
         },
         {
           "id": 72,
@@ -473,7 +516,8 @@
           "poly": 62,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/renate-reinsve.jpg"
         },
         {
           "id": 73,
@@ -487,7 +531,8 @@
           "poly": 41.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/jodie-comer.jpg"
         },
         {
           "id": 74,
@@ -501,7 +546,8 @@
           "poly": 22,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/lily-rose-depp.jpg"
         }
       ],
       "slotLimit": 5
@@ -524,7 +570,8 @@
           "poly": 81,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/tom-holland.jpg"
         },
         {
           "id": 76,
@@ -538,7 +585,8 @@
           "poly": 74,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/sam-rockwell.jpg"
         },
         {
           "id": 77,
@@ -552,7 +600,8 @@
           "poly": 63,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/seth-rogen.jpg"
         },
         {
           "id": 78,
@@ -566,7 +615,8 @@
           "poly": 54,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/robert-pattinson.jpg"
         },
         {
           "id": 79,
@@ -580,7 +630,8 @@
           "poly": 42.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/colin-firth.jpg"
         },
         {
           "id": 80,
@@ -594,7 +645,8 @@
           "poly": 28,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/john-malkovich.jpg"
         }
       ],
       "slotLimit": 5
@@ -617,7 +669,8 @@
           "poly": 83.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/anne-hathaway.jpg"
         },
         {
           "id": 82,
@@ -631,7 +684,8 @@
           "poly": 68,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/penelope-cruz.jpg"
         },
         {
           "id": 83,
@@ -645,7 +699,8 @@
           "poly": 59,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/parker-posey.jpg"
         },
         {
           "id": 84,
@@ -659,7 +714,8 @@
           "poly": 46.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/sandra-bullock.jpg"
         },
         {
           "id": 85,
@@ -673,7 +729,8 @@
           "poly": 38.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/florence-pugh.jpg"
         },
         {
           "id": 86,
@@ -687,7 +744,8 @@
           "poly": 24,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/people/charlize-theron.jpg"
         }
       ],
       "slotLimit": 5
@@ -710,7 +768,9 @@
           "poly": 91,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
         },
         {
           "id": 88,
@@ -724,7 +784,9 @@
           "poly": 78,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/disclosure-day.jpg",
+          "backdrop": "/images/backdrops/disclosure-day.jpg"
         },
         {
           "id": 89,
@@ -738,7 +800,9 @@
           "poly": 71,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/la-bola-negra.jpg",
+          "backdrop": "/images/backdrops/la-bola-negra.jpg"
         },
         {
           "id": 90,
@@ -752,7 +816,9 @@
           "poly": 64,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/fjording.jpg",
+          "backdrop": "/images/backdrops/fjording.jpg"
         },
         {
           "id": 91,
@@ -766,7 +832,9 @@
           "poly": 45,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/digger.jpg",
+          "backdrop": "/images/backdrops/digger.jpg"
         },
         {
           "id": 92,
@@ -780,7 +848,9 @@
           "poly": 19,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/werwulf.jpg",
+          "backdrop": "/images/backdrops/werwulf.jpg"
         }
       ],
       "slotLimit": 5
@@ -803,7 +873,9 @@
           "poly": 93,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-odyssey.jpg",
+          "backdrop": "/images/backdrops/the-odyssey.jpg"
         },
         {
           "id": 94,
@@ -817,7 +889,9 @@
           "poly": 86,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/project-hail-mary.jpg",
+          "backdrop": "/images/backdrops/project-hail-mary.jpg"
         },
         {
           "id": 95,
@@ -831,7 +905,9 @@
           "poly": 77,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-invite.jpg",
+          "backdrop": "/images/backdrops/the-invite.jpg"
         },
         {
           "id": 96,
@@ -845,7 +921,9 @@
           "poly": 68.5,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-social-reckoning.jpg",
+          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
         },
         {
           "id": 97,
@@ -859,7 +937,9 @@
           "poly": 52,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
+          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
         },
         {
           "id": 98,
@@ -873,7 +953,9 @@
           "poly": 34,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/dune-part-three.jpg",
+          "backdrop": "/images/backdrops/dune-part-three.jpg"
         }
       ],
       "slotLimit": 5

@@ -65,6 +65,8 @@ export const ContenderItemSchema = z.object({
   name: z.string().min(1),
   sub: z.string(),
   pic: z.boolean(),
+  img: z.string().min(1).optional(),
+  backdrop: z.string().min(1).optional(),
   pct: z.number().min(0).max(100),
   chg: z.number(),
   kalshi: z.number().min(0).max(100).nullable(),
@@ -97,6 +99,7 @@ export const OutlierItemSchema = z.object({
   off: z.number().min(0),
   dir: z.enum(["LONG", "SHORT"]),
   pic: z.boolean(),
+  img: z.string().min(1).optional(),
 });
 
 export type OutlierItem = z.infer<typeof OutlierItemSchema>;

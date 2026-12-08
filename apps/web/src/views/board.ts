@@ -100,7 +100,7 @@ export function renderBoardPage(
       </main>
 
       <footer class="site-footer">
-        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though.
+        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though. · imagery via TMDB
       </footer>
     </div>
   `;

@@ -17,6 +17,7 @@
     "db:clear-mock": "pnpm --filter @awardsodds/publisher db:clear-mock",
     "db:import-override": "pnpm --filter @awardsodds/publisher db:import-override",
     "publish:data": "pnpm --filter @awardsodds/publisher publish:data",
+    "images:sync": "pnpm --filter @awardsodds/publisher images:sync",
     "pi:sync": "pnpm --filter @awardsodds/publisher pi:sync",
     "map:list": "pnpm --filter @awardsodds/publisher map:list",
     "map:link": "pnpm --filter @awardsodds/publisher map:link",

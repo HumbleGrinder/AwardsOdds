@@ -24,6 +24,12 @@ import {
   type ShowsIndex,
 } from "@awardsodds/shared";
 import { createDbClient, REPO_ROOT } from "./db.js";
+import {
+  DEFAULT_WEB_PUBLIC_DIR,
+  loadMediaManifest,
+  resolveVerifiedContenderMedia,
+  type MediaManifest,
+} from "./media-manifest.js";
 
 export interface CompiledSnapshots {
   showsIndex: ShowsIndex;
@@ -57,6 +63,8 @@ export interface RawShowDataInput {
       name: string;
       filmSub: string;
       hasPic: boolean;
+      imageUrl?: string | null;
+      backdropUrl?: string | null;
       marketSnapshots: Array<{
         source: "polymarket" | "kalshi";
         probPct: number;
@@ -145,10 +153,13 @@ function buildHybridSeries(
  */
 export function compileAllSnapshots(
   rawShows: RawShowDataInput[],
-  refDate: Date = new Date()
+  refDate: Date = new Date(),
+  mediaOpts?: { manifest?: MediaManifest; publicDir?: string }
 ): CompiledSnapshots {
   const refMs = refDate.getTime();
   const generatedAt = refDate.toISOString();
+  const mediaManifest = mediaOpts?.manifest ?? loadMediaManifest();
+  const publicDir = mediaOpts?.publicDir ?? DEFAULT_WEB_PUBLIC_DIR;
   const target24hMs = refMs - 24 * 3600 * 1000;
   const minWindow24hMs = refMs - 36 * 3600 * 1000;
   const maxWindow24hMs = refMs - 18 * 3600 * 1000;
@@ -239,12 +250,23 @@ export function compileAllSnapshots(
           }
         }
 
+        const media = resolveVerifiedContenderMedia(
+          contender.slug,
+          contender.hasPic,
+          contender.imageUrl,
+          contender.backdropUrl,
+          mediaManifest,
+          publicDir
+        );
+
         contenderItems.push({
           id: contender.id,
           slug: contender.slug,
           name: contender.name,
           sub: contender.filmSub,
           pic: contender.hasPic,
+          ...(media.img ? { img: media.img } : {}),
+          ...(media.backdrop ? { backdrop: media.backdrop } : {}),
           pct,
           chg,
           kalshi: kalshiPct,
@@ -269,6 +291,7 @@ export function compileAllSnapshots(
           cat: cat.shortName,
           catSlug: cat.slug,
           pic: contender.hasPic,
+          ...(media.img ? { img: media.img } : {}),
           poly: polyPct,
           bestBook: best,
         });
@@ -569,21 +592,41 @@ export async function fetchRawShowsFromPostgres(): Promise<RawShowDataInput[]> {
       ORDER BY sort_order ASC, id ASC
     `;
 
-    const contenders = await sql<
-      Array<{
-        id: number;
-        category_id: number;
-        slug: string;
-        name: string;
-        film_sub: string | null;
-        has_pic: boolean;
-      }>
-    >`
-      SELECT id, category_id, slug, name, film_sub, has_pic
-      FROM contenders
-      WHERE is_active = TRUE
-      ORDER BY id ASC
-    `;
+    let contenders: Array<{
+      id: number;
+      category_id: number;
+      slug: string;
+      name: string;
+      film_sub: string | null;
+      has_pic: boolean;
+      image_url: string | null;
+      backdrop_url: string | null;
+    }>;
+    try {
+      contenders = await sql`
+        SELECT id, category_id, slug, name, film_sub, has_pic, image_url, backdrop_url
+        FROM contenders
+        WHERE is_active = TRUE
+        ORDER BY id ASC
+      `;
+    } catch {
+      const legacy = await sql<
+        Array<{
+          id: number;
+          category_id: number;
+          slug: string;
+          name: string;
+          film_sub: string | null;
+          has_pic: boolean;
+        }>
+      >`
+        SELECT id, category_id, slug, name, film_sub, has_pic
+        FROM contenders
+        WHERE is_active = TRUE
+        ORDER BY id ASC
+      `;
+      contenders = legacy.map((c) => ({ ...c, image_url: null, backdrop_url: null }));
+    }
 
     const catalysts = await sql<
       Array<{
@@ -684,6 +727,8 @@ export async function fetchRawShowsFromPostgres(): Promise<RawShowDataInput[]> {
         name: c.name,
         filmSub: c.film_sub ?? "",
         hasPic: c.has_pic,
+        imageUrl: c.image_url,
+        backdropUrl: c.backdrop_url,
         marketSnapshots: snapsByContender.get(c.id) ?? [],
         bookQuotes: quotesByContender.get(c.id) ?? [],
       });

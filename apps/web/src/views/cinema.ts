@@ -98,7 +98,7 @@ export function renderOutliersSection(outliers: OutlierItem[]): string {
                   <span class="dir-chip ${dirClass}">${esc(o.dir)}</span>
                 </div>
                 <div class="arb-body">
-                  ${renderMiniAvatar(o.name, o.pic, o.contenderId)}
+                  ${renderMiniAvatar(o.name, o.pic, o.contenderId, o.img)}
                   <div style="min-width:0">
                     <div class="arb-name">${esc(o.name)}</div>
                     <div class="arb-cat">${esc(o.cat)}</div>
@@ -160,7 +160,7 @@ function renderCategoryBlockInner(
       <span class="vf-corner c-bl"></span>
       <span class="vf-corner c-br"></span>
 
-      ${renderHeroVisual(active.name, active.pic, seedBase)}
+      ${renderHeroVisual(active.name, active.pic, seedBase, active.img, active.backdrop)}
       <div class="hero-scrim"></div>
       ${backLeaderHtml}
 
@@ -199,7 +199,7 @@ function renderCategoryBlockInner(
               aria-selected="${idx === safeIdx ? "true" : "false"}"
             >
               <div class="scell-head">
-                ${renderMiniAvatar(c.name, c.pic, catIdx * 17 + idx)}
+                ${renderMiniAvatar(c.name, c.pic, catIdx * 17 + idx, c.img)}
                 <div class="scell-meta">
                   <div class="scell-rank">#${idx + 1} · <span class="${itemChg.cls}">${esc(itemChg.text)}</span></div>
                   <div class="scell-name">${esc(c.name)}</div>

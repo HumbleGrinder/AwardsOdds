@@ -723,6 +723,62 @@ h2.cat {
   image-rendering: pixelated;
 }
 
+.hero-portrait-box.is-photo {
+  height: 86%;
+  aspect-ratio: 2 / 3;
+  margin-right: 4.5%;
+  align-items: center;
+  border: 2px solid rgba(255, 110, 199, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+  background: #14040a;
+  overflow: hidden;
+  opacity: 0.96;
+}
+
+.hero-poster-box {
+  height: 86%;
+  aspect-ratio: 2 / 3;
+  margin-right: 4.5%;
+  border: 2px solid rgba(255, 110, 199, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+  background: #14040a;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.hero-photo-person {
+  object-position: center 20%;
+}
+
+.hero-photo-poster {
+  object-position: center center;
+}
+
+/* Isolated 16:9 movie hero backdrop stage (controlled by USE_HERO_BACKDROPS) */
+.hero-backdrop-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #120309;
+  pointer-events: none;
+}
+
+.hero-backdrop-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 28%;
+  filter: saturate(0.95) contrast(1.04) brightness(0.84);
+}
+
 /* Wine gradient typographic stage for film categories */
 .phbg {
   position: absolute;
@@ -936,6 +992,18 @@ h2.cat {
 .scell-avatar svg {
   width: 100%;
   height: 100%;
+}
+
+.scell-avatar-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.scell-avatar-img.is-person {
+  object-position: center 20%;
 }
 
 .phbox {

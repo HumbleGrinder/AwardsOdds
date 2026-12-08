@@ -301,7 +301,7 @@ export function renderNominationsPage(
           slotRows.push(`
             <div class="ballot-slot filled">
               <span class="ballot-num">${slotNum}</span>
-              ${renderMiniAvatar(c.name, c.pic, c.id)}
+              ${renderMiniAvatar(c.name, c.pic, c.id, c.img)}
               <div class="ballot-slot-meta">
                 <div class="ballot-slot-name">${esc(c.name)}</div>
                 ${c.sub ? `<div class="ballot-slot-sub">${esc(c.sub)}</div>` : ""}
@@ -356,7 +356,7 @@ export function renderNominationsPage(
                           return `
                             <div class="ballot-full-row">
                               <span class="ballot-num">${String(idx + 1).padStart(2, "0")}</span>
-                              ${renderMiniAvatar(c.name, c.pic, c.id)}
+                              ${renderMiniAvatar(c.name, c.pic, c.id, c.img)}
                               <span class="ballot-full-name">${esc(c.name)}</span>
                               <span class="ballot-slot-pct">${esc(formatPctSummary(avg))}</span>
                             </div>
@@ -478,7 +478,7 @@ export function renderNominationsPage(
               </span>
             </div>
             <div class="nom-pick-body">
-              ${renderMiniAvatar(c.name, c.pic, c.id)}
+              ${renderMiniAvatar(c.name, c.pic, c.id, c.img)}
               <div style="min-width:0;flex:1">
                 <div class="nom-pick-name">${esc(c.name)}</div>
                 ${c.sub ? `<div class="nom-pick-sub">${esc(c.sub)}</div>` : ""}
@@ -577,7 +577,7 @@ export function renderNominationsPage(
         </main>
 
         <footer class="site-footer">
-          awardsodds.com · v5.2 pixel era · nominations isolated from winner markets
+          awardsodds.com · v5.2 pixel era · nominations isolated from winner markets · imagery via TMDB
         </footer>
         ${renderPosterModalHtml()}
       </div>

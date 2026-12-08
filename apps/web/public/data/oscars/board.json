@@ -145,7 +145,9 @@
               "imp": 33.9,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/the-odyssey.jpg",
+          "backdrop": "/images/backdrops/the-odyssey.jpg"
         },
         {
           "id": 100,
@@ -200,7 +202,9 @@
               "imp": 25,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
         },
         {
           "id": 101,
@@ -248,7 +252,9 @@
               "imp": 23.53,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/dune-part-three.jpg",
+          "backdrop": "/images/backdrops/dune-part-three.jpg"
         },
         {
           "id": 102,
@@ -296,7 +302,9 @@
               "imp": 11.76,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/fjord.jpg",
+          "backdrop": "/images/backdrops/fjord.jpg"
         },
         {
           "id": 103,
@@ -337,7 +345,9 @@
               "imp": 9.52,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/disclosure-day.jpg",
+          "backdrop": "/images/backdrops/disclosure-day.jpg"
         },
         {
           "id": 104,
@@ -378,7 +388,9 @@
               "imp": 7.69,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/digger.jpg",
+          "backdrop": "/images/backdrops/digger.jpg"
         }
       ]
     },
@@ -441,7 +453,8 @@
               "imp": 40.82,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/christopher-nolan.jpg"
         },
         {
           "id": 106,
@@ -482,7 +495,8 @@
               "imp": 22.73,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/martin-mcdonagh.jpg"
         },
         {
           "id": 107,
@@ -523,7 +537,8 @@
               "imp": 14.29,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/cristian-mungiu.jpg"
         },
         {
           "id": 108,
@@ -564,7 +579,8 @@
               "imp": 16.67,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/denis-villeneuve.jpg"
         },
         {
           "id": 109,
@@ -605,7 +621,8 @@
               "imp": 9.52,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/steven-spielberg.jpg"
         }
       ]
     },
@@ -661,7 +678,8 @@
               "imp": 32.79,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/colin-farrell.jpg"
         },
         {
           "id": 111,
@@ -709,7 +727,8 @@
               "imp": 30.3,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/matt-damon.jpg"
         },
         {
           "id": 112,
@@ -750,7 +769,8 @@
               "imp": 19.05,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/timothee-chalamet.jpg"
         },
         {
           "id": 113,
@@ -791,7 +811,8 @@
               "imp": 14.29,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/ryan-gosling.jpg"
         },
         {
           "id": 114,
@@ -832,7 +853,8 @@
               "imp": 10.53,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/tom-cruise.jpg"
         }
       ]
     },
@@ -888,7 +910,8 @@
               "imp": 34.48,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/renate-reinsve.jpg"
         },
         {
           "id": 116,
@@ -936,7 +959,8 @@
               "imp": 29.41,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/zendaya.jpg"
         },
         {
           "id": 117,
@@ -977,7 +1001,8 @@
               "imp": 19.05,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/emily-blunt.jpg"
         },
         {
           "id": 118,
@@ -1018,7 +1043,8 @@
               "imp": 12.5,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/sandra-huller.jpg"
         },
         {
           "id": 119,
@@ -1059,7 +1085,8 @@
               "imp": 8.33,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/lea-seydoux.jpg"
         }
       ]
     },
@@ -1115,7 +1142,8 @@
               "imp": 37.04,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/sam-rockwell.jpg"
         },
         {
           "id": 121,
@@ -1156,7 +1184,8 @@
               "imp": 27.4,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/robert-pattinson.jpg"
         },
         {
           "id": 122,
@@ -1197,7 +1226,8 @@
               "imp": 18.18,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/jeremy-strong.jpg"
         },
         {
           "id": 123,
@@ -1238,7 +1268,8 @@
               "imp": 11.76,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/paul-giamatti.jpg"
         },
         {
           "id": 124,
@@ -1266,7 +1297,8 @@
               "imp": 8.33,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/jesse-plemons.jpg"
         }
       ]
     },
@@ -1322,7 +1354,8 @@
               "imp": 35.09,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/anne-hathaway.jpg"
         },
         {
           "id": 126,
@@ -1363,7 +1396,8 @@
               "imp": 26.67,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/parker-posey.jpg"
         },
         {
           "id": 127,
@@ -1404,7 +1438,8 @@
               "imp": 18.52,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/lupita-nyongo.jpg"
         },
         {
           "id": 128,
@@ -1445,7 +1480,8 @@
               "imp": 12.5,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/isabella-rossellini.jpg"
         },
         {
           "id": 129,
@@ -1473,7 +1509,8 @@
               "imp": 9.09,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/people/margaret-qualley.jpg"
         }
       ]
     },
@@ -1522,7 +1559,9 @@
               "imp": 41.67,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
         },
         {
           "id": 131,
@@ -1563,7 +1602,9 @@
               "imp": 24.39,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/fjord.jpg",
+          "backdrop": "/images/backdrops/fjord.jpg"
         },
         {
           "id": 132,
@@ -1591,7 +1632,9 @@
               "imp": 17.86,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/the-drama.jpg",
+          "backdrop": "/images/backdrops/the-drama.jpg"
         },
         {
           "id": 133,
@@ -1619,7 +1662,9 @@
               "imp": 10.53,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/disclosure-day.jpg",
+          "backdrop": "/images/backdrops/disclosure-day.jpg"
         },
         {
           "id": 134,
@@ -1633,7 +1678,9 @@
           "poly": 5.3,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/digger.jpg",
+          "backdrop": "/images/backdrops/digger.jpg"
         }
       ]
     },
@@ -1682,7 +1729,9 @@
               "imp": 33.9,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/the-odyssey.jpg",
+          "backdrop": "/images/backdrops/the-odyssey.jpg"
         },
         {
           "id": 136,
@@ -1723,7 +1772,9 @@
               "imp": 30.3,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/the-social-reckoning.jpg",
+          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
         },
         {
           "id": 137,
@@ -1751,7 +1802,9 @@
               "imp": 18.52,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/project-hail-mary.jpg",
+          "backdrop": "/images/backdrops/project-hail-mary.jpg"
         },
         {
           "id": 138,
@@ -1779,7 +1832,9 @@
               "imp": 11.76,
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
-          ]
+          ],
+          "img": "/images/movies/dune-part-three.jpg",
+          "backdrop": "/images/backdrops/dune-part-three.jpg"
         },
         {
           "id": 139,
@@ -1793,7 +1848,9 @@
           "poly": 6.4,
           "best": null,
           "second": null,
-          "allBooks": []
+          "allBooks": [],
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
+          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
         }
       ]
     }
@@ -1809,7 +1866,8 @@
       "poly": 15.1,
       "off": 7.1,
       "dir": "SHORT",
-      "pic": false
+      "pic": false,
+      "img": "/images/movies/dune-part-three.jpg"
     },
     {
       "contenderId": 99,
@@ -1821,7 +1879,8 @@
       "poly": 34.8,
       "off": 6.2,
       "dir": "LONG",
-      "pic": false
+      "pic": false,
+      "img": "/images/movies/the-odyssey.jpg"
     },
     {
       "contenderId": 115,
@@ -1833,7 +1892,8 @@
       "poly": 35.6,
       "off": 5.3,
       "dir": "LONG",
-      "pic": true
+      "pic": true,
+      "img": "/images/people/renate-reinsve.jpg"
     },
     {
       "contenderId": 120,
@@ -1845,7 +1905,8 @@
       "poly": 38.4,
       "off": 5.1,
       "dir": "LONG",
-      "pic": true
+      "pic": true,
+      "img": "/images/people/sam-rockwell.jpg"
     },
     {
       "contenderId": 105,
@@ -1857,7 +1918,8 @@
       "poly": 41,
       "off": 4.6,
       "dir": "LONG",
-      "pic": true
+      "pic": true,
+      "img": "/images/people/christopher-nolan.jpg"
     },
     {
       "contenderId": 110,
@@ -1869,7 +1931,8 @@
       "poly": 33.4,
       "off": 4.4,
       "dir": "LONG",
-      "pic": true
+      "pic": true,
+      "img": "/images/people/colin-farrell.jpg"
     }
   ]
 }

@@ -86,14 +86,47 @@ export function filmMonogram(title: string): string {
     .join("");
 }
 
-export function renderHeroVisual(name: string, pic: boolean, seedIdx: number): string {
+/**
+ * Single kill-switch for 16:9 movie hero backdrops.
+ * Set to `false` (and optionally delete `apps/web/public/images/backdrops/`)
+ * to immediately fall back to framed 2:3 movie posters on all film hero stages.
+ */
+export const USE_HERO_BACKDROPS = true;
+
+export function renderHeroVisual(
+  name: string,
+  pic: boolean,
+  seedIdx: number,
+  img?: string,
+  backdrop?: string
+): string {
   if (pic) {
+    if (img) {
+      return `<div class="hero-art-layer"><div class="hero-portrait-box is-photo"><img class="hero-photo hero-photo-person" src="${esc(img)}" alt="${esc(name)}" loading="eager" decoding="async" /></div></div>`;
+    }
     return `<div class="hero-art-layer"><div class="hero-portrait-box">${headshot(seedIdx)}</div></div>`;
   }
+
+  if (USE_HERO_BACKDROPS && backdrop) {
+    return `<div class="hero-backdrop-layer"><img class="hero-backdrop-img" src="${esc(backdrop)}" alt="${esc(name)}" loading="eager" decoding="async" /></div>`;
+  }
+
+  if (img) {
+    return `<div class="phbg" aria-hidden="true"><div class="phbg-watermark">${esc(name)}</div></div><div class="hero-art-layer"><div class="hero-poster-box"><img class="hero-photo hero-photo-poster" src="${esc(img)}" alt="${esc(name)} poster" loading="eager" decoding="async" /></div></div>`;
+  }
+
   return `<div class="phbg" aria-hidden="true"><div class="phbg-watermark">${esc(name)}</div></div>`;
 }
 
-export function renderMiniAvatar(name: string, pic: boolean, seedIdx: number): string {
+export function renderMiniAvatar(
+  name: string,
+  pic: boolean,
+  seedIdx: number,
+  img?: string
+): string {
+  if (img) {
+    return `<div class="scell-avatar"><img class="scell-avatar-img ${pic ? "is-person" : "is-movie"}" src="${esc(img)}" alt="" loading="lazy" decoding="async" /></div>`;
+  }
   if (pic) {
     return `<div class="scell-avatar">${headshot(seedIdx)}</div>`;
   }

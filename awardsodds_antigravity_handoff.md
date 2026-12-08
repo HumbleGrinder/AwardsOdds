@@ -292,49 +292,50 @@ export function amToDecimal(odds: number): number {
 
 ### Canonical Rules
 
-1. **Headline `pct`:** Polymarket probability (rounded integer for display, 2 decimals stored), falling back to Kalshi if Polymarket lacks that contender.
-2. **24h Move (`chg`):** `current_poly_pct - poly_pct_24h_ago` (nearest snapshot in `[18h, 36h]` window).
-3. **Best & 2nd Best Book:** Filter active quotes within freshness window (`<= 48h`), sort descending by `amToDecimal(odds_american)`. Top unique book = `best`, second unique book = `second` (or `null` when only one book posts the category).
+1. **Headline `pct`:** Polymarket probability (stored to 2 decimals), falling back to Kalshi if Polymarket lacks that contender. Sub-1% probabilities `(0, 1)` display as `<1%` in headline/summary pills and `0.x%` (`<0.1%` below `0.1%`) in detail tables.
+2. **24h Move (`chg`):** `current_poly_pct - poly_pct_24h_ago` (nearest snapshot in `[18h, 36h]` window), falling back to Kalshi's `[18h, 36h]` lookback when Polymarket is `null` (e.g., Kalshi-only Critics Choice Screenplays).
+3. **Best & 2nd Best Book:** Filter active quotes within freshness window (`<= 48h`), sort descending by `amToDecimal(odds_american)`. Top unique book = `best`, second unique book = `second` (or `null` when only one book posts the category). When `sportsbook_quotes` has zero active rows (`hasAnyBooks === false`), the UI enters Pre-Sportsbook Mode: hides empty `best`/`2nd`/book columns, hides the Outliers & Discord outliers sections cleanly (Hub shows `awaiting sportsbooks`), and unhides `prob` on mobile Terminal.
 4. **Outliers (`book vs poly`):**
    * `diff = poly_pct - amToPctExact(odds_american)`
    * `off = Math.abs(diff)` (rounded to 1 decimal)
    * `dir = diff > 0 ? "LONG" : "SHORT"`
    * Ignore dead lines (`poly_pct < 3`). Rank descending by `off`.
 
-## 5. Recommended Tech Stack & GitHub Pages Workflow ($0/mo)
+## 5. Production Tech Stack & GitHub Pages Workflow ($0/mo)
 
-| Layer | Recommended Choice | Scope |
+| Layer | Production Choice | Scope |
 | :--- | :--- | :--- |
 | **Repo & Branches** | **`AwardsOdds`** (`2027` dev branch, `main` live branch) | Build everything cleanly on `2027`; keep `main` untouched until launch cutover. |
-| **Frontend** | **Vite + Vanilla TypeScript** (strict mode) | **Built in this workspace** — zero framework boilerplate, exact 1:1 port of v4.2 Pixel Era CSS/DOM, sub-30 KB gzipped bundle. |
-| **Shared Logic** | **TypeScript + Zod + Vitest** (`packages/shared`) | **Built in this workspace** — single source of truth for odds math and JSON contracts. |
-| **Database** | **Supabase or Neon PostgreSQL** (Free Tier) | **Provisioned & migrated in this workspace** — stores all shows, categories, contenders, market snapshots, and sportsbook quotes. |
-| **Snapshot Publisher** | **Node.js / TypeScript CLI (`publish.ts`)** | **Built in this workspace** — reads Postgres, validates via Zod, compiles static JSON into `apps/web/public/data/`. |
-| **Static Hosting** | **GitHub Pages (GitHub Actions workflow)** | **Built in this workspace** — builds `apps/web/dist` with `CNAME` (`awardsodds.com`) and static route entry HTML files; zero DNS changes on cutover. |
-| **Data Collectors / Bots** | **Raspberry Pi (Ontario home IP + Tailscale)** | **Separate R&D project** — writes validated rows directly into Postgres and triggers the GitHub Actions data-publish/deploy workflow. |
+| **Frontend** | **Vite + Vanilla TypeScript** (strict mode) | **Built in `apps/web`** — zero framework boilerplate, exact 1:1 port of v4.2 Pixel Era CSS/DOM, sub-30 KB gzipped bundle. |
+| **Shared Logic** | **TypeScript + Zod + Vitest** (`packages/shared`) | **Built in `packages/shared`** — single source of truth for odds math, sub-1% formatters, Discord export, and JSON contracts. |
+| **Database** | **Native PostgreSQL 15 on Raspberry Pi 3B+** (`127.0.0.1:5432`) | **Provisioned via `deploy/pi/setup-pi.sh` & `001_init.sql`** (`compose.yml` kept for local/CI dev) — stores shows, categories, contenders, `market_snapshots`, and `sportsbook_quotes`. |
+| **Market Collectors** | **Python Polymarket + Kalshi Collector (`collectors/`)** | **30-min `systemd` timer** (`awardsodds-poll.timer` -> `deploy/pi/run-poll-and-sync.sh`) polling Gamma + Trade API v2 into local Postgres. |
+| **Snapshot Publisher** | **Node.js / TypeScript CLI (`publish.ts` & `pi-sync.ts`)** | **Built in `publisher/`** — reads local Pi Postgres (`NODE_OPTIONS=--max-old-space-size=384`), validates via Zod, delta-gates & pushes static JSON into `apps/web/public/data/`. |
+| **Static Hosting** | **GitHub Pages (GitHub Actions workflow)** | **`.github/workflows/deploy.yml`** — builds `apps/web/dist` with `CNAME` (`awardsodds.com`) and static route entry HTML files; zero DNS changes on cutover. |
 
-### GitHub Actions Deployment & Data Refresh Flow
+### GitHub Actions Deployment & Pi Data Refresh Flow
 
-1. **`.github/workflows/deploy.yml`:**
-   * Triggers on push to `main` (production cutover) and `workflow_dispatch` (so external bots or manual runs can trigger a fresh Postgres → JSON compile + Pages deploy without polluting git history with noisy data commits, or optionally commit updated snapshots cleanly).
-   * Steps: `pnpm install` → run Vitest unit tests → (when `DATABASE_URL` secret is present) run `pnpm publish:data` to regenerate `apps/web/public/data/` directly from Postgres → run `pnpm --filter web build` → upload `apps/web/dist` via `actions/upload-pages-artifact` → deploy via `actions/deploy-pages`.
-2. **Safe Cutover Plan (`2027` → `main`):**
-   * Develop and test locally (`pnpm dev` / `pnpm preview`) strictly on `2027`.
+1. **Pi Collector & Delta-Gated Sync (`deploy/pi/run-poll-and-sync.sh`):**
+   * `awardsodds-poll.timer` runs every 30 minutes on the Raspberry Pi 3B+: Step 1 runs `collectors/poll.py` (exiting cleanly before Node starts to respect 1 GB RAM), then Step 2 runs `pnpm pi:sync` (capped at `--max-old-space-size=384`).
+   * While staging on `2027`, the timer can run DB-only (`--no-sync`) or push snapshots to `2027` (`--push`). Once live on `main`, `pnpm pi:sync -- --push --allow-main` commits updated `apps/web/public/data/` snapshots when probabilities move `>= 1.0%`, sportsbook quotes change, roster changes, or the 6h heartbeat expires.
+2. **`.github/workflows/deploy.yml`:**
+   * Triggers on push to `main` (production cutover) and `workflow_dispatch`.
+   * Steps: `pnpm install` (without `cache: "pnpm"`, since `pnpm-lock.yaml` is gitignored) → `pnpm test` & `pnpm typecheck` → optional `pnpm publish:data` if `DATABASE_URL` secret is ever configured → `pnpm --filter web build` → verify `CNAME`, `.nojekyll`, and route HTMLs → deploy `apps/web/dist` to GitHub Pages.
+3. **Safe Cutover Plan (`2027` → `main`):**
+   * Develop and test (`pnpm dev` / `pnpm preview` / `pnpm pi:sync`) strictly on `2027`.
    * When ready to go live on `awardsodds.com`, switch GitHub Pages source in repo settings to **GitHub Actions**, back up old `main` to a `legacy-2026` branch/tag, merge or fast-forward `2027` into `main`, and let `deploy.yml` publish immediately with `CNAME` intact.
 
-## 6. External Data Ingestion Context (Built in a Separate R&D Project)
+## 6. Data Ingestion Architecture
 
-> **Note for Antigravity:** Keep this section as architectural context only. Do **not** write scraping code or bot harnesses in this workspace. Simply ensure the Postgres schema, seed/override CLI, and `publish.ts` accept data cleanly from the ingestion sources below.
-
-* **Prediction Markets (Public Documented APIs):**
-  * **Polymarket** (public Gamma API) and **Kalshi** (public Trade API v2) expose open, documented JSON endpoints.
-  * External fetchers will write normalized probability rows directly into `market_snapshots` (`source IN ('polymarket', 'kalshi')`).
-* **Sportsbooks (Separate Daily Bot R&D Project):**
-  * Low-frequency daily bots running on a home **Raspberry Pi (Ontario residential IP + Tailscale)**.
-  * **Priority books:** **Ontario FanDuel** and **Ontario DraftKings** first, targeting **only the specific awards betting sections** (Critics Choice / Academy Awards pages) instead of full-site scraping. Additional books (`BetMGM`, `theScore`, `BetOnline`, etc.) remain ready in the `BOOKS` registry for later expansion.
-  * Bots resolve contender names via `external_mappings`, quarantine unknown labels into `unmapped_outcomes`, insert validated American odds into `sportsbook_quotes`, log every run in `ingest_runs`, and trigger the `deploy.yml` `workflow_dispatch` hook to refresh GitHub Pages.
-* **Immediate Manual / Dev Workflow (Build Here):**
-  * Provide `publisher/overrides/{show-slug}.json` + `pnpm db:import-override` so the site can be populated, tested, and published immediately before the R&D bots go live (and serve as a fast manual fallback anytime).
+* **Prediction Markets (`collectors/`):**
+  * **Polymarket** (public Gamma API) and **Kalshi** (public Trade API v2) are polled via `collectors/poll.py` driven by `collectors/markets.json`.
+  * Supports both open-field shows (`oscars`, `auto_add_min_prob_pct: 2.0`) and locked nominee slates (`critics-choice`, including Kalshi-only Screenplay categories).
+* **Sportsbooks (Future Daily Ontario Bots):**
+  * Low-frequency daily bots running on the same **Raspberry Pi (Ontario residential IP + Tailscale)**.
+  * **Priority books:** **Ontario FanDuel** and **Ontario DraftKings** first, targeting **only the specific awards betting sections** (Critics Choice / Academy Awards pages). Additional books (`BetMGM`, `theScore`, `BetOnline`, etc.) remain ready in the `BOOKS` registry for later expansion.
+  * Bots resolve contender names via `external_mappings`, quarantine unknown labels into `unmapped_outcomes` (manageable via `pnpm map:list`, `pnpm map:link`, `pnpm map:promote`, `pnpm map:ignore`), and insert validated American odds into `sportsbook_quotes`.
+* **Manual / Dev Override Workflow:**
+  * `publisher/overrides/{show-slug}.json` + `pnpm db:import-override` (or `pnpm publish:data -- --from-overrides`) allows instant offline/override snapshot compilation anytime.
 
 ## 7. PostgreSQL Schema (`supabase/migrations/001_init.sql`)
 
@@ -555,6 +556,11 @@ export interface BookOffer {
 
 ### 8.3 `/data/{show-slug}/history/{category-slug}.json`
 
+Hybrid timeline format:
+* Snapshots older than 48h: 1 UTC daily point (`["YYYY-MM-DD", pct]`, keeping latest of that UTC day).
+* Snapshots within the last 48h: full UTC ISO timestamps (`["YYYY-MM-DDTHH:MM:SSZ", pct]`) preserving 30-min intraday resolution.
+* The chart modal provides a `[48h | All]` timeframe toggle (auto-defaulting to `48h` when `< 4` distinct days of live history exist).
+
 ```ts
 export interface CategoryHistory {
   showSlug: string;
@@ -576,7 +582,7 @@ export interface CategoryHistory {
 AwardsOdds/                          # Develop on `2027` branch (`main` holds live site)
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml               # Test -> optional DB publish -> Vite build -> GitHub Pages
+│       └── deploy.yml               # Test -> typecheck -> optional DB publish -> Vite build -> GitHub Pages
 ├── apps/
 │   └── web/                         # Vite + strict TypeScript (Zero framework)
 │       ├── index.html
@@ -588,60 +594,60 @@ AwardsOdds/                          # Develop on `2027` branch (`main` holds li
 │       └── src/
 │           ├── styles/pixel.css     # Locked Pixel Era v4.2 CSS + Launch Hub styles
 │           ├── router.ts            # Clean History API router (/, /:show, /:show/table)
-│           ├── lib/books.ts         # Canonical BOOKS registry + badge()
+│           ├── lib/books.ts         # Canonical BOOKS registry + badge() + hasAnyBooks()
 │           ├── lib/portrait.ts      # Basic inline SVG pixel-art portrait + FILTERS cycling
+│           ├── lib/seo.ts           # Route-specific OpenGraph metadata injector
 │           ├── lib/time.ts          # Timezone-safe countdowns + smart relative age formatter
 │           ├── lib/clipboard.ts     # Exact Discord plain-text formatter + fallback copy
 │           ├── views/hub.ts         # `/` Award Show Splash Page with live countdown cards
+│           ├── views/board.ts       # `/{show-slug}` Topbar + Cinema/Terminal switcher
 │           ├── views/cinema.ts      # Variant A
 │           ├── views/terminal.ts    # Variant B (fixed table + [% | American] toggle)
-│           ├── views/fulltable.ts   # Full sportsbook matrix view
-│           ├── modal/chart.ts       # Pixel-era interactive SVG chart + ghost nominees
+│           ├── views/fulltable.ts   # Full sportsbook / market matrix view
+│           ├── modal/chart.ts       # Pixel-era interactive SVG chart + [48h | All] + ghost nominees
 │           └── main.ts
+├── collectors/                      # Python Polymarket Gamma & Kalshi Trade API v2 pollers
+│   ├── markets.json                 # Show/category market tickers & open-field auto-add thresholds
+│   ├── poll.py                      # Writes validated market_snapshots + unmapped_outcomes
+│   └── tests/                       # Pytest unit tests
+├── deploy/
+│   └── pi/                          # Raspberry Pi 3B+ PostgreSQL 15, systemd timer, backup/restore
+├── docs/
+│   └── pi-database-setup.md         # Pi 3B+ Postgres & Tailscale runbook
 ├── packages/
-│   └── shared/                      # Odds math + Zod schemas + Vitest tests
+│   └── shared/                      # Odds math + sub-1% formatters + Zod schemas + Vitest tests
 │       └── src/
 │           ├── odds.ts
-│           └── schemas.ts
+│           ├── schemas.ts
+│           └── discord.ts
 ├── publisher/                       # Postgres -> Static JSON compiler & admin CLIs
 │   ├── overrides/                   # Manual JSON drop-ins (critics-choice.json, oscars.json)
 │   └── src/
 │       ├── db.ts                    # Postgres client (postgres.js)
 │       ├── seed.ts                  # Seeds Critics Choice & Oscars (top 6–8 film categories)
+│       ├── clear-mock.ts            # Resets mock/override snapshots cleanly before live polling
 │       ├── import-override.ts       # Validates & writes manual JSON snapshots into Postgres
 │       ├── map-cli.ts               # CLI for managing external_mappings & unmapped_outcomes
-│       └── publish.ts               # Compiles shows.json, board.json, history/*.json -> public/data/
+│       ├── publish.ts               # Compiles shows.json, board.json, history/*.json -> public/data/
+│       └── pi-sync.ts               # Delta-gated sync & optional git push (`pnpm pi:sync`)
 └── supabase/
     └── migrations/
         └── 001_init.sql
 ```
 
-*(Note: The separate R&D collector repo/folder for Polymarket/Kalshi APIs and daily Ontario FanDuel/DraftKings bots will connect directly to the same `DATABASE_URL` and trigger `deploy.yml` via GitHub Actions `workflow_dispatch` after writing fresh snapshots.)*
+## 10. Milestone Progress & Acceptance Checklist
 
-## 10. Phased Execution Plan & Acceptance Checklist for Antigravity
+### Milestone 1 — Pi Postgres, Live Market Collectors & Publisher (Complete)
+* [x] Branch `2027` active (`main` untouched).
+* [x] `pnpm` monorepo initialized (`packages/shared`, `apps/web`, `publisher`).
+* [x] Native PostgreSQL 15 provisioned on Raspberry Pi 3B+ (`127.0.0.1:5432`) via `deploy/pi/setup-pi.sh`.
+* [x] `collectors/poll.py` + `awardsodds-poll.timer` (30m) writing live Polymarket & Kalshi `market_snapshots` for `oscars` (8/8) and `critics-choice` (6/8 Poly, 8/8 Kalshi).
+* [x] `publish.ts` & `pi-sync.ts` compiling Zod-validated snapshots into `apps/web/public/data/`.
 
-### Phase 1 — Foundation, Shared Math & Film-Only Seed Data (on `2027` branch)
-* [ ] Confirm git is checked out on branch `2027` (leaving `main` completely untouched).
-* [ ] Initialize `pnpm` monorepo with `packages/shared`, `apps/web`, and `publisher`.
-* [ ] Implement `odds.ts` and Zod schemas (`ShowsIndex`, `BoardSnapshot`, `CategoryHistory`) with Vitest unit tests.
-* [ ] Create realistic seed JSON for `/data/shows.json`, `/data/critics-choice/board.json`, and `/data/oscars/board.json` covering the top 6–8 film categories (zero TV) + sample history JSON.
-
-### Phase 2 — Launch Hub (`/`) + Pixel Era Show Board (`/{show-slug}`)
-* [ ] Build `/` Splash Page with arcade show cards, live ticking countdowns (`T-XXd`), status tags (`LIVE` / `SOON`), quick board preview stats, and `▶ ENTER BOARD` routing.
-* [ ] Build `/{show-slug}` with topbar (`sup dude` link back to `/`, compact show switcher, `A · Cinema | B · Terminal`, show-specific `T-XXd`, smart age pill, `⧉ copy the board`).
-* [ ] Verify exact v4.2 Cinema parity (movers rail, hero viewfinder + corner brackets, contender strip inspection, basic inline SVG pixel portraits + `FILTERS`).
-* [ ] Verify exact v4.2 Terminal parity (smooth marquee ticker, `[% | American]` toggle updating `prob`/`kalshi`/`poly`/`best`/`2nd` while keeping `24h` in percentage points, tight `125px` `<colgroup>` widths, graceful `—` for missing books).
-* [ ] Verify Pixel Era Chart Modal (`#1b060f`, axis toggle, ghost nominees, catalyst lines, pointer hover tooltip, `Escape` close).
-* [ ] Verify clean mobile (`375px`) and desktop (`1280px`) responsiveness with zero body overflow.
-
-### Phase 3 — Postgres Schema, Seed/Override Tools & Static JSON Publisher
-* [ ] Apply `001_init.sql` to Supabase/Neon Postgres and seed `critics-choice` and `oscars` (top 6–8 film categories).
-* [ ] Build `import-override.ts` so manual JSON snapshots load cleanly into Postgres and render end-to-end immediately.
-* [ ] Build `publish.ts` compiling Zod-validated `shows.json`, `{show}/board.json`, and `{show}/history/*.json` into `apps/web/public/data/`.
-* [ ] Build `map-cli.ts` (`pnpm map:list`, `pnpm map:link`) ready for when the separate bot project begins feeding `unmapped_outcomes`.
-
-### Phase 4 — GitHub Pages Build, Full Book Matrix & Cutover Prep
-* [ ] Configure `apps/web/vite.config.ts` (`base: "/"`) to emit `dist/critics-choice/index.html`, `dist/oscars/index.html`, `dist/critics-choice/table/index.html`, `dist/oscars/table/index.html`, and `dist/404.html`, plus verify `public/CNAME` (`awardsodds.com`) and `public/.nojekyll` copy into `dist/`.
-* [ ] Build `/{show-slug}/table` full book comparison matrix wired to `▶ View full table →`.
-* [ ] Add `.github/workflows/deploy.yml` targeting `main` + `workflow_dispatch`, supporting automatic Postgres publish when `DATABASE_URL` secret is configured.
-* [ ] Verify `pnpm --filter web preview` handles hard browser refreshes on `/`, `/critics-choice`, `/oscars`, and `/critics-choice/table` cleanly before merging `2027` into `main`.
+### Milestone 2 — Pixel Era v4.2 Polish, Pre-Sportsbook Mode & CI Readiness
+* [x] Launch Hub (`/`), Cinema, Terminal (`[% | American]`), Chart Modal (`[48h | All]`, `[Probability | American]`), and Matrix (`/{show-slug}/table`).
+* [x] Pre-Sportsbook Mode (`hasAnyBooks === false`): hide empty book/outlier columns & sections cleanly, keep mobile Terminal `prob` visible, show `awaiting sportsbooks` on Hub, auto-reappear once `sportsbook_quotes` has rows.
+* [x] Real-data edge cases: Kalshi-only 24h `chg` fallback + chart/copy labels, sub-1% formatting (`<1%` summary / `0.x%` tables), hybrid 48h intraday + daily chart history.
+* [x] Fix strict-null TS error in `chart.ts` and `.github/workflows/deploy.yml` (no `cache: "pnpm"`).
+* [x] Verify `pnpm typecheck`, `pnpm test`, and `pnpm --filter web build` (including `CNAME`, `.nojekyll`, and clean-URL route HTMLs).
+* [ ] On Pi: run `pnpm pi:sync` dry-run -> preview with live Postgres data -> switch `awardsodds-poll.service` from `--no-sync` to `--push` when ready -> cutover `2027` -> `main`.

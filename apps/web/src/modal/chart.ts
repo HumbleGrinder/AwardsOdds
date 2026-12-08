@@ -1,9 +1,22 @@
-import { pctToAm, type CategoryBoard, type CategoryHistory, type ContenderItem } from "@awardsodds/shared";
+import {
+  formatPctSummary,
+  pctToAm,
+  type CategoryBoard,
+  type CategoryHistory,
+  type ContenderItem,
+} from "@awardsodds/shared";
 import { badge, getBookStyle } from "../lib/books.js";
 import { fetchCategoryHistory } from "../lib/data.js";
 import { esc } from "../lib/escape.js";
 
 type ChartAxisMode = "prob" | "american";
+type ChartRangeMode = "48h" | "all";
+
+interface ParsedPoint {
+  raw: string;
+  ms: number;
+  val: number;
+}
 
 export interface OpenChartOptions {
   showSlug: string;
@@ -19,6 +32,7 @@ interface ModalState {
   loading: boolean;
   error: string | null;
   axisMode: ChartAxisMode;
+  rangeMode: ChartRangeMode;
   ghostSlugs: Set<string>;
 }
 
@@ -44,10 +58,90 @@ export function initChartModalGlobalEvents(): void {
 function formatChartVal(pct: number | null, mode: ChartAxisMode): string {
   if (pct === null || !Number.isFinite(pct)) return "—";
   if (mode === "american") return pctToAm(pct);
+  if (pct > 0 && pct < 0.1) return `${pct.toFixed(2)}%`;
   return `${pct.toFixed(1)}%`;
 }
 
-function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
+function parseHistoryPointMs(pointStr: string): number {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(pointStr)) {
+    return Date.parse(`${pointStr}T12:00:00Z`);
+  }
+  return Date.parse(pointStr);
+}
+
+function parsePoints(pts: Array<[string, number]>): ParsedPoint[] {
+  const out: ParsedPoint[] = [];
+  for (const [raw, val] of pts) {
+    const ms = parseHistoryPointMs(raw);
+    if (Number.isFinite(ms)) {
+      out.push({ raw, ms, val });
+    }
+  }
+  out.sort((a, b) => a.ms - b.ms);
+  return out;
+}
+
+function determineDefaultRangeMode(hist: CategoryHistory): ChartRangeMode {
+  const daySet = new Set<string>();
+  let hasIntraday = false;
+  for (const series of Object.values(hist.series)) {
+    for (const [raw] of [...series.polymarket, ...series.kalshi]) {
+      daySet.add(raw.slice(0, 10));
+      if (raw.includes("T")) {
+        hasIntraday = true;
+      }
+    }
+  }
+  return hasIntraday && daySet.size <= 3 ? "48h" : "all";
+}
+
+function formatPointLabel(pt: { raw: string; ms: number }, mode: "axis" | "tip", spanMs: number): string {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(pt.raw)) {
+    return mode === "axis" ? pt.raw.slice(5) : pt.raw;
+  }
+  const d = new Date(pt.ms);
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  const dd = String(d.getDate()).padStart(2, "0");
+  const hh = String(d.getHours()).padStart(2, "0");
+  const min = String(d.getMinutes()).padStart(2, "0");
+
+  if (mode === "tip") {
+    return `${d.getFullYear()}-${mm}-${dd} ${hh}:${min}`;
+  }
+  if (spanMs <= 36 * 3600 * 1000) {
+    return `${hh}:${min}`;
+  }
+  if (spanMs <= 72 * 3600 * 1000) {
+    return `${mm}-${dd} ${hh}:${min}`;
+  }
+  return `${mm}-${dd}`;
+}
+
+function renderPrimaryMarketSummary(primary: ContenderItem): string {
+  if (primary.poly !== null && primary.kalshi !== null) {
+    return `Poly ${formatPctSummary(primary.poly)} · Kalshi ${formatPctSummary(primary.kalshi)}`;
+  }
+  if (primary.poly !== null) {
+    return `Poly ${formatPctSummary(primary.poly)}`;
+  }
+  if (primary.kalshi !== null) {
+    return `Kalshi ${formatPctSummary(primary.kalshi)}`;
+  }
+  return `Market ${formatPctSummary(primary.pct)}`;
+}
+
+interface ChartRenderResult {
+  svgHtml: string;
+  timeline: Array<{ ms: number; raw: string }>;
+  minMs: number;
+  maxMs: number;
+  spanMs: number;
+  polyPts: ParsedPoint[];
+  kalshiPts: ParsedPoint[];
+  ghostSeries: Array<{ slug: string; name: string; pts: ParsedPoint[] }>;
+}
+
+function renderSvgChart(st: ModalState): ChartRenderResult {
   const W = 780;
   const H = 290;
   const PAD_L = 54;
@@ -60,7 +154,13 @@ function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
   const hist = st.history;
   if (!hist) {
     return {
-      dates: [],
+      timeline: [],
+      minMs: 0,
+      maxMs: 0,
+      spanMs: 0,
+      polyPts: [],
+      kalshiPts: [],
+      ghostSeries: [],
       svgHtml: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"></svg>`,
     };
   }
@@ -69,28 +169,62 @@ function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
     hist.series[st.primary.slug] ??
     Object.values(hist.series).find((s) => s.contenderId === st.primary.id);
 
-  // Collect sorted unique date domain across primary + active ghosts
-  const dateSet = new Set<string>();
-  for (const [d] of primarySeries?.polymarket ?? []) dateSet.add(d);
-  for (const [d] of primarySeries?.kalshi ?? []) dateSet.add(d);
-  for (const ghostSlug of st.ghostSlugs) {
-    const gs = hist.series[ghostSlug];
-    for (const [d] of gs?.polymarket ?? []) dateSet.add(d);
+  let polyPts = parsePoints(primarySeries?.polymarket ?? []);
+  let kalshiPts = parsePoints(primarySeries?.kalshi ?? []);
+  let ghostSeries = Array.from(st.ghostSlugs)
+    .map((slug) => {
+      const gs = hist.series[slug];
+      if (!gs) return null;
+      const rawPts = gs.polymarket.length > 0 ? gs.polymarket : gs.kalshi;
+      return { slug, name: gs.name, pts: parsePoints(rawPts) };
+    })
+    .filter((g): g is { slug: string; name: string; pts: ParsedPoint[] } => g !== null);
+
+  const allUnfiltered = [
+    ...polyPts,
+    ...kalshiPts,
+    ...ghostSeries.flatMap((g) => g.pts),
+  ];
+
+  if (st.rangeMode === "48h" && allUnfiltered.length > 0) {
+    const latestMs = Math.max(...allUnfiltered.map((p) => p.ms));
+    const cutoffMs = latestMs - 48 * 3600 * 1000;
+    const fPoly = polyPts.filter((p) => p.ms >= cutoffMs);
+    const fKalshi = kalshiPts.filter((p) => p.ms >= cutoffMs);
+    const fGhosts = ghostSeries.map((g) => ({
+      ...g,
+      pts: g.pts.filter((p) => p.ms >= cutoffMs),
+    }));
+
+    if (fPoly.length > 0 || fKalshi.length > 0 || fGhosts.some((g) => g.pts.length > 0)) {
+      polyPts = fPoly;
+      kalshiPts = fKalshi;
+      ghostSeries = fGhosts;
+    }
   }
 
-  const dates = Array.from(dateSet).sort((a, b) => a.localeCompare(b));
-  if (dates.length === 0) {
+  const timelineMap = new Map<number, string>();
+  for (const p of [...polyPts, ...kalshiPts, ...ghostSeries.flatMap((g) => g.pts)]) {
+    if (!timelineMap.has(p.ms)) {
+      timelineMap.set(p.ms, p.raw);
+    }
+  }
+
+  const timeline = Array.from(timelineMap.entries())
+    .sort((a, b) => a[0] - b[0])
+    .map(([ms, raw]) => ({ ms, raw }));
+
+  if (timeline.length === 0) {
     const fallbackDay = hist.generatedAt.slice(0, 10);
-    dates.push(fallbackDay);
+    timeline.push({ ms: parseHistoryPointMs(fallbackDay), raw: fallbackDay });
   }
 
-  const minMs = Date.parse(`${dates[0]!}T00:00:00Z`);
-  const maxMsRaw = Date.parse(`${dates[dates.length - 1]!}T00:00:00Z`);
-  const spanMs = Math.max(24 * 3600 * 1000, maxMsRaw - minMs);
+  const minMs = timeline[0]!.ms;
+  const maxMs = timeline[timeline.length - 1]!.ms;
+  const spanMs = Math.max(0, maxMs - minMs);
 
-  const xOfDate = (dateStr: string): number => {
-    if (dates.length === 1) return PAD_L + plotW / 2;
-    const ms = Date.parse(`${dateStr}T00:00:00Z`);
+  const xOfMs = (ms: number): number => {
+    if (timeline.length <= 1 || spanMs <= 0) return PAD_L + plotW / 2;
     const ratio = (ms - minMs) / spanMs;
     return PAD_L + Math.max(0, Math.min(1, ratio)) * plotW;
   };
@@ -114,55 +248,76 @@ function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
 
   // X-axis labels (start, middle, end)
   const xLabelIndices =
-    dates.length <= 2
-      ? dates.map((_, i) => i)
-      : [0, Math.floor((dates.length - 1) / 2), dates.length - 1];
+    timeline.length <= 2
+      ? timeline.map((_, i) => i)
+      : [0, Math.floor((timeline.length - 1) / 2), timeline.length - 1];
   const xLabels = Array.from(new Set(xLabelIndices))
     .map((idx) => {
-      const d = dates[idx]!;
-      const x = xOfDate(d).toFixed(1);
-      return `<text x="${x}" y="${H - 8}" fill="#c48fa8" font-family="VT323, monospace" font-size="15" text-anchor="middle">${esc(d.slice(5))}</text>`;
+      const pt = timeline[idx]!;
+      const x = xOfMs(pt.ms).toFixed(1);
+      const text = formatPointLabel(pt, "axis", spanMs);
+      return `<text x="${x}" y="${H - 8}" fill="#c48fa8" font-family="VT323, monospace" font-size="15" text-anchor="middle">${esc(text)}</text>`;
     })
     .join("");
 
-  // Vertical catalyst markers strictly within charted historical date range [minMs, maxMsRaw]
-  const catalystLines = hist.catalysts
-    .filter((c) => {
-      const ms = Date.parse(`${c.date}T00:00:00Z`);
-      return Number.isFinite(ms) && ms >= minMs && ms <= maxMsRaw;
-    })
-    .map((c, idx) => {
-      const xNum = xOfDate(c.date);
-      const x = xNum.toFixed(1);
-      const nearRight = xNum > W * 0.72;
-      const textX = (nearRight ? xNum - 4 : xNum + 4).toFixed(1);
-      const anchor = nearRight ? "end" : "start";
-      const textY = PAD_T + 12 + (idx % 3) * 14;
-      return `
-        <line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${H - PAD_B}" stroke="#ff6ec7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 3"/>
-        <text x="${textX}" y="${textY}" fill="#ff6ec7" font-family="VT323, monospace" font-size="14" text-anchor="${anchor}">${esc(c.label)}</text>
-      `;
-    })
-    .join("");
+  // Vertical catalyst markers strictly within charted historical range [minMs, maxMs]
+  const catalystLines =
+    spanMs > 0
+      ? hist.catalysts
+          .filter((c) => {
+            const ms = parseHistoryPointMs(c.date);
+            return Number.isFinite(ms) && ms >= minMs && ms <= maxMs;
+          })
+          .map((c, idx) => {
+            const xNum = xOfMs(parseHistoryPointMs(c.date));
+            const x = xNum.toFixed(1);
+            const nearRight = xNum > W * 0.72;
+            const textX = (nearRight ? xNum - 4 : xNum + 4).toFixed(1);
+            const anchor = nearRight ? "end" : "start";
+            const textY = PAD_T + 12 + (idx % 3) * 14;
+            return `
+              <line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${H - PAD_B}" stroke="#ff6ec7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <text x="${textX}" y="${textY}" fill="#ff6ec7" font-family="VT323, monospace" font-size="14" text-anchor="${anchor}">${esc(c.label)}</text>
+            `;
+          })
+          .join("")
+      : "";
 
-  const buildPath = (pts: Array<[string, number]>): string => {
+  const buildPath = (pts: ParsedPoint[], color: string): string => {
     if (pts.length === 0) return "";
     if (pts.length === 1) {
-      const x = xOfDate(pts[0]![0]).toFixed(1);
-      const y = yOfPct(pts[0]![1]).toFixed(1);
-      return `M ${PAD_L} ${y} L ${x} ${y}`;
+      const y = yOfPct(pts[0]!.val).toFixed(1);
+      return `<line x1="${PAD_L}" y1="${y}" x2="${W - PAD_R}" y2="${y}" stroke="${color}" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 4"/>`;
     }
-    return pts
-      .map(([d, p], idx) => `${idx === 0 ? "M" : "L"} ${xOfDate(d).toFixed(1)} ${yOfPct(p).toFixed(1)}`)
+    const dAttr = pts
+      .map((p, idx) => `${idx === 0 ? "M" : "L"} ${xOfMs(p.ms).toFixed(1)} ${yOfPct(p.val).toFixed(1)}`)
       .join(" ");
+    return `<path d="${dAttr}" fill="none" stroke="${color}" stroke-width="${color === "#7dd3fc" ? "2.8" : "2.2"}"/>`;
+  };
+
+  const renderDots = (pts: ParsedPoint[], color: string): string => {
+    if (pts.length === 0) return "";
+    const targetPts =
+      pts.length <= 28 ? pts : [pts[0]!, pts[pts.length - 1]!];
+    return targetPts
+      .map(
+        (p) =>
+          `<rect x="${(xOfMs(p.ms) - 3).toFixed(1)}" y="${(yOfPct(p.val) - 3).toFixed(1)}" width="6" height="6" fill="${color}" stroke="#1b060f" stroke-width="1"/>`
+      )
+      .join("");
   };
 
   // Ghost comparison curves
-  const ghostPaths = Array.from(st.ghostSlugs)
-    .map((slug) => {
-      const gs = hist.series[slug];
-      if (!gs || gs.polymarket.length === 0) return "";
-      const dAttr = buildPath(gs.polymarket);
+  const ghostPaths = ghostSeries
+    .map((g) => {
+      if (g.pts.length === 0) return "";
+      if (g.pts.length === 1) {
+        const y = yOfPct(g.pts[0]!.val).toFixed(1);
+        return `<line x1="${PAD_L}" y1="${y}" x2="${W - PAD_R}" y2="${y}" stroke="#9e7890" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+      }
+      const dAttr = g.pts
+        .map((p, idx) => `${idx === 0 ? "M" : "L"} ${xOfMs(p.ms).toFixed(1)} ${yOfPct(p.val).toFixed(1)}`)
+        .join(" ");
       return `<path d="${dAttr}" fill="none" stroke="#9e7890" stroke-width="2" stroke-dasharray="5 4"/>`;
     })
     .join("");
@@ -174,28 +329,18 @@ function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
     const bs = getBookStyle(st.primary.best.book);
     const label =
       st.axisMode === "prob"
-        ? `${bs.a} ${Math.round(st.primary.best.imp)}%`
+        ? `${bs.a} ${formatPctSummary(st.primary.best.imp)}`
         : `${bs.a} ${st.primary.best.odds}`;
     bestBookLine = `
       <line x1="${PAD_L}" y1="${by}" x2="${W - PAD_R}" y2="${by}" stroke="#6ef3c5" stroke-width="1.8" stroke-dasharray="6 4"/>
-      <text x="${W - PAD_R - 4}" y="${ Math.max(PAD_T + 12, Number(by) - 5) }" fill="#6ef3c5" font-family="Silkscreen, monospace" font-size="10" text-anchor="end">${esc(label)}</text>
+      <text x="${W - PAD_R - 4}" y="${Math.max(PAD_T + 12, Number(by) - 5)}" fill="#6ef3c5" font-family="Silkscreen, monospace" font-size="10" text-anchor="end">${esc(label)}</text>
     `;
   }
 
-  const kalshiPath = primarySeries?.kalshi.length
-    ? `<path d="${buildPath(primarySeries.kalshi)}" fill="none" stroke="#c4b5fd" stroke-width="2.2"/>`
-    : "";
-
-  const polyPath = primarySeries?.polymarket.length
-    ? `<path d="${buildPath(primarySeries.polymarket)}" fill="none" stroke="#7dd3fc" stroke-width="2.8"/>`
-    : "";
-
-  const polyDots = (primarySeries?.polymarket ?? [])
-    .map(
-      ([d, p]) =>
-        `<rect x="${(xOfDate(d) - 3).toFixed(1)}" y="${(yOfPct(p) - 3).toFixed(1)}" width="6" height="6" fill="#7dd3fc" stroke="#1b060f" stroke-width="1"/>`
-    )
-    .join("");
+  const kalshiPath = buildPath(kalshiPts, "#c4b5fd");
+  const polyPath = buildPath(polyPts, "#7dd3fc");
+  const kalshiDots = polyPts.length === 0 || kalshiPts.length <= 28 ? renderDots(kalshiPts, "#c4b5fd") : "";
+  const polyDots = renderDots(polyPts, "#7dd3fc");
 
   const svgHtml = `
     <svg id="chartSvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
@@ -205,92 +350,104 @@ function renderSvgChart(st: ModalState): { svgHtml: string; dates: string[] } {
       ${ghostPaths}
       ${kalshiPath}
       ${polyPath}
+      ${kalshiDots}
       ${polyDots}
       ${xLabels}
       <line id="chartCrosshair" x1="0" y1="${PAD_T}" x2="0" y2="${H - PAD_B}" stroke="#ffeef4" stroke-width="1.5" stroke-dasharray="2 2" visibility="hidden"/>
     </svg>
   `;
 
-  return { svgHtml, dates };
+  return {
+    svgHtml,
+    timeline,
+    minMs,
+    maxMs,
+    spanMs,
+    polyPts,
+    kalshiPts,
+    ghostSeries,
+  };
 }
 
-function wireChartInteractions(dates: string[]): void {
+function wireChartInteractions(rendered: ChartRenderResult): void {
   const chartBox = document.getElementById("chart");
   const cross = document.getElementById("chartCrosshair");
   const tip = document.getElementById("chartTooltip");
-  if (!chartBox || !cross || !tip || !state || !state.history || dates.length === 0) return;
+  const { timeline, minMs, spanMs, polyPts, kalshiPts, ghostSeries } = rendered;
+  if (!chartBox || !cross || !tip || !state || !state.history || timeline.length === 0) return;
 
   const W = 780;
   const PAD_L = 54;
   const PAD_R = 20;
   const plotW = W - PAD_L - PAD_R;
 
-  const minMs = Date.parse(`${dates[0]!}T00:00:00Z`);
-  const maxMsRaw = Date.parse(`${dates[dates.length - 1]!}T00:00:00Z`);
-  const spanMs = Math.max(24 * 3600 * 1000, maxMsRaw - minMs);
-
-  const lookupAtOrBefore = (pts: Array<[string, number]>, targetDate: string): number | null => {
+  const lookupAtOrBeforeMs = (pts: ParsedPoint[], targetMs: number): number | null => {
     let found: number | null = null;
-    for (const [d, val] of pts) {
-      if (d <= targetDate) found = val;
+    for (const p of pts) {
+      if (p.ms <= targetMs) found = p.val;
     }
     return found;
   };
 
   const handlePointer = (clientX: number) => {
-    if (!state || !state.history) return;
+    const st = state;
+    if (!st || !st.history) return;
     const rect = chartBox.getBoundingClientRect();
     if (rect.width <= 0) return;
 
     const svgX = ((clientX - rect.left) / rect.width) * W;
     const clampedX = Math.max(PAD_L, Math.min(W - PAD_R, svgX));
     const ratio = (clampedX - PAD_L) / plotW;
-    const targetMs = minMs + ratio * spanMs;
+    const targetMs = spanMs > 0 ? minMs + ratio * spanMs : minMs;
 
-    // Snap to nearest date in dates[]
-    let nearestDate = dates[0]!;
+    // Snap to nearest timestamp in timeline[]
+    let nearestPt = timeline[0]!;
     let bestDiff = Number.POSITIVE_INFINITY;
-    for (const d of dates) {
-      const diff = Math.abs(Date.parse(`${d}T00:00:00Z`) - targetMs);
+    for (const pt of timeline) {
+      const diff = Math.abs(pt.ms - targetMs);
       if (diff < bestDiff) {
         bestDiff = diff;
-        nearestDate = d;
+        nearestPt = pt;
       }
     }
 
     const snapX =
-      dates.length === 1
+      timeline.length <= 1 || spanMs <= 0
         ? PAD_L + plotW / 2
-        : PAD_L + ((Date.parse(`${nearestDate}T00:00:00Z`) - minMs) / spanMs) * plotW;
+        : PAD_L + ((nearestPt.ms - minMs) / spanMs) * plotW;
 
     cross.setAttribute("x1", snapX.toFixed(1));
     cross.setAttribute("x2", snapX.toFixed(1));
     cross.setAttribute("visibility", "visible");
 
-    const primarySeries =
-      state.history.series[state.primary.slug] ??
-      Object.values(state.history.series).find((s) => s.contenderId === state.primary.id);
+    const polyVal = lookupAtOrBeforeMs(polyPts, nearestPt.ms);
+    const kalshiVal = lookupAtOrBeforeMs(kalshiPts, nearestPt.ms);
 
-    const polyVal = lookupAtOrBefore(primarySeries?.polymarket ?? [], nearestDate);
-    const kalshiVal = lookupAtOrBefore(primarySeries?.kalshi ?? [], nearestDate);
-
-    const ghostLines = Array.from(state.ghostSlugs)
-      .map((slug) => {
-        const gs = state!.history!.series[slug];
-        if (!gs) return "";
-        const gv = lookupAtOrBefore(gs.polymarket, nearestDate);
-        return `<div style="color:#c48fa8">◌ ${esc(gs.name)}: ${esc(formatChartVal(gv, state!.axisMode))}</div>`;
+    const ghostLines = ghostSeries
+      .map((gs) => {
+        const gv = lookupAtOrBeforeMs(gs.pts, nearestPt.ms);
+        return `<div style="color:#c48fa8">◌ ${esc(gs.name)}: ${esc(formatChartVal(gv, st.axisMode))}</div>`;
       })
       .join("");
+
+    const tipTitle = formatPointLabel(nearestPt, "tip", spanMs);
+    const polyRow =
+      polyPts.length > 0
+        ? `<div style="color:var(--cyan)">■ Poly: ${esc(formatChartVal(polyVal, st.axisMode))}</div>`
+        : "";
+    const kalshiRow =
+      kalshiPts.length > 0
+        ? `<div style="color:var(--lav)">■ Kalshi: ${esc(formatChartVal(kalshiVal, st.axisMode))}</div>`
+        : "";
 
     tip.style.display = "block";
     const placeRight = snapX < W * 0.55;
     tip.style.left = placeRight ? "auto" : "12px";
     tip.style.right = placeRight ? "12px" : "auto";
     tip.innerHTML = `
-      <div style="font-family:Silkscreen,monospace;font-size:11px;color:var(--gold);margin-bottom:3px">${esc(nearestDate)}</div>
-      <div style="color:var(--cyan)">■ Poly: ${esc(formatChartVal(polyVal, state.axisMode))}</div>
-      <div style="color:var(--lav)">■ Kalshi: ${esc(formatChartVal(kalshiVal, state.axisMode))}</div>
+      <div style="font-family:Silkscreen,monospace;font-size:11px;color:var(--gold);margin-bottom:3px">${esc(tipTitle)}</div>
+      ${polyRow}
+      ${kalshiRow}
       ${ghostLines}
     `;
   };
@@ -307,15 +464,20 @@ function wireChartInteractions(dates: string[]): void {
 
 function renderModal(): void {
   const root = document.getElementById("modalRoot");
-  if (!root || !state) return;
+  const st = state;
+  if (!root || !st) return;
 
-  const { opts, primary, axisMode, loading, error } = state;
+  const { opts, primary, axisMode, rangeMode, loading, error } = st;
   const siblings = opts.category.contenders.filter((c) => c.id !== primary.id);
-  const { svgHtml, dates } = renderSvgChart(state);
+  const rendered = renderSvgChart(st);
 
+  const categoryHasBooks = opts.category.contenders.some((c) => c.best !== null);
   const bestSummary = primary.best
-    ? `${badge(primary.best.book)} <strong>${esc(primary.best.odds)}</strong> (${Math.round(primary.best.imp)}% imp)`
+    ? `${badge(primary.best.book)} <strong>${esc(primary.best.odds)}</strong> (${esc(formatPctSummary(primary.best.imp))} imp)`
     : `<span class="muted-dash">no sportsbook line</span>`;
+
+  const marketSummary = renderPrimaryMarketSummary(primary);
+  const bestTail = categoryHasBooks ? ` · Best: ${bestSummary}` : "";
 
   root.innerHTML = `
     <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -324,21 +486,27 @@ function renderModal(): void {
           <div>
             <div class="modal-cat">★ ${esc(opts.showShortName)} · ${esc(opts.category.name)}</div>
             <h3 class="modal-title" id="modalTitle">${esc(primary.name)}</h3>
-            <div style="color:var(--mut)">${esc(primary.sub || "market history")} · Poly ${Math.round(primary.pct)}% · Best: ${bestSummary}</div>
+            <div style="color:var(--mut)">${esc(primary.sub || "market history")} · ${esc(marketSummary)}${bestTail}</div>
           </div>
           <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close chart modal">✕</button>
         </div>
 
         <div class="modal-toolbar">
           <div class="chart-legend">
-            <span class="legend-item"><span class="legend-swatch" style="background:var(--cyan)"></span> Polymarket</span>
-            <span class="legend-item"><span class="legend-swatch" style="background:var(--lav)"></span> Kalshi</span>
-            <span class="legend-item"><span class="legend-swatch" style="background:var(--gold)"></span> Best Book</span>
+            ${primary.poly !== null || rendered.polyPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--cyan)"></span> Polymarket</span>` : ""}
+            ${primary.kalshi !== null || rendered.kalshiPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--lav)"></span> Kalshi</span>` : ""}
+            ${primary.best ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--gold)"></span> Best Book</span>` : ""}
             <span class="legend-item"><span class="legend-swatch" style="background:#9e7890"></span> Ghost Comp</span>
           </div>
-          <div class="seg-group" role="group" aria-label="Chart Y-axis mode">
-            <button type="button" class="seg-btn ${axisMode === "prob" ? "active" : ""}" data-axis="prob">Probability</button>
-            <button type="button" class="seg-btn ${axisMode === "american" ? "active" : ""}" data-axis="american">American</button>
+          <div class="modal-controls-right">
+            <div class="seg-group" role="group" aria-label="Chart time range">
+              <button type="button" class="seg-btn ${rangeMode === "48h" ? "active" : ""}" data-range="48h">48h</button>
+              <button type="button" class="seg-btn ${rangeMode === "all" ? "active" : ""}" data-range="all">All</button>
+            </div>
+            <div class="seg-group" role="group" aria-label="Chart Y-axis mode">
+              <button type="button" class="seg-btn ${axisMode === "prob" ? "active" : ""}" data-axis="prob">Probability</button>
+              <button type="button" class="seg-btn ${axisMode === "american" ? "active" : ""}" data-axis="american">American</button>
+            </div>
           </div>
         </div>
 
@@ -348,7 +516,7 @@ function renderModal(): void {
               ? `<div style="display:flex;height:100%;align-items:center;justify-content:center;color:var(--mut)">loading history snapshot...</div>`
               : error
               ? `<div style="display:flex;height:100%;align-items:center;justify-content:center;color:var(--red)">${esc(error)}</div>`
-              : `${svgHtml}<div id="chartTooltip" class="chart-tooltip" style="display:none"></div>`
+              : `${rendered.svgHtml}<div id="chartTooltip" class="chart-tooltip" style="display:none"></div>`
           }
         </div>
 
@@ -361,10 +529,10 @@ function renderModal(): void {
                 (sib) => `
                   <button
                     type="button"
-                    class="ghost-chip ${state!.ghostSlugs.has(sib.slug) ? "active" : ""}"
+                    class="ghost-chip ${st.ghostSlugs.has(sib.slug) ? "active" : ""}"
                     data-ghost-slug="${esc(sib.slug)}"
                   >
-                    + ${esc(sib.name)} (${Math.round(sib.pct)}%)
+                    + ${esc(sib.name)} (${esc(formatPctSummary(sib.pct))})
                   </button>
                 `
               )
@@ -378,6 +546,17 @@ function renderModal(): void {
   document.getElementById("modalCloseBtn")?.addEventListener("click", closeChartModal);
   document.getElementById("modalBackdrop")?.addEventListener("click", (ev) => {
     if (ev.target === ev.currentTarget) closeChartModal();
+  });
+
+  root.querySelectorAll<HTMLButtonElement>("button[data-range]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!state) return;
+      const next: ChartRangeMode = btn.dataset.range === "48h" ? "48h" : "all";
+      if (state.rangeMode !== next) {
+        state.rangeMode = next;
+        renderModal();
+      }
+    });
   });
 
   root.querySelectorAll<HTMLButtonElement>("button[data-axis]").forEach((btn) => {
@@ -406,7 +585,7 @@ function renderModal(): void {
   });
 
   if (!loading && !error) {
-    wireChartInteractions(dates);
+    wireChartInteractions(rendered);
   }
 }
 
@@ -423,6 +602,7 @@ export async function openChartModal(opts: OpenChartOptions): Promise<void> {
     loading: true,
     error: null,
     axisMode: "prob",
+    rangeMode: "all",
     ghostSlugs: new Set<string>(),
   };
   renderModal();
@@ -433,6 +613,7 @@ export async function openChartModal(opts: OpenChartOptions): Promise<void> {
       return;
     }
     state.history = history;
+    state.rangeMode = determineDefaultRangeMode(history);
     state.loading = false;
     renderModal();
   } catch (err) {

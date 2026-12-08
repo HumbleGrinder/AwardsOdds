@@ -947,6 +947,7 @@ h2.cat {
 }
 
 .scell-foot {
+  margin-top: auto;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -1288,6 +1289,10 @@ h2.cat {
   border-collapse: collapse;
 }
 
+.matrix-table.no-books {
+  min-width: 480px;
+}
+
 .matrix-table th,
 .matrix-table td {
   padding: 8px 10px;
@@ -1429,6 +1434,13 @@ h2.cat {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  flex-wrap: wrap;
+}
+
+.modal-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   flex-wrap: wrap;
 }
 

@@ -1,5 +1,11 @@
-import type { BoardSnapshot, CategoryBoard, OutlierItem } from "@awardsodds/shared";
-import { badge } from "../lib/books.js";
+import {
+  formatPctSummary,
+  type BoardSnapshot,
+  type CategoryBoard,
+  type ContenderItem,
+  type OutlierItem,
+} from "@awardsodds/shared";
+import { badge, hasAnyBooks } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
 import { renderHeroVisual, renderMiniAvatar } from "../lib/portrait.js";
 import { openChartModal } from "../modal/chart.js";
@@ -12,6 +18,59 @@ export function formatChgBadge(chg: number): { cls: string; text: string } {
     return { cls: "chg-down", text: `▼ ${chg.toFixed(1)}%` };
   }
   return { cls: "chg-flat", text: "0.0%" };
+}
+
+function renderHeroMarketPill(active: ContenderItem): { main: string; sub: string } {
+  if (active.best) {
+    return {
+      main: `${badge(active.best.book)} <span>${esc(active.best.odds)}</span>`,
+      sub: "best in market · tap for chart",
+    };
+  }
+
+  if (active.poly !== null && active.kalshi !== null) {
+    return {
+      main: `${badge("Polymarket")} <span>${esc(formatPctSummary(active.poly))}</span> <span class="muted-dash">·</span> ${badge("Kalshi")} <span>${esc(formatPctSummary(active.kalshi))}</span>`,
+      sub: "market line · tap for chart",
+    };
+  }
+
+  if (active.poly !== null) {
+    return {
+      main: `${badge("Polymarket")} <span>${esc(formatPctSummary(active.poly))}</span>`,
+      sub: "market line · tap for chart",
+    };
+  }
+
+  if (active.kalshi !== null) {
+    return {
+      main: `${badge("Kalshi")} <span>${esc(formatPctSummary(active.kalshi))}</span>`,
+      sub: "kalshi-only · tap for chart",
+    };
+  }
+
+  return {
+    main: `<span>${esc(formatPctSummary(active.pct))}</span>`,
+    sub: "market line · tap for chart",
+  };
+}
+
+function renderStripCornerBadge(c: ContenderItem, booksExist: boolean): string {
+  if (c.best) {
+    return `<span>${badge(c.best.book)} ${esc(c.best.odds)}</span>`;
+  }
+  if (!booksExist) {
+    if (c.poly !== null && c.kalshi !== null) {
+      return `<span>${badge("Kalshi")} ${esc(formatPctSummary(c.kalshi))}</span>`;
+    }
+    if (c.kalshi !== null) {
+      return `<span>${badge("Kalshi")}</span>`;
+    }
+    if (c.poly !== null) {
+      return `<span>${badge("Polymarket")}</span>`;
+    }
+  }
+  return `<span class="muted-dash">—</span>`;
 }
 
 export function renderOutliersSection(outliers: OutlierItem[]): string {
@@ -46,7 +105,7 @@ export function renderOutliersSection(outliers: OutlierItem[]): string {
                   </div>
                 </div>
                 <div class="arb-prices">
-                  <span>${badge(o.book)} <strong>${esc(o.odds)}</strong> vs poly ${Math.round(o.poly)}%</span>
+                  <span>${badge(o.book)} <strong>${esc(o.odds)}</strong> vs poly ${esc(formatPctSummary(o.poly))}</span>
                   <span class="arb-off">${o.off.toFixed(1)}% off</span>
                 </div>
               </article>
@@ -61,7 +120,8 @@ export function renderOutliersSection(outliers: OutlierItem[]): string {
 function renderCategoryBlockInner(
   cat: CategoryBoard,
   catIdx: number,
-  selectedIdx: number
+  selectedIdx: number,
+  booksExist: boolean
 ): string {
   const safeIdx =
     selectedIdx >= 0 && selectedIdx < cat.contenders.length ? selectedIdx : 0;
@@ -70,22 +130,29 @@ function renderCategoryBlockInner(
 
   const seedBase = catIdx * 17 + safeIdx;
   const chg = formatChgBadge(active.chg);
+  const isKalshiOnlyCat =
+    cat.contenders.length > 0 &&
+    cat.contenders.every((c) => c.poly === null && c.kalshi !== null);
 
   const backLeaderHtml =
     safeIdx !== 0
       ? `<button type="button" class="back-leader-btn" data-reset-leader="${esc(cat.slug)}">★ back to leader</button>`
       : "";
 
-  const bookpillMain = active.best
-    ? `${badge(active.best.book)} <span>${esc(active.best.odds)}</span>`
-    : `<span>POLY ${Math.round(active.pct)}%</span>`;
-  const bookpillSub = active.best
-    ? "best in market · tap for chart"
-    : "market line · tap for chart";
+  const pill = renderHeroMarketPill(active);
+  const catSubText = cat.sub
+    ? isKalshiOnlyCat
+      ? `${cat.sub} · kalshi-only`
+      : cat.sub
+    : isKalshiOnlyCat
+    ? "kalshi-only market"
+    : booksExist
+    ? "market vs books"
+    : "polymarket vs kalshi";
 
   return `
     <h2 class="cat">${esc(cat.name)}</h2>
-    <div class="cat-sub">&gt; ${esc(cat.sub || "market vs books")}</div>
+    <div class="cat-sub">&gt; ${esc(catSubText)}</div>
 
     <div class="hero-stage">
       <span class="vf-corner c-tl"></span>
@@ -99,11 +166,11 @@ function renderCategoryBlockInner(
 
       <div class="hero-bottom-left">
         <div class="hero-pct-row">
-          <span class="hero-pct">${Math.round(active.pct)}%</span>
+          <span class="hero-pct">${esc(formatPctSummary(active.pct))}</span>
           <span class="hero-chg ${chg.cls}">${esc(chg.text)}</span>
         </div>
         <h3 class="hero-name">${esc(active.name)}</h3>
-        <p class="hero-sub">${esc(active.sub)}</p>
+        ${active.sub ? `<p class="hero-sub">${esc(active.sub)}</p>` : ""}
       </div>
 
       <button
@@ -112,8 +179,8 @@ function renderCategoryBlockInner(
         data-open-chart-cat="${esc(cat.slug)}"
         data-open-chart-cid="${active.id}"
       >
-        <span class="bookpill-main">${bookpillMain}</span>
-        <span class="bookpill-sub">${bookpillSub}</span>
+        <span class="bookpill-main">${pill.main}</span>
+        <span class="bookpill-sub">${esc(pill.sub)}</span>
       </button>
     </div>
 
@@ -121,9 +188,7 @@ function renderCategoryBlockInner(
       ${cat.contenders
         .map((c, idx) => {
           const itemChg = formatChgBadge(c.chg);
-          const miniBook = c.best
-            ? `<span>${badge(c.best.book)} ${esc(c.best.odds)}</span>`
-            : `<span class="muted-dash">—</span>`;
+          const miniBook = renderStripCornerBadge(c, booksExist);
           return `
             <button
               type="button"
@@ -138,11 +203,11 @@ function renderCategoryBlockInner(
                 <div class="scell-meta">
                   <div class="scell-rank">#${idx + 1} · <span class="${itemChg.cls}">${esc(itemChg.text)}</span></div>
                   <div class="scell-name">${esc(c.name)}</div>
-                  <div class="scell-sub">${esc(c.sub)}</div>
+                  ${c.sub ? `<div class="scell-sub">${esc(c.sub)}</div>` : ""}
                 </div>
               </div>
               <div class="scell-foot">
-                <span class="scell-pct">${Math.round(c.pct)}%</span>
+                <span class="scell-pct">${esc(formatPctSummary(c.pct))}</span>
                 ${miniBook}
               </div>
             </button>
@@ -155,6 +220,7 @@ function renderCategoryBlockInner(
 
 export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): void {
   const selectedByCat = new Map<string, number>();
+  const booksExist = hasAnyBooks(board);
 
   const moversHtml =
     board.movers.length > 0
@@ -195,7 +261,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
         .map(
           (cat, catIdx) => `
             <section class="cat-section" id="cat-${esc(cat.slug)}" data-cat-section="${esc(cat.slug)}" data-cat-idx="${catIdx}">
-              ${renderCategoryBlockInner(cat, catIdx, 0)}
+              ${renderCategoryBlockInner(cat, catIdx, 0, booksExist)}
             </section>
           `
         )
@@ -224,7 +290,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
       const cat = board.categories[catIdx];
       const sectionEl = container.querySelector<HTMLElement>(`[data-cat-section="${catSlug}"]`);
       if (cat && sectionEl) {
-        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, idx);
+        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, idx, booksExist);
       }
       return;
     }
@@ -237,7 +303,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
       const cat = board.categories[catIdx];
       const sectionEl = container.querySelector<HTMLElement>(`[data-cat-section="${catSlug}"]`);
       if (cat && sectionEl) {
-        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, 0);
+        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, 0, booksExist);
       }
       return;
     }

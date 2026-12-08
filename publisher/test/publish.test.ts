@@ -224,6 +224,77 @@ describe("publish.ts static snapshot compiler", () => {
     expect(contenders[0]?.pct).toBe(24);
     expect(contenders[1]?.best?.book).toBe("FanDuel");
   });
+
+  it("falls back to Kalshi 24h change when Polymarket is null and emits hybrid 48h intraday + daily history", () => {
+    const refDate = new Date("2026-12-07T18:00:00Z");
+    const compiled = compileAllSnapshots(
+      [
+        {
+          id: 2,
+          slug: "critics-choice",
+          name: "32nd Critics Choice Awards",
+          shortName: "Critics Choice",
+          subtitle: "film categories only",
+          ceremonyDate: "2027-01-10",
+          status: "live",
+          sortOrder: 10,
+          staleAfterHours: 30,
+          catalysts: [],
+          categories: [
+            {
+              id: 20,
+              slug: "best-original-screenplay",
+              name: "Best Original Screenplay",
+              shortName: "Orig. Screenplay",
+              subtitle: "",
+              sortOrder: 70,
+              isPersonCat: false,
+              contenders: [
+                {
+                  id: 301,
+                  slug: "marty-supreme",
+                  name: "Marty Supreme",
+                  filmSub: "",
+                  hasPic: false,
+                  marketSnapshots: [
+                    // > 48h ago: should collapse to 1 daily point per UTC day (latest wins)
+                    { source: "kalshi", probPct: 31.0, capturedAt: "2026-12-04T10:00:00Z" },
+                    { source: "kalshi", probPct: 33.5, capturedAt: "2026-12-04T22:00:00Z" },
+                    // ~24h ago (within [18h, 36h] and within 48h): preserves intraday timestamp & drives chg
+                    { source: "kalshi", probPct: 35.0, capturedAt: "2026-12-06T18:00:00Z" },
+                    // Intraday within last 48h: preserves 30-min timestamps
+                    { source: "kalshi", probPct: 37.5, capturedAt: "2026-12-07T17:30:00Z" },
+                    { source: "kalshi", probPct: 39.2, capturedAt: "2026-12-07T18:00:00Z" },
+                  ],
+                  bookQuotes: [],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+      refDate
+    );
+
+    const contender =
+      compiled.boards["critics-choice"]?.categories[0]?.contenders[0];
+    expect(contender?.poly).toBeNull();
+    expect(contender?.kalshi).toBe(39.2);
+    expect(contender?.pct).toBe(39.2);
+    expect(contender?.chg).toBe(4.2); // 39.2 - 35.0 from Kalshi [18h, 36h] lookback
+
+    const series =
+      compiled.histories["critics-choice"]?.["best-original-screenplay"]?.series[
+        "marty-supreme"
+      ];
+    expect(series?.polymarket).toEqual([]);
+    expect(series?.kalshi).toEqual([
+      ["2026-12-04", 33.5],
+      ["2026-12-06T18:00:00Z", 35],
+      ["2026-12-07T17:30:00Z", 37.5],
+      ["2026-12-07T18:00:00Z", 39.2],
+    ]);
+  });
 });
 
 import { evaluatePublishGate } from "../src/pi-sync.js";

@@ -31,7 +31,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: "pnpm"
 
       - name: Install workspace dependencies
         run: pnpm install
@@ -41,7 +40,10 @@ jobs:
           pnpm test
           pnpm typecheck
 
-      - name: Compile fresh static JSON snapshots from PostgreSQL (when DATABASE_URL is configured)
+      # Primary data flow: Raspberry Pi compiles static JSON into apps/web/public/data/
+      # via `pnpm pi:sync -- --push`, which triggers this workflow after cutover to `main`.
+      # Optional fallback: if a DATABASE_URL secret is configured, recompile from Postgres.
+      - name: Optional DB snapshot compile (when DATABASE_URL secret is set)
         if: env.DATABASE_URL != ''
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}

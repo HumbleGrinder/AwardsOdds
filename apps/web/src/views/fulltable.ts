@@ -1,4 +1,9 @@
-import { pctToAm, type BoardSnapshot, type ShowsIndex } from "@awardsodds/shared";
+import {
+  formatPctTable,
+  pctToAm,
+  type BoardSnapshot,
+  type ShowsIndex,
+} from "@awardsodds/shared";
 import { badge } from "../lib/books.js";
 import { copyBoardToDiscord } from "../lib/clipboard.js";
 import { esc } from "../lib/escape.js";
@@ -20,7 +25,7 @@ const PRIORITY_BOOKS = [
   "Bookmaker",
 ];
 
-function collectBoardBooks(board: BoardSnapshot): string[] {
+export function collectBoardBooks(board: BoardSnapshot): string[] {
   const present = new Set<string>();
   for (const cat of board.categories) {
     for (const c of cat.contenders) {
@@ -29,12 +34,12 @@ function collectBoardBooks(board: BoardSnapshot): string[] {
       if (c.second) present.add(c.second.book);
     }
   }
-  // Always include priority Ontario books FanDuel & DraftKings
-  present.add("FanDuel");
-  present.add("DraftKings");
+  if (present.size === 0) {
+    return [];
+  }
 
   const ordered = PRIORITY_BOOKS.filter((b) => present.has(b));
-  for (const b of present) {
+  for (const b of Array.from(present).sort((a, b) => a.localeCompare(b))) {
     if (!ordered.includes(b)) ordered.push(b);
   }
   return ordered;
@@ -45,11 +50,12 @@ export function renderFullTablePage(
   board: BoardSnapshot,
   showsIndex: ShowsIndex
 ): void {
-  document.title = `${board.showName} · Full Book Matrix · awardsodds.com`;
-
-  let mode: TerminalOddsMode = "american";
-  let catFilter = "all";
   const booksList = collectBoardBooks(board);
+  const booksExist = booksList.length > 0;
+  document.title = `${board.showName} · ${booksExist ? "Full Book Matrix" : "Market Matrix"} · awardsodds.com`;
+
+  let mode: TerminalOddsMode = booksExist ? "american" : "pct";
+  let catFilter = "all";
   const enterableShows = showsIndex.shows.filter((s) => s.status !== "upcoming");
   const now = new Date();
 
@@ -72,14 +78,14 @@ export function renderFullTablePage(
               c.poly === null
                 ? `<span class="muted-dash">—</span>`
                 : mode === "pct"
-                ? `${Math.round(c.poly)}%`
+                ? esc(formatPctTable(c.poly))
                 : esc(pctToAm(c.poly));
 
             const kalshiDisplay =
               c.kalshi === null
                 ? `<span class="muted-dash">—</span>`
                 : mode === "pct"
-                ? `${Math.round(c.kalshi)}%`
+                ? esc(formatPctTable(c.kalshi))
                 : esc(pctToAm(c.kalshi));
 
             const bookCells = booksList
@@ -89,7 +95,7 @@ export function renderFullTablePage(
                   return `<td class="num"><span class="muted-dash">—</span></td>`;
                 }
                 const isBest = c.best?.book === bookName;
-                const valText = mode === "pct" ? `${Math.round(offer.imp)}%` : offer.odds;
+                const valText = mode === "pct" ? formatPctTable(offer.imp) : offer.odds;
                 return `<td class="num ${isBest ? "matrix-best-cell" : ""}">${esc(valText)}</td>`;
               })
               .join("");
@@ -117,7 +123,7 @@ export function renderFullTablePage(
               <span style="color:var(--mut);font-size:17px">${esc(cat.sub)}</span>
             </div>
             <div class="matrix-scroll">
-              <table class="matrix-table">
+              <table class="matrix-table ${booksExist ? "" : "no-books"}">
                 <thead>
                   <tr>
                     <th style="width:36px">#</th>
@@ -138,6 +144,16 @@ export function renderFullTablePage(
       })
       .join("");
   };
+
+  const matrixHeading = booksExist
+    ? `${esc(board.showName)} · FULL BOOK MATRIX`
+    : `${esc(board.showName)} · MARKET MATRIX`;
+  const matrixSub = booksExist
+    ? "&gt; every active book quote vs prediction markets · tap any row for chart"
+    : "&gt; polymarket vs kalshi across all categories · tap any row for chart";
+  const footerNote = booksExist
+    ? "highlighted cells = best active market payout"
+    : "sportsbook columns appear automatically once quotes go live";
 
   container.innerHTML = `
     <div class="page-shell">
@@ -173,13 +189,13 @@ export function renderFullTablePage(
         <div class="term-ctrl-bar">
           <div>
             <h1 style="margin:0;font-family:Silkscreen,monospace;font-size:18px;color:var(--txt)">
-              ${esc(board.showName)} · FULL BOOK MATRIX
+              ${matrixHeading}
             </h1>
-            <div style="color:var(--mut)">&gt; every active book quote vs prediction markets · tap any row for chart</div>
+            <div style="color:var(--mut)">${matrixSub}</div>
           </div>
           <div class="seg-group" role="group" aria-label="Matrix odds format">
-            <button type="button" class="seg-btn" data-matrix-mode="pct">%</button>
-            <button type="button" class="seg-btn active" data-matrix-mode="american">American</button>
+            <button type="button" class="seg-btn ${mode === "pct" ? "active" : ""}" data-matrix-mode="pct">%</button>
+            <button type="button" class="seg-btn ${mode === "american" ? "active" : ""}" data-matrix-mode="american">American</button>
           </div>
         </div>
 
@@ -199,7 +215,7 @@ export function renderFullTablePage(
 
         <div class="board-footer-bar">
           <a class="full-table-link" href="/${esc(board.showSlug)}" data-nav>← Back to ${esc(board.showShortName)} board</a>
-          <span style="color:var(--mut)">highlighted cells = best active market payout</span>
+          <span style="color:var(--mut)">${footerNote}</span>
         </div>
       </main>
 

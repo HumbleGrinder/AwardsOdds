@@ -77,6 +77,65 @@ function writeJsonAtomic(targetPath: string, payload: unknown): void {
   fs.renameSync(tmpPath, targetPath);
 }
 
+function findNearest24hSnapshot(
+  snaps: Array<{ probPct: number; ts: number }>,
+  target24hMs: number,
+  minWindow24hMs: number,
+  maxWindow24hMs: number
+): number | null {
+  let prev24h: number | null = null;
+  let bestDist = Number.POSITIVE_INFINITY;
+  for (const snap of snaps) {
+    if (snap.ts >= minWindow24hMs && snap.ts <= maxWindow24hMs) {
+      const dist = Math.abs(snap.ts - target24hMs);
+      if (dist < bestDist) {
+        bestDist = dist;
+        prev24h = snap.probPct;
+      }
+    }
+  }
+  return prev24h;
+}
+
+/**
+ * Hybrid timeline for CategoryHistory:
+ * - Older than 48h before `refMs`: 1 point per UTC day (`YYYY-MM-DD`, keeping latest of that day)
+ * - Within last 48h (`ts >= cutoff48hMs`): preserve exact ISO timestamps (`YYYY-MM-DDTHH:MM:SSZ`)
+ *   so 1–3 day live boards display full 30-min intraday resolution.
+ */
+function buildHybridSeries(
+  snaps: Array<{ probPct: number; ts: number }>,
+  cutoff48hMs: number
+): Array<[string, number]> {
+  const olderByDay = new Map<string, { ts: number; val: number }>();
+  const recentByTs = new Map<number, number>();
+
+  for (const s of snaps) {
+    const val = roundTo(s.probPct, 2);
+    if (s.ts >= cutoff48hMs) {
+      recentByTs.set(s.ts, val);
+    } else {
+      const day = new Date(s.ts).toISOString().slice(0, 10);
+      const existing = olderByDay.get(day);
+      if (!existing || s.ts >= existing.ts) {
+        olderByDay.set(day, { ts: s.ts, val });
+      }
+    }
+  }
+
+  const points: Array<{ sortTs: number; label: string; val: number }> = [];
+  for (const [day, entry] of olderByDay.entries()) {
+    points.push({ sortTs: entry.ts, label: day, val: entry.val });
+  }
+  for (const [ts, val] of recentByTs.entries()) {
+    const iso = new Date(ts).toISOString().replace(/\.\d{3}Z$/, "Z");
+    points.push({ sortTs: ts, label: iso, val });
+  }
+
+  points.sort((a, b) => a.sortTs - b.sortTs);
+  return points.map((p) => [p.label, p.val]);
+}
+
 /**
  * Pure snapshot compiler used by both PostgreSQL `publish:data` and override compilation.
  * Applies all Section 4 math/ranking rules and validates every output via Zod.
@@ -90,6 +149,7 @@ export function compileAllSnapshots(
   const target24hMs = refMs - 24 * 3600 * 1000;
   const minWindow24hMs = refMs - 36 * 3600 * 1000;
   const maxWindow24hMs = refMs - 18 * 3600 * 1000;
+  const cutoff48hMs = refMs - 48 * 3600 * 1000;
 
   const showSummaries: ShowSummary[] = [];
   const boards: Record<string, BoardSnapshot> = {};
@@ -128,23 +188,27 @@ export function compileAllSnapshots(
         const latestPoly = polySnaps.length > 0 ? polySnaps[polySnaps.length - 1]! : null;
         const latestKalshi = kalshiSnaps.length > 0 ? kalshiSnaps[kalshiSnaps.length - 1]! : null;
 
-        // Nearest Polymarket snapshot in [18h, 36h] lookback window
-        let prev24hPoly: number | null = null;
-        let bestDist = Number.POSITIVE_INFINITY;
-        for (const snap of polySnaps) {
-          if (snap.ts >= minWindow24hMs && snap.ts <= maxWindow24hMs) {
-            const dist = Math.abs(snap.ts - target24hMs);
-            if (dist < bestDist) {
-              bestDist = dist;
-              prev24hPoly = snap.probPct;
-            }
-          }
-        }
+        const prev24hPoly = findNearest24hSnapshot(
+          polySnaps,
+          target24hMs,
+          minWindow24hMs,
+          maxWindow24hMs
+        );
+        const prev24hKalshi = findNearest24hSnapshot(
+          kalshiSnaps,
+          target24hMs,
+          minWindow24hMs,
+          maxWindow24hMs
+        );
 
         const polyPct = latestPoly ? roundTo(latestPoly.probPct, 2) : null;
         const kalshiPct = latestKalshi ? roundTo(latestKalshi.probPct, 2) : null;
         const pct = computeHeadlinePct(polyPct, kalshiPct);
-        const chg = compute24hChange(polyPct, prev24hPoly);
+        // Prefer Polymarket 24h change, falling back to Kalshi when Polymarket is absent
+        const chg =
+          polyPct !== null
+            ? compute24hChange(polyPct, prev24hPoly)
+            : compute24hChange(kalshiPct, prev24hKalshi);
 
         const { best, second, allBooks } = rankBookOffers(
           contender.bookQuotes.map((q) => ({
@@ -205,23 +269,11 @@ export function compileAllSnapshots(
           bestBook: best,
         });
 
-        // Build daily UTC series [YYYY-MM-DD, prob]
-        const polyByDay = new Map<string, number>();
-        for (const s of polySnaps) {
-          const day = new Date(s.ts).toISOString().slice(0, 10);
-          polyByDay.set(day, roundTo(s.probPct, 2));
-        }
-        const kalshiByDay = new Map<string, number>();
-        for (const s of kalshiSnaps) {
-          const day = new Date(s.ts).toISOString().slice(0, 10);
-          kalshiByDay.set(day, roundTo(s.probPct, 2));
-        }
-
         historySeries[contender.slug] = {
           contenderId: contender.id,
           name: contender.name,
-          polymarket: Array.from(polyByDay.entries()).sort((a, b) => a[0].localeCompare(b[0])),
-          kalshi: Array.from(kalshiByDay.entries()).sort((a, b) => a[0].localeCompare(b[0])),
+          polymarket: buildHybridSeries(polySnaps, cutoff48hMs),
+          kalshi: buildHybridSeries(kalshiSnaps, cutoff48hMs),
         };
       }
 
@@ -296,7 +348,7 @@ export function compileAllSnapshots(
           : {
               category: bestPicCat.name,
               leader: headlineLeader.name,
-              pct: Math.round(headlineLeader.pct),
+              pct: roundTo(headlineLeader.pct, 2),
             },
       topOutlier:
         show.status === "upcoming" || !topOut

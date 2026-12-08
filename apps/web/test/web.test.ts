@@ -2,8 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { BoardSnapshotSchema } from "@awardsodds/shared";
-import { badge, BOOKS, getBookStyle } from "../src/lib/books.js";
+import { BoardSnapshotSchema, type BoardSnapshot } from "@awardsodds/shared";
+import { badge, BOOKS, getBookStyle, hasAnyBooks } from "../src/lib/books.js";
 import { FILTERS, headshot, renderHeroVisual } from "../src/lib/portrait.js";
 import {
   daysUntilCeremony,
@@ -12,6 +12,7 @@ import {
   isSnapshotStale,
 } from "../src/lib/time.js";
 import { normalizePath, parseRoute } from "../src/router.js";
+import { collectBoardBooks } from "../src/views/fulltable.js";
 import { renderTerminalTablesHtml } from "../src/views/terminal.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -111,6 +112,68 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
     // Missing Kalshi / books render graceful muted dash
     expect(pctHtml).toContain("—");
     expect(amHtml).toContain("—");
+  });
+
+  it("hides empty sportsbook columns in pre-sportsbook mode, keeps prob visible on mobile, and formats sub-1% odds", () => {
+    const preBookBoard: BoardSnapshot = {
+      version: "5.2",
+      showSlug: "oscars",
+      showName: "99th Oscars",
+      showShortName: "Oscars",
+      ceremonyDate: "2027-03-14",
+      generatedAt: "2026-12-07T18:00:00Z",
+      staleAfterHours: 30,
+      movers: [],
+      outliers: [],
+      categories: [
+        {
+          slug: "best-picture",
+          name: "Best Picture",
+          shortName: "Best Picture",
+          sub: "the big one",
+          contenders: [
+            {
+              id: 1,
+              slug: "frontrunner",
+              name: "Frontrunner",
+              sub: "",
+              pic: false,
+              pct: 28.4,
+              chg: 1.2,
+              kalshi: 27.0,
+              poly: 28.4,
+              best: null,
+              second: null,
+              allBooks: [],
+            },
+            {
+              id: 2,
+              slug: "longshot",
+              name: "Longshot Indie",
+              sub: "",
+              pic: false,
+              pct: 0.4,
+              chg: -0.2,
+              kalshi: 0.5,
+              poly: 0.4,
+              best: null,
+              second: null,
+              allBooks: [],
+            },
+          ],
+        },
+      ],
+    };
+
+    expect(hasAnyBooks(preBookBoard)).toBe(false);
+    expect(collectBoardBooks(preBookBoard)).toEqual([]);
+
+    const html = renderTerminalTablesHtml(preBookBoard, "pct");
+    expect(html).not.toContain(">best<");
+    expect(html).not.toContain(">2nd<");
+    expect(html).toContain('<th class="num">prob</th>');
+    expect(html).toContain('<td class="num td-prob">28%</td>');
+    expect(html).toContain('<td class="num td-prob">0.4%</td>');
   });
 
   it("injects show-specific OpenGraph metadata safely into emitted route HTML", async () => {

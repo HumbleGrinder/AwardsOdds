@@ -1,3 +1,4 @@
+import type { BoardSnapshot } from "@awardsodds/shared";
 import { esc } from "./escape.js";
 
 export interface BookStyle {
@@ -33,4 +34,15 @@ export function getBookStyle(book: string): BookStyle {
 export function badge(book: string): string {
   const s = getBookStyle(book);
   return `<span class="b-badge" style="background:${esc(s.c)};color:${esc(s.t)}" title="${esc(book)}">${esc(s.a)}</span>`;
+}
+
+export function hasAnyBooks(board: BoardSnapshot): boolean {
+  for (const cat of board.categories) {
+    for (const c of cat.contenders) {
+      if (c.best !== null || c.second !== null || (c.allBooks?.length ?? 0) > 0) {
+        return true;
+      }
+    }
+  }
+  return false;
 }

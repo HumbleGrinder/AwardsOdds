@@ -1,3 +1,4 @@
+import { formatPctSummary } from "./odds.js";
 import type { BoardSnapshot } from "./schemas.js";
 
 function formatSignedPctChange(chg: number): string {
@@ -14,11 +15,11 @@ function formatSignedPctChange(chg: number): string {
  * 🏆 THE BOARD ({SHOW_SHORT_NAME}) — {ageText}
  * movers: 🚀 {Name} {+X.X%} · 🚀 {Name} {+X.X%} · 🚀 {Name} {+X.X%}  |  📉 {Name} {-X.X%} · 📉 {Name} {-X.X%}
  *
- * {Category Name} — {Leader Name} {pct}% poly ({+X.X%})
+ * {Category Name} — {Leader Name} {pct} {source} ({+X.X%})
  * ...
  *
  * widest outliers:
- * {Name} {odds} @ {book} vs poly {poly}% ({off}% off)
+ * {Name} {odds} @ {book} vs poly {poly} ({off}% off)
  * ...
  */
 export function formatDiscordBoard(board: BoardSnapshot, ageText: string): string {
@@ -51,11 +52,13 @@ export function formatDiscordBoard(board: BoardSnapshot, ageText: string): strin
     .filter((cat) => cat.contenders.length > 0)
     .map((cat) => {
       const leader = cat.contenders[0]!;
-      return `${cat.name} — ${leader.name} ${Math.round(leader.pct)}% poly (${formatSignedPctChange(leader.chg)})`;
+      const sourceLabel =
+        leader.poly !== null ? "poly" : leader.kalshi !== null ? "kalshi" : "market";
+      return `${cat.name} — ${leader.name} ${formatPctSummary(leader.pct)} ${sourceLabel} (${formatSignedPctChange(leader.chg)})`;
     });
 
   const outlierLines = board.outliers.slice(0, 3).map((o) => {
-    return `${o.name} ${o.odds} @ ${o.book} vs poly ${Math.round(o.poly)}% (${o.off.toFixed(1)}% off)`;
+    return `${o.name} ${o.odds} @ ${o.book} vs poly ${formatPctSummary(o.poly)} (${o.off.toFixed(1)}% off)`;
   });
 
   const sections: string[] = [headerLine, moversLine];

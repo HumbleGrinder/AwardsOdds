@@ -55,6 +55,34 @@ export function roundTo(val: number, decimals: number): number {
 }
 
 /**
+ * Format headline/summary probability percentage:
+ * - (0, 1) -> "<1%"
+ * - 0 -> "0%"
+ * - >= 1 -> rounded integer "%"
+ */
+export function formatPctSummary(p: number | null): string {
+  if (p === null || !Number.isFinite(p) || p < 0) return "—";
+  if (p === 0) return "0%";
+  if (p > 0 && p < 1) return "<1%";
+  return `${Math.round(p)}%`;
+}
+
+/**
+ * Format table/detail probability percentage:
+ * - (0, 0.1) -> "<0.1%"
+ * - [0.1, 1) -> "0.x%" (1 decimal)
+ * - 0 -> "0%"
+ * - >= 1 -> rounded integer "%"
+ */
+export function formatPctTable(p: number | null): string {
+  if (p === null || !Number.isFinite(p) || p < 0) return "—";
+  if (p === 0) return "0%";
+  if (p > 0 && p < 0.1) return "<0.1%";
+  if (p < 1) return `${p.toFixed(1)}%`;
+  return `${Math.round(p)}%`;
+}
+
+/**
  * Canonical Rule 1: Headline `pct` uses Polymarket probability (stored to 2 decimals),
  * falling back to Kalshi if Polymarket lacks that contender.
  */
@@ -65,21 +93,22 @@ export function computeHeadlinePct(poly: number | null, kalshi: number | null): 
 }
 
 /**
- * Canonical Rule 2: 24h Move (`chg`) = current_poly_pct - poly_pct_24h_ago (1 decimal).
+ * Canonical Rule 2: 24h Move (`chg`) = current_pct - pct_24h_ago (1 decimal).
+ * Uses Polymarket when available, or Kalshi for Kalshi-only contenders.
  */
 export function compute24hChange(
-  currentPoly: number | null,
-  prev24hPoly: number | null
+  currentPct: number | null,
+  prev24hPct: number | null
 ): number {
   if (
-    currentPoly === null ||
-    prev24hPoly === null ||
-    !Number.isFinite(currentPoly) ||
-    !Number.isFinite(prev24hPoly)
+    currentPct === null ||
+    prev24hPct === null ||
+    !Number.isFinite(currentPct) ||
+    !Number.isFinite(prev24hPct)
   ) {
     return 0;
   }
-  const diff = roundTo(currentPoly - prev24hPoly, 1);
+  const diff = roundTo(currentPct - prev24hPct, 1);
   return Object.is(diff, -0) ? 0 : diff;
 }
 

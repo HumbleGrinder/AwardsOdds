@@ -1,4 +1,4 @@
-import type { ShowSummary, ShowsIndex } from "@awardsodds/shared";
+import { formatPctSummary, type ShowSummary, type ShowsIndex } from "@awardsodds/shared";
 import { getBookStyle } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
 import {
@@ -29,13 +29,13 @@ function renderShowCard(show: ShowSummary, now: Date): string {
     `;
   } else {
     const leaderText = show.headline
-      ? `★ Leader: <strong class="pulse-highlight">${esc(show.headline.leader)} · ${Math.round(show.headline.pct)}%</strong>`
+      ? `★ Leader: <strong class="pulse-highlight">${esc(show.headline.leader)} · ${esc(formatPctSummary(show.headline.pct))}</strong>`
       : `★ Leader: <span class="muted-dash">—</span>`;
 
     const outlierBookAbbr = show.topOutlier ? getBookStyle(show.topOutlier.book).a : "";
     const outlierText = show.topOutlier
       ? `💸 Top outlier: <strong class="pulse-highlight">${esc(show.topOutlier.odds)} ${esc(outlierBookAbbr)} · ${show.topOutlier.off.toFixed(1)}% off poly</strong>`
-      : `💸 Top outlier: <span class="muted-dash">scanning lines</span>`;
+      : `💸 Top outlier: <span class="muted-dash">awaiting sportsbooks</span>`;
 
     const updatedAge = formatSmartAge(show.generatedAt, now);
 

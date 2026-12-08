@@ -10,6 +10,8 @@ import {
   computeOutliers,
   formatAmericanOdds,
   formatDiscordBoard,
+  formatPctSummary,
+  formatPctTable,
   pctToAm,
   rankBookOffers,
   rankMovers,
@@ -336,5 +338,71 @@ describe("Discord plain-text export & Zod contracts", () => {
         "The Odyssey +185 @ FanDuel vs poly 38% (3.1% off)",
       ].join("\n")
     );
+  });
+
+  it("formats sub-1% odds and handles Kalshi-only leaders + pre-sportsbook boards in Discord export", () => {
+    expect(formatPctSummary(0)).toBe("0%");
+    expect(formatPctSummary(0.42)).toBe("<1%");
+    expect(formatPctSummary(0.04)).toBe("<1%");
+    expect(formatPctSummary(38.4)).toBe("38%");
+
+    expect(formatPctTable(0)).toBe("0%");
+    expect(formatPctTable(0.42)).toBe("0.4%");
+    expect(formatPctTable(0.04)).toBe("<0.1%");
+    expect(formatPctTable(38.4)).toBe("38%");
+
+    const preBookBoard: BoardSnapshot = {
+      ...sampleBoard,
+      outliers: [],
+      categories: [
+        {
+          slug: "best-original-screenplay",
+          name: "Best Original Screenplay",
+          shortName: "Orig. Screenplay",
+          sub: "",
+          contenders: [
+            {
+              id: 30,
+              slug: "kalshi-leader",
+              name: "Marty Supreme",
+              sub: "",
+              pic: false,
+              pct: 42.0,
+              chg: 4.5,
+              kalshi: 42.0,
+              poly: null,
+              best: null,
+              second: null,
+            },
+          ],
+        },
+        {
+          slug: "best-picture",
+          name: "Best Picture",
+          shortName: "Best Picture",
+          sub: "",
+          contenders: [
+            {
+              id: 31,
+              slug: "longshot-leader",
+              name: "Tiny Indie",
+              sub: "",
+              pic: false,
+              pct: 0.6,
+              chg: 0.0,
+              kalshi: 0.5,
+              poly: 0.6,
+              best: null,
+              second: null,
+            },
+          ],
+        },
+      ],
+    };
+
+    const text = formatDiscordBoard(preBookBoard, "12m ago");
+    expect(text).toContain("Best Original Screenplay — Marty Supreme 42% kalshi (+4.5%)");
+    expect(text).toContain("Best Picture — Tiny Indie <1% poly (+0.0%)");
+    expect(text).not.toContain("widest outliers:");
   });
 });

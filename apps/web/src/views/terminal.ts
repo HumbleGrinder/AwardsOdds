@@ -1,5 +1,11 @@
-import { pctToAm, type BoardSnapshot, type BookOffer } from "@awardsodds/shared";
-import { badge } from "../lib/books.js";
+import {
+  formatPctSummary,
+  formatPctTable,
+  pctToAm,
+  type BoardSnapshot,
+  type BookOffer,
+} from "@awardsodds/shared";
+import { badge, hasAnyBooks } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
 import { openChartModal } from "../modal/chart.js";
 import { formatChgBadge, renderOutliersSection } from "./cinema.js";
@@ -14,7 +20,7 @@ function formatMarketCell(val: number | null, mode: TerminalOddsMode): string {
     const am = pctToAm(val);
     return am === "—" ? `<span class="muted-dash">—</span>` : esc(am);
   }
-  return `${Math.round(val)}%`;
+  return esc(formatPctTable(val));
 }
 
 function formatBookPill(
@@ -25,7 +31,7 @@ function formatBookPill(
   if (!offer) {
     return `<span class="muted-dash">—</span>`;
   }
-  const priceText = mode === "pct" ? `${Math.round(offer.imp)}%` : offer.odds;
+  const priceText = mode === "pct" ? formatPctSummary(offer.imp) : offer.odds;
   const cls = isPrimaryLeaderBest ? "tpill best" : "tpill";
   return `<span class="${cls}">${badge(offer.book)} <span>${esc(priceText)}</span></span>`;
 }
@@ -34,6 +40,8 @@ export function renderTerminalTablesHtml(
   board: BoardSnapshot,
   mode: TerminalOddsMode
 ): string {
+  const booksExist = hasAnyBooks(board);
+
   return board.categories
     .map((cat) => {
       const rowsHtml = cat.contenders
@@ -41,6 +49,13 @@ export function renderTerminalTablesHtml(
           const isLeader = idx === 0;
           const chg = formatChgBadge(c.chg);
           const barWidth = Math.max(2, Math.min(100, Math.round(c.pct)));
+
+          const bookCols = booksExist
+            ? `
+              <td class="num">${formatBookPill(c.best, mode, isLeader)}</td>
+              <td class="hideM num">${formatBookPill(c.second, mode, false)}</td>
+            `
+            : "";
 
           return `
             <tr
@@ -58,16 +73,63 @@ export function renderTerminalTablesHtml(
               <td class="hideM">
                 <div class="pbar-track"><div class="pbar-fill" style="width:${barWidth}%"></div></div>
               </td>
-              <td class="hideM num td-prob">${formatMarketCell(c.pct, mode)}</td>
+              <td class="${booksExist ? "hideM " : ""}num td-prob">${formatMarketCell(c.pct, mode)}</td>
               <td class="num ${chg.cls}">${esc(chg.text)}</td>
               <td class="hideM num">${formatMarketCell(c.kalshi, mode)}</td>
               <td class="hideM num">${formatMarketCell(c.poly, mode)}</td>
-              <td class="num">${formatBookPill(c.best, mode, isLeader)}</td>
-              <td class="hideM num">${formatBookPill(c.second, mode, false)}</td>
+              ${bookCols}
             </tr>
           `;
         })
         .join("");
+
+      const colgroupHtml = booksExist
+        ? `
+          <colgroup>
+            <col style="width:32px">
+            <col>
+            <col class="hideM" style="width:94px">
+            <col class="hideM" style="width:74px">
+            <col style="width:96px">
+            <col class="hideM" style="width:72px">
+            <col class="hideM" style="width:72px">
+            <col style="width:125px">
+            <col class="hideM" style="width:125px">
+          </colgroup>
+        `
+        : `
+          <colgroup>
+            <col style="width:32px">
+            <col>
+            <col class="hideM" style="width:110px">
+            <col style="width:74px">
+            <col style="width:96px">
+            <col class="hideM" style="width:82px">
+            <col class="hideM" style="width:82px">
+          </colgroup>
+        `;
+
+      const headCols = booksExist
+        ? `
+          <th>#</th>
+          <th>contender</th>
+          <th class="hideM">bar</th>
+          <th class="hideM num">prob</th>
+          <th class="num">24h</th>
+          <th class="hideM num">kalshi</th>
+          <th class="hideM num">poly</th>
+          <th class="num">best</th>
+          <th class="hideM num">2nd</th>
+        `
+        : `
+          <th>#</th>
+          <th>contender</th>
+          <th class="hideM">bar</th>
+          <th class="num">prob</th>
+          <th class="num">24h</th>
+          <th class="hideM num">kalshi</th>
+          <th class="hideM num">poly</th>
+        `;
 
       return `
         <section class="term-cat-block">
@@ -76,28 +138,10 @@ export function renderTerminalTablesHtml(
             <span style="color:var(--mut);font-size:17px">${esc(cat.sub)}</span>
           </div>
           <table class="term-table">
-            <colgroup>
-              <col style="width:32px">
-              <col>
-              <col class="hideM" style="width:94px">
-              <col class="hideM" style="width:74px">
-              <col style="width:96px">
-              <col class="hideM" style="width:72px">
-              <col class="hideM" style="width:72px">
-              <col style="width:125px">
-              <col class="hideM" style="width:125px">
-            </colgroup>
+            ${colgroupHtml}
             <thead>
               <tr>
-                <th>#</th>
-                <th>contender</th>
-                <th class="hideM">bar</th>
-                <th class="hideM num">prob</th>
-                <th class="num">24h</th>
-                <th class="hideM num">kalshi</th>
-                <th class="hideM num">poly</th>
-                <th class="num">best</th>
-                <th class="hideM num">2nd</th>
+                ${headCols}
               </tr>
             </thead>
             <tbody>
@@ -131,7 +175,7 @@ function renderMarqueeHalf(board: BoardSnapshot): string {
         <span class="marquee-item" data-mq-cat="${esc(cat.slug)}" data-mq-cid="${leader.id}">
           <span style="color:var(--pink)">★</span>
           <span>${esc(cat.shortName)}:</span>
-          <strong style="color:var(--gold)">${esc(leader.name)} ${Math.round(leader.pct)}%</strong>
+          <strong style="color:var(--gold)">${esc(leader.name)} ${esc(formatPctSummary(leader.pct))}</strong>
         </span>
       `;
     });

@@ -1,5 +1,13 @@
 import type { BoardSnapshot, ShowSummary } from "@awardsodds/shared";
+import { hasAnyBooks } from "./books.js";
 import { esc } from "./escape.js";
+
+function formatSeoPct(p: number): string {
+  if (!Number.isFinite(p) || p < 0) return "—";
+  if (p === 0) return "0%";
+  if (p > 0 && p < 1) return "<1%";
+  return `${Math.round(p)}%`;
+}
 
 export interface RouteSeoMeta {
   title: string;
@@ -16,13 +24,20 @@ export function buildShowBoardSeo(
 ): RouteSeoMeta {
   const showName = board?.showName ?? summary?.name ?? slug;
   const baseUrl = `https://awardsodds.com/${encodeURIComponent(slug)}`;
+  const booksExist = board ? hasAnyBooks(board) : false;
 
   if (isTable) {
     const catCount = board?.categories.length ?? summary?.categoryCount ?? 8;
+    const matrixLabel = booksExist
+      ? "Full Sportsbook & Market Matrix"
+      : "Polymarket vs Kalshi Matrix";
+    const matrixDesc = booksExist
+      ? `Side-by-side Polymarket, Kalshi, FanDuel & DraftKings odds across ${catCount} film categories.`
+      : `Side-by-side Polymarket & Kalshi odds across ${catCount} film categories.`;
     return {
       title: `${showName} · Full Book Matrix · awardsodds.com`,
-      ogTitle: `${showName} — Full Sportsbook & Market Matrix`,
-      description: `Side-by-side Polymarket, Kalshi, FanDuel & DraftKings odds across ${catCount} film categories.`,
+      ogTitle: `${showName} — ${matrixLabel}`,
+      description: matrixDesc,
       url: `${baseUrl}/table`,
     };
   }
@@ -45,7 +60,7 @@ export function buildShowBoardSeo(
 
   const parts: string[] = [];
   if (bestPic && leader) {
-    parts.push(`${bestPic.name}: ${leader.name} ${Math.round(leader.pct)}%`);
+    parts.push(`${bestPic.name}: ${leader.name} ${formatSeoPct(leader.pct)}`);
   }
   if (topOutlier) {
     parts.push(
@@ -56,7 +71,9 @@ export function buildShowBoardSeo(
 
   return {
     title: `${showName} Odds · awardsodds.com`,
-    ogTitle: `🏆 ${showName} — Market vs Sportsbook Odds`,
+    ogTitle: booksExist
+      ? `🏆 ${showName} — Market vs Sportsbook Odds`
+      : `🏆 ${showName} — Polymarket vs Kalshi Odds`,
     description: parts.join(" · "),
     url: baseUrl,
   };

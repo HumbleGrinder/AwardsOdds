@@ -26,46 +26,62 @@
           "polymarket": {
             "event_slug": "oscars-2027-best-picture-winner-20260727173620857"
           },
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARPIC-27"
+          }
         },
         "best-director": {
           "polymarket": {
             "event_slug": "oscars-2027-best-director-winner-20260727173335231"
           },
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARDIR-27"
+          }
         },
         "best-actor": {
           "polymarket": {
             "event_slug": "oscars-2027-best-actor-winner-20260727174302919"
           },
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARACTO-27"
+          }
         },
         "best-actress": {
           "polymarket": {
             "event_slug": "oscars-2027-best-actress-winner-20260727174350980"
           },
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARACTR-27"
+          }
         },
         "best-supporting-actor": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARSUPACTO-27"
+          }
         },
         "best-supporting-actress": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARSUPACTR-27"
+          }
         },
         "best-original-screenplay": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARSPLAY-27"
+          }
         },
         "best-adapted-screenplay": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXOSCARASPLAY-27"
+          }
         }
       }
     },
     "critics-choice": {
-      "enabled": false,
+      "enabled": true,
       "phase": "locked",
       "quarantine_min_prob_pct": 0.0,
       "ignore_labels": [
@@ -74,36 +90,64 @@
       ],
       "categories": {
         "best-picture": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSPIC-27"
+          }
         },
         "best-director": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-director-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSDIR-27"
+          }
         },
         "best-actor": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-actor-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSACTO-27"
+          }
         },
         "best-actress": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-actress-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSACTR-27"
+          }
         },
         "best-supporting-actor": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-supporting-actor-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSSUPACTO-27"
+          }
         },
         "best-supporting-actress": {
-          "polymarket": null,
-          "kalshi": null
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-supporting-actress-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSSUPACTR-27"
+          }
         },
         "best-original-screenplay": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXCRITICSOSPLAY-27"
+          }
         },
         "best-adapted-screenplay": {
           "polymarket": null,
-          "kalshi": null
+          "kalshi": {
+            "event_ticker": "KXCRITICSASPLAY-27"
+          }
         }
       }
     }

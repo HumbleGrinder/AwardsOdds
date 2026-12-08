@@ -57,29 +57,102 @@ export function roundTo(val: number, decimals: number): number {
 /**
  * Format headline/summary probability percentage:
  * - (0, 1) -> "<1%"
+ * - [1, 10) -> "x.x%" (1 decimal for single-digit nuance)
  * - 0 -> "0%"
- * - >= 1 -> rounded integer "%"
+ * - >= 10 -> rounded integer "%"
  */
 export function formatPctSummary(p: number | null): string {
   if (p === null || !Number.isFinite(p) || p < 0) return "—";
   if (p === 0) return "0%";
   if (p > 0 && p < 1) return "<1%";
+  if (p < 10) return `${p.toFixed(1)}%`;
   return `${Math.round(p)}%`;
 }
 
 /**
  * Format table/detail probability percentage:
  * - (0, 0.1) -> "<0.1%"
- * - [0.1, 1) -> "0.x%" (1 decimal)
+ * - [0.1, 10) -> "x.x%" (1 decimal for sub-10% nuance)
  * - 0 -> "0%"
- * - >= 1 -> rounded integer "%"
+ * - >= 10 -> rounded integer "%"
  */
 export function formatPctTable(p: number | null): string {
   if (p === null || !Number.isFinite(p) || p < 0) return "—";
   if (p === 0) return "0%";
   if (p > 0 && p < 0.1) return "<0.1%";
-  if (p < 1) return `${p.toFixed(1)}%`;
+  if (p < 10) return `${p.toFixed(1)}%`;
   return `${Math.round(p)}%`;
+}
+
+/**
+ * Average implied probability across Polymarket and Kalshi for a nomination contender.
+ */
+export function computeContenderAvgImpliedProb(
+  poly: number | null,
+  kalshi: number | null,
+  fallbackPct: number = 0
+): number {
+  const validPoly = poly !== null && Number.isFinite(poly) && poly > 0 ? poly : null;
+  const validKalshi = kalshi !== null && Number.isFinite(kalshi) && kalshi > 0 ? kalshi : null;
+  if (validPoly !== null && validKalshi !== null) {
+    return roundTo((validPoly + validKalshi) / 2, 2);
+  }
+  if (validPoly !== null) return roundTo(validPoly, 2);
+  if (validKalshi !== null) return roundTo(validKalshi, 2);
+  return Number.isFinite(fallbackPct) && fallbackPct > 0 ? roundTo(fallbackPct, 2) : 0;
+}
+
+export interface SlateParlayResult {
+  count: number;
+  combinedProb: number;
+  combinedPct: number;
+  oneInX: number | null;
+  americanOdds: string;
+}
+
+/**
+ * Raw independent probability multiplication for "Build Your Own Nominations" slate parlay.
+ */
+export function computeSlateParlay(probsPct: number[]): SlateParlayResult {
+  if (probsPct.length === 0) {
+    return {
+      count: 0,
+      combinedProb: 0,
+      combinedPct: 0,
+      oneInX: null,
+      americanOdds: "—",
+    };
+  }
+
+  let combinedProb = 1;
+  for (const pct of probsPct) {
+    if (!Number.isFinite(pct) || pct <= 0) {
+      combinedProb = 0;
+      break;
+    }
+    const clamped = Math.min(99.9, Math.max(0.01, pct));
+    combinedProb *= clamped / 100;
+  }
+
+  const combinedPct = combinedProb * 100;
+  const oneInX = combinedProb > 0 ? Math.max(1, Math.round(1 / combinedProb)) : null;
+
+  let americanOdds = "—";
+  if (combinedProb > 0 && combinedProb < 1) {
+    if (combinedProb >= 0.5) {
+      americanOdds = `-${Math.round((combinedProb / (1 - combinedProb)) * 100).toLocaleString("en-US")}`;
+    } else {
+      americanOdds = `+${Math.round(((1 - combinedProb) / combinedProb) * 100).toLocaleString("en-US")}`;
+    }
+  }
+
+  return {
+    count: probsPct.length,
+    combinedProb,
+    combinedPct,
+    oneInX,
+    americanOdds,
+  };
 }
 
 /**

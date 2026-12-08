@@ -1,10 +1,15 @@
-import { fetchBoardSnapshot, fetchShowsIndex } from "./lib/data.js";
+import {
+  fetchBoardSnapshot,
+  fetchNominationsSnapshot,
+  fetchShowsIndex,
+} from "./lib/data.js";
 import { esc } from "./lib/escape.js";
 import { closeChartModal, initChartModalGlobalEvents } from "./modal/chart.js";
 import { startRouter, type RouteMatch } from "./router.js";
 import { renderBoardPage } from "./views/board.js";
 import { renderFullTablePage } from "./views/fulltable.js";
 import { renderHubView } from "./views/hub.js";
+import { renderNominationsPage } from "./views/nominations.js";
 
 function renderErrorScreen(container: HTMLElement, title: string, detail: string): void {
   document.title = `${title} · awardsodds.com`;
@@ -64,6 +69,15 @@ async function handleRoute(route: RouteMatch): Promise<void> {
         fetchBoardSnapshot(route.showSlug),
       ]);
       renderFullTablePage(appEl, board, showsIndex);
+      return;
+    }
+
+    if (route.kind === "nominations") {
+      const [showsIndex, nomBoard] = await Promise.all([
+        fetchShowsIndex(),
+        fetchNominationsSnapshot(route.showSlug),
+      ]);
+      renderNominationsPage(appEl, nomBoard, showsIndex, route.builder);
       return;
     }
 

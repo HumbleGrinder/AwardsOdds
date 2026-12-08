@@ -68,7 +68,7 @@ export function renderTerminalTablesHtml(
           const bookCols = booksExist
             ? `
               <td class="num">${formatBookPill(c.best, mode, isLeader)}</td>
-              <td class="hideM num">${formatBookPill(c.second, mode, false)}</td>
+              <td class="hideM term-hide-2col num">${formatBookPill(c.second, mode, false)}</td>
             `
             : "";
 
@@ -85,7 +85,7 @@ export function renderTerminalTablesHtml(
                   ${c.sub ? `<span class="td-sub">· ${esc(c.sub)}</span>` : ""}
                 </div>
               </td>
-              <td class="hideM">
+              <td class="${booksExist ? "hideM term-hide-2col" : "hideM"}">
                 <div class="pbar-track"><div class="pbar-fill" style="width:${barWidth}%"></div></div>
               </td>
               <td class="${booksExist ? "hideM " : ""}num td-prob">${formatMarketCell(c.pct, mode)}</td>
@@ -103,24 +103,24 @@ export function renderTerminalTablesHtml(
           <colgroup>
             <col style="width:32px">
             <col>
-            <col class="hideM" style="width:94px">
-            <col class="hideM" style="width:74px">
-            <col style="width:96px">
-            <col class="hideM" style="width:72px">
-            <col class="hideM" style="width:72px">
+            <col class="hideM term-hide-2col" style="width:94px">
+            <col class="hideM" style="width:66px">
+            <col style="width:88px">
+            <col class="hideM" style="width:66px">
+            <col class="hideM" style="width:66px">
             <col style="width:125px">
-            <col class="hideM" style="width:125px">
+            <col class="hideM term-hide-2col" style="width:125px">
           </colgroup>
         `
         : `
           <colgroup>
-            <col style="width:32px">
+            <col style="width:28px">
             <col>
-            <col class="hideM" style="width:110px">
-            <col style="width:74px">
-            <col style="width:96px">
-            <col class="hideM" style="width:82px">
-            <col class="hideM" style="width:82px">
+            <col class="hideM" style="width:74px">
+            <col style="width:68px">
+            <col style="width:88px">
+            <col class="hideM" style="width:72px">
+            <col class="hideM" style="width:72px">
           </colgroup>
         `;
 
@@ -128,13 +128,13 @@ export function renderTerminalTablesHtml(
         ? `
           <th>#</th>
           <th>contender</th>
-          <th class="hideM">bar</th>
+          <th class="hideM term-hide-2col">bar</th>
           <th class="hideM num">prob</th>
           <th class="num">24h</th>
           <th class="hideM num">kalshi</th>
           <th class="hideM num">poly</th>
           <th class="num">best</th>
-          <th class="hideM num">2nd</th>
+          <th class="hideM term-hide-2col num">2nd</th>
         `
         : `
           <th>#</th>
@@ -221,7 +221,7 @@ export function renderTerminalView(container: HTMLElement, board: BoardSnapshot)
       </div>
     </div>
 
-    <div id="termTables">
+    <div id="termTables" class="term-grid">
       ${renderTerminalTablesHtml(board, mode)}
     </div>
 

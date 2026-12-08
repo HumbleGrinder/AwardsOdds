@@ -34,6 +34,7 @@ export const ShowSummarySchema = z.object({
   status: z.enum(["live", "upcoming", "archived"]),
   categoryCount: z.number().int().nonnegative(),
   generatedAt: z.string().nullable(),
+  hasNominations: z.boolean().optional(),
   headline: ShowHeadlineSchema.nullable().optional(),
   topOutlier: ShowTopOutlierSchema.nullable().optional(),
 });
@@ -114,6 +115,26 @@ export const BoardSnapshotSchema = z.object({
 });
 
 export type BoardSnapshot = z.infer<typeof BoardSnapshotSchema>;
+
+export const NominationsCategorySchema = CategoryBoardSchema.extend({
+  slotLimit: z.number().int().positive(),
+});
+
+export type NominationsCategory = z.infer<typeof NominationsCategorySchema>;
+
+export const NominationsSnapshotSchema = z.object({
+  version: z.string(),
+  showSlug: z.string().min(1),
+  showName: z.string().min(1),
+  showShortName: z.string().min(1),
+  nominationDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  generatedAt: z.string(),
+  staleAfterHours: z.number().positive(),
+  historySlug: z.string().min(1),
+  categories: z.array(NominationsCategorySchema),
+});
+
+export type NominationsSnapshot = z.infer<typeof NominationsSnapshotSchema>;
 
 export const CatalystMarkerSchema = z.object({
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),

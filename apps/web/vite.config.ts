@@ -2,8 +2,17 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
-import type { BoardSnapshot, ShowSummary, ShowsIndex } from "@awardsodds/shared";
-import { buildShowBoardSeo, injectRouteSeoIntoHtml } from "./src/lib/seo.js";
+import type {
+  BoardSnapshot,
+  NominationsSnapshot,
+  ShowSummary,
+  ShowsIndex,
+} from "@awardsodds/shared";
+import {
+  buildShowBoardSeo,
+  buildShowNominationsSeo,
+  injectRouteSeoIntoHtml,
+} from "./src/lib/seo.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -64,6 +73,25 @@ function githubPagesCleanRoutesPlugin(): Plugin {
         fs.mkdirSync(tableRouteDir, { recursive: true });
         fs.writeFileSync(path.join(showRouteDir, "index.html"), boardHtml, "utf8");
         fs.writeFileSync(path.join(tableRouteDir, "index.html"), tableHtml, "utf8");
+
+        const nomPath = path.join(dataDir, slug, "nominations.json");
+        if (slug === "oscars" || fs.existsSync(nomPath)) {
+          let nomBoard: NominationsSnapshot | null = null;
+          if (fs.existsSync(nomPath)) {
+            try {
+              nomBoard = JSON.parse(fs.readFileSync(nomPath, "utf8")) as NominationsSnapshot;
+            } catch {
+              nomBoard = null;
+            }
+          }
+          const nomHtml = injectRouteSeoIntoHtml(
+            baseHtml,
+            buildShowNominationsSeo(slug, nomBoard, summary)
+          );
+          const nomRouteDir = path.join(distDir, slug, "nominations");
+          fs.mkdirSync(nomRouteDir, { recursive: true });
+          fs.writeFileSync(path.join(nomRouteDir, "index.html"), nomHtml, "utf8");
+        }
       }
 
       // Emit 404.html SPA fallback for future shows added dynamically

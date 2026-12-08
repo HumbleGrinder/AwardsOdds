@@ -3,9 +3,11 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   BoardSnapshotSchema,
+  NominationsSnapshotSchema,
   OverrideShowSchema,
   roundTo,
   type BoardSnapshot,
+  type NominationsSnapshot,
 } from "@awardsodds/shared";
 import { REPO_ROOT } from "./db.js";
 import {
@@ -217,6 +219,66 @@ function loadPreviousBoardsFromDisk(dataDir: string): Record<string, BoardSnapsh
   return out;
 }
 
+function loadPreviousNominationsFromDisk(dataDir: string): Record<string, NominationsSnapshot> {
+  const out: Record<string, NominationsSnapshot> = {};
+  if (!fs.existsSync(dataDir)) return out;
+
+  for (const entry of fs.readdirSync(dataDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const nomPath = path.join(dataDir, entry.name, "nominations.json");
+    if (!fs.existsSync(nomPath)) continue;
+    try {
+      const parsed = NominationsSnapshotSchema.parse(JSON.parse(fs.readFileSync(nomPath, "utf8")));
+      out[entry.name] = parsed;
+    } catch {
+      // Ignore corrupt file so next compile overwrites cleanly
+    }
+  }
+  return out;
+}
+
+function checkNominationsDelta(
+  prevNoms: Record<string, NominationsSnapshot>,
+  nextNoms: Record<string, NominationsSnapshot>,
+  minProbDelta: number
+): string | null {
+  const prevSlugs = Object.keys(prevNoms).sort();
+  const nextSlugs = Object.keys(nextNoms).sort();
+  if (prevSlugs.join(",") !== nextSlugs.join(",")) {
+    return "nominations roster changed";
+  }
+
+  let maxDelta = 0;
+  for (const slug of nextSlugs) {
+    const pn = prevNoms[slug]!;
+    const nn = nextNoms[slug]!;
+    if (pn.categories.length !== nn.categories.length) {
+      return "nominations category count changed";
+    }
+    const prevCatMap = new Map(pn.categories.map((c) => [c.slug, c]));
+    for (const nc of nn.categories) {
+      const pc = prevCatMap.get(nc.slug);
+      if (!pc || pc.contenders.length !== nc.contenders.length) {
+        return `nominations contender roster updated (${nc.slug})`;
+      }
+      const prevMap = new Map(pc.contenders.map((c) => [c.slug, c]));
+      for (const c of nc.contenders) {
+        const old = prevMap.get(c.slug);
+        if (!old) return `nominations contender added (${c.slug})`;
+        const d1 = Math.abs(c.pct - old.pct);
+        const d2 = c.poly !== null && old.poly !== null ? Math.abs(c.poly - old.poly) : 0;
+        const d3 = c.kalshi !== null && old.kalshi !== null ? Math.abs(c.kalshi - old.kalshi) : 0;
+        maxDelta = Math.max(maxDelta, d1, d2, d3);
+      }
+    }
+  }
+
+  if (maxDelta >= minProbDelta) {
+    return `nominations max Δ=${roundTo(maxDelta, 1).toFixed(1)}% >= ${minProbDelta.toFixed(1)}%`;
+  }
+  return null;
+}
+
 function getNumFlag(args: string[], flag: string, fallback: number): number {
   const idx = args.indexOf(flag);
   if (idx !== -1 && idx + 1 < args.length) {
@@ -242,6 +304,7 @@ async function main(): Promise<void> {
 
   const dataDir = path.join(REPO_ROOT, "apps/web/public/data");
   const prevBoards = loadPreviousBoardsFromDisk(dataDir);
+  const prevNoms = loadPreviousNominationsFromDisk(dataDir);
 
   const rawShows = fromOverrides
     ? overridesToRawInputs(
@@ -266,12 +329,17 @@ async function main(): Promise<void> {
     force,
   });
 
-  if (!decision.shouldPublish) {
+  const nomReason = !decision.shouldPublish
+    ? checkNominationsDelta(prevNoms, compiled.nominations, minProbDelta)
+    : null;
+
+  if (!decision.shouldPublish && !nomReason) {
     console.log(`[pi:sync] SKIPPED — ${decision.reason}`);
     return;
   }
 
-  console.log(`[pi:sync] PUBLISHING — ${decision.reason}`);
+  const finalReason = decision.shouldPublish ? decision.reason : nomReason!;
+  console.log(`[pi:sync] PUBLISHING — ${finalReason}`);
   writeCompiledSnapshotsToDisk(compiled, dataDir);
 
   if (shouldPush) {

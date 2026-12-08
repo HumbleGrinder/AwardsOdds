@@ -6,8 +6,10 @@ import {
   BoardSnapshotSchema,
   CategoryHistorySchema,
   compute24hChange,
+  computeContenderAvgImpliedProb,
   computeHeadlinePct,
   computeOutliers,
+  computeSlateParlay,
   formatAmericanOdds,
   formatDiscordBoard,
   formatPctSummary,
@@ -340,15 +342,18 @@ describe("Discord plain-text export & Zod contracts", () => {
     );
   });
 
-  it("formats sub-1% odds and handles Kalshi-only leaders + pre-sportsbook boards in Discord export", () => {
+  it("formats sub-1% and single-digit odds and handles Kalshi-only leaders + pre-sportsbook boards in Discord export", () => {
     expect(formatPctSummary(0)).toBe("0%");
     expect(formatPctSummary(0.42)).toBe("<1%");
     expect(formatPctSummary(0.04)).toBe("<1%");
+    expect(formatPctSummary(2.42)).toBe("2.4%");
+    expect(formatPctSummary(9.6)).toBe("9.6%");
     expect(formatPctSummary(38.4)).toBe("38%");
 
     expect(formatPctTable(0)).toBe("0%");
     expect(formatPctTable(0.42)).toBe("0.4%");
     expect(formatPctTable(0.04)).toBe("<0.1%");
+    expect(formatPctTable(2.42)).toBe("2.4%");
     expect(formatPctTable(38.4)).toBe("38%");
 
     const preBookBoard: BoardSnapshot = {
@@ -404,5 +409,31 @@ describe("Discord plain-text export & Zod contracts", () => {
     expect(text).toContain("Best Original Screenplay — Marty Supreme 42% kalshi (+4.5%)");
     expect(text).toContain("Best Picture — Tiny Indie <1% poly (+0.0%)");
     expect(text).not.toContain("widest outliers:");
+  });
+
+  it("computes average nomination probability and raw independent slate parlay math", () => {
+    expect(computeContenderAvgImpliedProb(80, 90, 80)).toBe(85);
+    expect(computeContenderAvgImpliedProb(null, 62.5, 62.5)).toBe(62.5);
+    expect(computeContenderAvgImpliedProb(74, null, 74)).toBe(74);
+
+    expect(computeSlateParlay([])).toEqual({
+      count: 0,
+      combinedProb: 0,
+      combinedPct: 0,
+      oneInX: null,
+      americanOdds: "—",
+    });
+
+    // 50% * 50% = 25% -> +300 (1 in 4)
+    const twoPick = computeSlateParlay([50, 50]);
+    expect(twoPick.count).toBe(2);
+    expect(twoPick.combinedPct).toBeCloseTo(25, 4);
+    expect(twoPick.oneInX).toBe(4);
+    expect(twoPick.americanOdds).toBe("+300");
+
+    // 80% * 80% = 64% -> -178 (1 in 2)
+    const favParlay = computeSlateParlay([80, 80]);
+    expect(favParlay.combinedPct).toBeCloseTo(64, 4);
+    expect(favParlay.americanOdds).toBe("-178");
   });
 });

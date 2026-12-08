@@ -4,6 +4,7 @@ export type RouteMatch =
   | { kind: "hub" }
   | { kind: "board"; showSlug: string; view: BoardViewMode }
   | { kind: "table"; showSlug: string }
+  | { kind: "nominations"; showSlug: string; builder: boolean }
   | { kind: "notfound"; path: string };
 
 export function normalizePath(pathname: string): string {
@@ -34,6 +35,17 @@ export function parseRoute(pathname: string, search: string): RouteMatch {
     const slug = segments[0]!;
     if (/^[a-z0-9-]+$/i.test(slug)) {
       return { kind: "table", showSlug: slug.toLowerCase() };
+    }
+  }
+
+  if (segments.length === 2 && segments[1] === "nominations") {
+    const slug = segments[0]!;
+    if (/^[a-z0-9-]+$/i.test(slug)) {
+      return {
+        kind: "nominations",
+        showSlug: slug.toLowerCase(),
+        builder: params.get("mode") === "builder",
+      };
     }
   }
 
@@ -78,6 +90,17 @@ export function setBoardViewQueryParam(view: BoardViewMode): void {
   const url = new URL(window.location.href);
   url.pathname = normalizePath(url.pathname);
   url.searchParams.set("view", view);
+  window.history.replaceState(null, "", `${url.pathname}${url.search}`);
+}
+
+export function setNominationsBuilderQueryParam(active: boolean): void {
+  const url = new URL(window.location.href);
+  url.pathname = normalizePath(url.pathname);
+  if (active) {
+    url.searchParams.set("mode", "builder");
+  } else {
+    url.searchParams.delete("mode");
+  }
   window.history.replaceState(null, "", `${url.pathname}${url.search}`);
 }
 

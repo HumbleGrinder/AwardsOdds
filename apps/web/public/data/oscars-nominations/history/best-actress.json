@@ -1,0 +1,137 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-actress",
+  "generatedAt": "2026-12-08T03:04:38.533Z",
+  "catalysts": [
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    }
+  ],
+  "series": {
+    "zendaya": {
+      "contenderId": 69,
+      "name": "Zendaya",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          82.6
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          84
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          85
+        ]
+      ]
+    },
+    "emily-blunt": {
+      "contenderId": 70,
+      "name": "Emily Blunt",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          75
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          76.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          78
+        ]
+      ]
+    },
+    "olivia-wilde": {
+      "contenderId": 71,
+      "name": "Olivia Wilde",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          67.4
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          69
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          71
+        ]
+      ]
+    },
+    "renate-reinsve": {
+      "contenderId": 72,
+      "name": "Renate Reinsve",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          60.2
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          62
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          64
+        ]
+      ]
+    },
+    "jodie-comer": {
+      "contenderId": 73,
+      "name": "Jodie Comer",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          40
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          41.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          43
+        ]
+      ]
+    },
+    "lily-rose-depp": {
+      "contenderId": 74,
+      "name": "Lily-Rose Depp",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          21
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          22
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          23.5
+        ]
+      ]
+    }
+  }
+}

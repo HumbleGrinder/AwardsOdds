@@ -1,21 +1,24 @@
 import {
   BoardSnapshotSchema,
   CategoryHistorySchema,
+  NominationsSnapshotSchema,
   ShowsIndexSchema,
   type BoardSnapshot,
   type CategoryHistory,
+  type NominationsSnapshot,
   type ShowsIndex,
 } from "@awardsodds/shared";
 
 /**
  * Execution Rule 5:
  * The browser frontend ONLY fetches static JSON snapshots (`/data/shows.json`,
- * `/data/{show}/board.json`, `/data/{show}/history/{cat}.json`) and NEVER calls
- * exchanges, sportsbooks, or Postgres directly.
+ * `/data/{show}/board.json`, `/data/{show}/nominations.json`, `/data/{show}/history/{cat}.json`)
+ * and NEVER calls exchanges, sportsbooks, or Postgres directly.
  */
 
 let showsCache: ShowsIndex | null = null;
 const boardCache = new Map<string, BoardSnapshot>();
+const nominationsCache = new Map<string, NominationsSnapshot>();
 const historyCache = new Map<string, CategoryHistory>();
 
 export async function fetchShowsIndex(): Promise<ShowsIndex> {
@@ -42,6 +45,21 @@ export async function fetchBoardSnapshot(showSlug: string): Promise<BoardSnapsho
   const raw: unknown = await res.json();
   const parsed = BoardSnapshotSchema.parse(raw);
   boardCache.set(showSlug, parsed);
+  return parsed;
+}
+
+export async function fetchNominationsSnapshot(showSlug: string): Promise<NominationsSnapshot> {
+  const cached = nominationsCache.get(showSlug);
+  if (cached) return cached;
+
+  const safeSlug = encodeURIComponent(showSlug);
+  const res = await fetch(`/data/${safeSlug}/nominations.json`, { cache: "no-cache" });
+  if (!res.ok) {
+    throw new Error(`Nominations snapshot not found for '${showSlug}' (HTTP ${res.status})`);
+  }
+  const raw: unknown = await res.json();
+  const parsed = NominationsSnapshotSchema.parse(raw);
+  nominationsCache.set(showSlug, parsed);
   return parsed;
 }
 

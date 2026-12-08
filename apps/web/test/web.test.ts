@@ -36,6 +36,16 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
       kind: "table",
       showSlug: "critics-choice",
     });
+    expect(parseRoute("/oscars/nominations", "")).toEqual({
+      kind: "nominations",
+      showSlug: "oscars",
+      builder: false,
+    });
+    expect(parseRoute("/oscars/nominations/", "?mode=builder")).toEqual({
+      kind: "nominations",
+      showSlug: "oscars",
+      builder: true,
+    });
     expect(parseRoute("/unknown/deep/path", "").kind).toBe("notfound");
   });
 
@@ -183,7 +193,7 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
   });
 
   it("injects show-specific OpenGraph metadata safely into emitted route HTML", async () => {
-    const { buildShowBoardSeo, injectRouteSeoIntoHtml } = await import("../src/lib/seo.js");
+    const { buildShowBoardSeo, buildShowNominationsSeo, injectRouteSeoIntoHtml } = await import("../src/lib/seo.js");
     const baseHtml = fs.readFileSync(path.resolve(__dirname, "../index.html"), "utf8");
     const boardRaw = JSON.parse(
       fs.readFileSync(
@@ -201,5 +211,9 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
     expect(injected).toContain("Best Picture: The Odyssey 35%");
     expect(injected).toContain("Top outlier: Dune: Part Three +350 @ FanDuel (7.1% off poly)");
     expect(injected).toContain('property="og:url" content="https://awardsodds.com/oscars"');
+
+    const nomSeo = buildShowNominationsSeo("oscars", null, null);
+    expect(nomSeo.url).toBe("https://awardsodds.com/oscars/nominations");
+    expect(nomSeo.title).toContain("Nominations & Slate Builder");
   });
 });

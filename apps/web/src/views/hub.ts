@@ -51,8 +51,13 @@ function renderShowCard(show: ShowSummary, now: Date): string {
     `;
   }
 
+  const nomBtnHtml =
+    isEnterable && (show.hasNominations || show.slug === "oscars")
+      ? `<a class="enter-btn secondary" href="/${esc(show.slug)}/nominations" data-nav id="enter-${esc(show.slug)}-noms">★ NOMINATIONS &amp; SLATE BUILDER →</a>`
+      : "";
+
   const actionHtml = isEnterable
-    ? `<a class="enter-btn" href="/${esc(show.slug)}" data-nav id="enter-${esc(show.slug)}">▶ ENTER BOARD</a>`
+    ? `<div class="hub-card-actions"><a class="enter-btn" href="/${esc(show.slug)}" data-nav id="enter-${esc(show.slug)}">▶ ENTER BOARD</a>${nomBtnHtml}</div>`
     : `<button type="button" class="enter-btn locked" disabled>LOCKED · OPENING SOON</button>`;
 
   return `

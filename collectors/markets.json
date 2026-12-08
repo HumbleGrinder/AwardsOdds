@@ -104,6 +104,102 @@
         }
       }
     },
+    "oscars-nominations": {
+      "enabled": true,
+      "phase": "open",
+      "auto_add_min_prob_pct": 3.0,
+      "quarantine_min_prob_pct": 2.0,
+      "ignore_labels": [
+        "Other",
+        "Field",
+        "Tie",
+        "Any Other",
+        "Any Other Film",
+        "Any Other Person",
+        "None of the above",
+        "No Winner"
+      ],
+      "aliases": {
+        "the-black-ball": {
+          "canonical_slug": "la-bola-negra",
+          "canonical_name": "La Bola Negra"
+        },
+        "lance-oppenheim": {
+          "canonical_slug": "nathan-fielder-and-lance-oppenheim",
+          "canonical_name": "Nathan Fielder & Lance Oppenheim"
+        },
+        "the-further-mis-adventures-of-cliff-booth": {
+          "canonical_slug": "the-adventures-of-cliff-booth",
+          "canonical_name": "The Adventures of Cliff Booth"
+        }
+      },
+      "categories": {
+        "best-picture": {
+          "polymarket": {
+            "event_slug": "oscars-2026-best-picture-nominations-167"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMPIC-27"
+          }
+        },
+        "best-director": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-director-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMDIR-27"
+          }
+        },
+        "best-actor": {
+          "polymarket": {
+            "event_slug": "oscars-2026-best-actor-nominations-892"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMACTO-27"
+          }
+        },
+        "best-actress": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-actress-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMACTR-27"
+          }
+        },
+        "best-supporting-actor": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-supporting-actor-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMSUPACTO-27"
+          }
+        },
+        "best-supporting-actress": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-supporting-actress-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMSUPACTR-27"
+          }
+        },
+        "best-original-screenplay": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-screenplay-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMSPLAY-27"
+          }
+        },
+        "best-adapted-screenplay": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-adapted-screenplay-nominations-20261013180153422"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARNOMASPLAY-27"
+          }
+        }
+      }
+    },
     "critics-choice": {
       "enabled": true,
       "phase": "locked",

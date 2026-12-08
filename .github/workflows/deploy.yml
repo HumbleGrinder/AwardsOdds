@@ -63,6 +63,7 @@ jobs:
           test -f apps/web/dist/critics-choice/table/index.html
           test -f apps/web/dist/oscars/index.html
           test -f apps/web/dist/oscars/table/index.html
+          test -f apps/web/dist/oscars/nominations/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

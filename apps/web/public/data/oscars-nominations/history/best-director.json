@@ -1,0 +1,157 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-director",
+  "generatedAt": "2026-12-08T03:04:38.533Z",
+  "catalysts": [
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    }
+  ],
+  "series": {
+    "christopher-nolan": {
+      "contenderId": 55,
+      "name": "Christopher Nolan",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          93.2
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          94
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          95
+        ]
+      ]
+    },
+    "martin-mcdonagh": {
+      "contenderId": 56,
+      "name": "Martin McDonagh",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          80.5
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          82
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          83.5
+        ]
+      ]
+    },
+    "steven-spielberg": {
+      "contenderId": 57,
+      "name": "Steven Spielberg",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          73
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          74.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          76
+        ]
+      ]
+    },
+    "denis-villeneuve": {
+      "contenderId": 58,
+      "name": "Denis Villeneuve",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          60.2
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          58
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          61
+        ]
+      ]
+    },
+    "alejandro-g-inarritu": {
+      "contenderId": 59,
+      "name": "Alejandro G. Iñárritu",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          47
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          51
+        ]
+      ]
+    },
+    "pedro-almodovar": {
+      "contenderId": 60,
+      "name": "Pedro Almodóvar",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          32.5
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          34
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          36
+        ]
+      ]
+    },
+    "robert-eggers": {
+      "contenderId": 61,
+      "name": "Robert Eggers",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          15.2
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          16.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          18
+        ]
+      ]
+    }
+  }
+}

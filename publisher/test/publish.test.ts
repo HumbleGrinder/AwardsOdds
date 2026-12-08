@@ -295,6 +295,41 @@ describe("publish.ts static snapshot compiler", () => {
       ["2026-12-07T18:00:00Z", 39.2],
     ]);
   });
+
+  it("compiles oscars-nominations separately from winner boards and sets hasNominations on oscars", () => {
+    const oscarsRaw = OverrideShowSchema.parse(
+      JSON.parse(
+        fs.readFileSync(path.join(REPO_ROOT, "publisher/overrides/oscars.json"), "utf8")
+      )
+    );
+    const nomRaw = OverrideShowSchema.parse(
+      JSON.parse(
+        fs.readFileSync(
+          path.join(REPO_ROOT, "publisher/overrides/oscars-nominations.json"),
+          "utf8"
+        )
+      )
+    );
+
+    const refDate = new Date("2026-12-07T18:00:00Z");
+    const compiled = compileAllSnapshots(
+      overridesToRawInputs([oscarsRaw, nomRaw], refDate),
+      refDate
+    );
+
+    // Winner showsIndex excludes oscars-nominations and marks oscars.hasNominations = true
+    expect(compiled.showsIndex.shows.map((s) => s.slug)).toEqual(["oscars"]);
+    expect(compiled.showsIndex.shows[0]?.hasNominations).toBe(true);
+    expect(compiled.boards["oscars-nominations"]).toBeUndefined();
+
+    const nomBoard = compiled.nominations["oscars"];
+    expect(nomBoard).toBeDefined();
+    expect(nomBoard?.categories).toHaveLength(8);
+    expect(nomBoard?.categories[0]?.slug).toBe("best-picture");
+    expect(nomBoard?.categories[0]?.slotLimit).toBe(10);
+    expect(nomBoard?.categories[1]?.slotLimit).toBe(5);
+    expect(compiled.histories["oscars-nominations"]?.["best-picture"]).toBeDefined();
+  });
 });
 
 import { evaluatePublishGate } from "../src/pi-sync.js";

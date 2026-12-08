@@ -1,0 +1,137 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-adapted-screenplay",
+  "generatedAt": "2026-12-08T03:04:38.533Z",
+  "catalysts": [
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 93,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          92.4
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          93
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          94
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 94,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          84.8
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          86
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          87.5
+        ]
+      ]
+    },
+    "the-invite": {
+      "contenderId": 95,
+      "name": "The Invite",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          75.5
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          77
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          78.5
+        ]
+      ]
+    },
+    "the-social-reckoning": {
+      "contenderId": 96,
+      "name": "The Social Reckoning",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          67
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          68.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          70
+        ]
+      ]
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 97,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          50.5
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          52
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          54
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 98,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-07T03:04:38Z",
+          35.5
+        ],
+        [
+          "2026-12-08T03:04:38Z",
+          34
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-08T03:04:38Z",
+          36
+        ]
+      ]
+    }
+  }
+}

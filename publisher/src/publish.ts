@@ -6,6 +6,7 @@ import {
   compute24hChange,
   computeHeadlinePct,
   computeOutliers,
+  NominationsSnapshotSchema,
   OverrideShowSchema,
   rankBookOffers,
   rankMovers,
@@ -16,6 +17,7 @@ import {
   type CategoryHistory,
   type ContenderItem,
   type MoverCandidateInput,
+  type NominationsSnapshot,
   type OutlierCandidateInput,
   type OverrideShow,
   type ShowSummary,
@@ -26,6 +28,7 @@ import { createDbClient, REPO_ROOT } from "./db.js";
 export interface CompiledSnapshots {
   showsIndex: ShowsIndex;
   boards: Record<string, BoardSnapshot>;
+  nominations: Record<string, NominationsSnapshot>;
   histories: Record<string, Record<string, CategoryHistory>>;
 }
 
@@ -153,6 +156,7 @@ export function compileAllSnapshots(
 
   const showSummaries: ShowSummary[] = [];
   const boards: Record<string, BoardSnapshot> = {};
+  const nominations: Record<string, NominationsSnapshot> = {};
   const histories: Record<string, Record<string, CategoryHistory>> = {};
 
   const orderedShows = [...rawShows].sort((a, b) => {
@@ -311,6 +315,30 @@ export function compileAllSnapshots(
     const boardGeneratedAt =
       latestCaptureMs > 0 ? new Date(latestCaptureMs).toISOString() : generatedAt;
 
+    const isNominationsShow = show.slug.endsWith("-nominations");
+    if (isNominationsShow) {
+      const parentSlug = show.slug.replace(/-nominations$/, "");
+      if (show.status !== "upcoming" && categoryBoards.length > 0) {
+        const parentShow = orderedShows.find((s) => s.slug === parentSlug);
+        nominations[parentSlug] = NominationsSnapshotSchema.parse({
+          version: "5.2",
+          showSlug: parentSlug,
+          showName: parentShow?.name ?? show.name,
+          showShortName: parentShow?.shortName ?? show.shortName,
+          nominationDate: show.ceremonyDate,
+          generatedAt: boardGeneratedAt,
+          staleAfterHours: show.staleAfterHours,
+          historySlug: show.slug,
+          categories: categoryBoards.map((cat) => ({
+            ...cat,
+            slotLimit: cat.slug === "best-picture" ? 10 : 5,
+          })),
+        });
+        histories[show.slug] = showHistories;
+      }
+      continue;
+    }
+
     if (show.status !== "upcoming" && categoryBoards.length > 0) {
       const board: BoardSnapshot = BoardSnapshotSchema.parse({
         version: "5.2",
@@ -362,13 +390,19 @@ export function compileAllSnapshots(
     });
   }
 
+  for (const summary of showSummaries) {
+    if (nominations[summary.slug]) {
+      summary.hasNominations = true;
+    }
+  }
+
   const showsIndex: ShowsIndex = ShowsIndexSchema.parse({
     version: "5.2",
     generatedAt,
     shows: showSummaries,
   });
 
-  return { showsIndex, boards, histories };
+  return { showsIndex, boards, nominations, histories };
 }
 
 /**
@@ -481,9 +515,15 @@ export function writeCompiledSnapshotsToDisk(
 
   for (const [showSlug, board] of Object.entries(compiled.boards)) {
     writeJsonAtomic(path.join(outDir, showSlug, "board.json"), board);
-    const catHistories = compiled.histories[showSlug] ?? {};
+  }
+
+  for (const [parentSlug, nomBoard] of Object.entries(compiled.nominations)) {
+    writeJsonAtomic(path.join(outDir, parentSlug, "nominations.json"), nomBoard);
+  }
+
+  for (const [histSlug, catHistories] of Object.entries(compiled.histories)) {
     for (const [catSlug, hist] of Object.entries(catHistories)) {
-      writeJsonAtomic(path.join(outDir, showSlug, "history", `${catSlug}.json`), hist);
+      writeJsonAtomic(path.join(outDir, histSlug, "history", `${catSlug}.json`), hist);
     }
   }
 }

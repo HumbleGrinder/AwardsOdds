@@ -1,0 +1,153 @@
+{
+  "slug": "oscars-nominations",
+  "name": "99th Oscars Nominations",
+  "shortName": "Oscars Noms",
+  "subtitle": "nomination markets only · separate from winner odds",
+  "ceremonyDate": "2027-01-22",
+  "status": "live",
+  "sortOrder": 999,
+  "staleAfterHours": 30,
+  "catalysts": [
+    { "eventDate": "2027-01-10", "label": "Critics Choice · Jan 10", "shortLabel": "CCA" },
+    { "eventDate": "2027-01-22", "label": "Oscar Noms · Jan 22", "shortLabel": "Noms" }
+  ],
+  "categories": [
+    {
+      "slug": "best-picture",
+      "name": "Best Picture Nominations",
+      "shortName": "Best Picture",
+      "subtitle": "top 10 nominated films",
+      "sortOrder": 10,
+      "isPersonCat": false,
+      "contenders": [
+        { "slug": "the-odyssey", "name": "The Odyssey", "filmSub": "Universal", "polyPct": 98.4, "polyPrev24hPct": 98.0, "kalshiPct": 99.0, "books": [] },
+        { "slug": "wild-horse-nine", "name": "Wild Horse Nine", "filmSub": "Searchlight", "polyPct": 97.0, "polyPrev24hPct": 96.2, "kalshiPct": 98.0, "books": [] },
+        { "slug": "project-hail-mary", "name": "Project Hail Mary", "filmSub": "Amazon MGM", "polyPct": 95.7, "polyPrev24hPct": 94.5, "kalshiPct": 97.5, "books": [] },
+        { "slug": "la-bola-negra", "name": "La Bola Negra", "filmSub": "Movistar+", "polyPct": 94.9, "polyPrev24hPct": 93.8, "kalshiPct": 96.5, "books": [] },
+        { "slug": "the-invite", "name": "The Invite", "filmSub": "A24", "polyPct": 94.0, "polyPrev24hPct": 92.5, "kalshiPct": 95.5, "books": [] },
+        { "slug": "fjording", "name": "Fjording", "filmSub": "NEON", "polyPct": 86.2, "polyPrev24hPct": 84.0, "kalshiPct": 88.0, "books": [] },
+        { "slug": "disclosure-day", "name": "Disclosure Day", "filmSub": "Universal", "polyPct": 81.5, "polyPrev24hPct": 80.1, "kalshiPct": 83.0, "books": [] },
+        { "slug": "the-social-reckoning", "name": "The Social Reckoning", "filmSub": "Sony", "polyPct": 76.0, "polyPrev24hPct": 74.5, "kalshiPct": 77.5, "books": [] },
+        { "slug": "the-adventures-of-cliff-booth", "name": "The Adventures of Cliff Booth", "filmSub": "Netflix", "polyPct": 68.4, "polyPrev24hPct": 66.0, "kalshiPct": 70.0, "books": [] },
+        { "slug": "dune-part-three", "name": "Dune: Part Three", "filmSub": "Warner Bros.", "polyPct": 33.5, "polyPrev24hPct": 35.2, "kalshiPct": 35.0, "books": [] },
+        { "slug": "digger", "name": "Digger", "filmSub": "Warner Bros.", "polyPct": 13.5, "polyPrev24hPct": 14.8, "kalshiPct": 15.0, "books": [] },
+        { "slug": "werwulf", "name": "Werwulf", "filmSub": "Focus Features", "polyPct": 8.4, "polyPrev24hPct": 7.6, "kalshiPct": 9.0, "books": [] },
+        { "slug": "misty-green", "name": "Misty Green", "filmSub": "Indie", "polyPct": 4.2, "polyPrev24hPct": 4.0, "kalshiPct": 3.0, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-director",
+      "name": "Best Director Nominations",
+      "shortName": "Best Director",
+      "subtitle": "top 5 nominated directors",
+      "sortOrder": 20,
+      "isPersonCat": true,
+      "contenders": [
+        { "slug": "christopher-nolan", "name": "Christopher Nolan", "filmSub": "The Odyssey", "polyPct": 94.0, "polyPrev24hPct": 93.2, "kalshiPct": 95.0, "books": [] },
+        { "slug": "martin-mcdonagh", "name": "Martin McDonagh", "filmSub": "Wild Horse Nine", "polyPct": 82.0, "polyPrev24hPct": 80.5, "kalshiPct": 83.5, "books": [] },
+        { "slug": "steven-spielberg", "name": "Steven Spielberg", "filmSub": "Disclosure Day", "polyPct": 74.5, "polyPrev24hPct": 73.0, "kalshiPct": 76.0, "books": [] },
+        { "slug": "denis-villeneuve", "name": "Denis Villeneuve", "filmSub": "Dune: Part Three", "polyPct": 58.0, "polyPrev24hPct": 60.2, "kalshiPct": 61.0, "books": [] },
+        { "slug": "alejandro-g-inarritu", "name": "Alejandro G. Iñárritu", "filmSub": "Digger", "polyPct": 49.5, "polyPrev24hPct": 47.0, "kalshiPct": 51.0, "books": [] },
+        { "slug": "pedro-almodovar", "name": "Pedro Almodóvar", "filmSub": "Bitter Christmas", "polyPct": 34.0, "polyPrev24hPct": 32.5, "kalshiPct": 36.0, "books": [] },
+        { "slug": "robert-eggers", "name": "Robert Eggers", "filmSub": "Werwulf", "polyPct": 16.5, "polyPrev24hPct": 15.2, "kalshiPct": 18.0, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-actor",
+      "name": "Best Actor Nominations",
+      "shortName": "Best Actor",
+      "subtitle": "top 5 nominated lead actors",
+      "sortOrder": 30,
+      "isPersonCat": true,
+      "contenders": [
+        { "slug": "matt-damon", "name": "Matt Damon", "filmSub": "The Odyssey", "polyPct": 88.5, "polyPrev24hPct": 87.2, "kalshiPct": 90.0, "books": [] },
+        { "slug": "colin-farrell", "name": "Colin Farrell", "filmSub": "Wild Horse Nine", "polyPct": 79.0, "polyPrev24hPct": 77.5, "kalshiPct": 81.0, "books": [] },
+        { "slug": "ryan-gosling", "name": "Ryan Gosling", "filmSub": "Project Hail Mary", "polyPct": 72.0, "polyPrev24hPct": 70.1, "kalshiPct": 74.0, "books": [] },
+        { "slug": "timothee-chalamet", "name": "Timothée Chalamet", "filmSub": "Dune: Part Three", "polyPct": 61.5, "polyPrev24hPct": 63.0, "kalshiPct": 62.5, "books": [] },
+        { "slug": "tom-cruise", "name": "Tom Cruise", "filmSub": "Digger", "polyPct": 44.0, "polyPrev24hPct": 45.8, "kalshiPct": 46.0, "books": [] },
+        { "slug": "jeremy-strong", "name": "Jeremy Strong", "filmSub": "The Social Reckoning", "polyPct": 38.0, "polyPrev24hPct": 36.4, "kalshiPct": 39.5, "books": [] },
+        { "slug": "brad-pitt", "name": "Brad Pitt", "filmSub": "The Adventures of Cliff Booth", "polyPct": 24.5, "polyPrev24hPct": 23.0, "kalshiPct": 26.0, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-actress",
+      "name": "Best Actress Nominations",
+      "shortName": "Best Actress",
+      "subtitle": "top 5 nominated lead actresses",
+      "sortOrder": 40,
+      "isPersonCat": true,
+      "contenders": [
+        { "slug": "zendaya", "name": "Zendaya", "filmSub": "Dune: Part Three", "polyPct": 84.0, "polyPrev24hPct": 82.6, "kalshiPct": 85.0, "books": [] },
+        { "slug": "emily-blunt", "name": "Emily Blunt", "filmSub": "Disclosure Day", "polyPct": 76.5, "polyPrev24hPct": 75.0, "kalshiPct": 78.0, "books": [] },
+        { "slug": "olivia-wilde", "name": "Olivia Wilde", "filmSub": "The Invite", "polyPct": 69.0, "polyPrev24hPct": 67.4, "kalshiPct": 71.0, "books": [] },
+        { "slug": "renate-reinsve", "name": "Renate Reinsve", "filmSub": "Fjording", "polyPct": 62.0, "polyPrev24hPct": 60.2, "kalshiPct": 64.0, "books": [] },
+        { "slug": "jodie-comer", "name": "Jodie Comer", "filmSub": "The Death of Robin Hood", "polyPct": 41.5, "polyPrev24hPct": 40.0, "kalshiPct": 43.0, "books": [] },
+        { "slug": "lily-rose-depp", "name": "Lily-Rose Depp", "filmSub": "Werwulf", "polyPct": 22.0, "polyPrev24hPct": 21.0, "kalshiPct": 23.5, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-supporting-actor",
+      "name": "Best Supporting Actor Nominations",
+      "shortName": "Best Supp. Actor",
+      "subtitle": "top 5 nominated supporting actors",
+      "sortOrder": 50,
+      "isPersonCat": true,
+      "contenders": [
+        { "slug": "tom-holland", "name": "Tom Holland", "filmSub": "The Odyssey", "polyPct": 81.0, "polyPrev24hPct": 79.5, "kalshiPct": 82.5, "books": [] },
+        { "slug": "sam-rockwell", "name": "Sam Rockwell", "filmSub": "Wild Horse Nine", "polyPct": 74.0, "polyPrev24hPct": 72.1, "kalshiPct": 76.0, "books": [] },
+        { "slug": "seth-rogen", "name": "Seth Rogen", "filmSub": "The Invite", "polyPct": 63.0, "polyPrev24hPct": 61.5, "kalshiPct": 65.0, "books": [] },
+        { "slug": "robert-pattinson", "name": "Robert Pattinson", "filmSub": "The Odyssey", "polyPct": 54.0, "polyPrev24hPct": 52.8, "kalshiPct": 55.5, "books": [] },
+        { "slug": "colin-firth", "name": "Colin Firth", "filmSub": "Disclosure Day", "polyPct": 42.5, "polyPrev24hPct": 41.0, "kalshiPct": 44.0, "books": [] },
+        { "slug": "john-malkovich", "name": "John Malkovich", "filmSub": "Wild Horse Nine", "polyPct": 28.0, "polyPrev24hPct": 27.5, "kalshiPct": 30.0, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-supporting-actress",
+      "name": "Best Supporting Actress Nominations",
+      "shortName": "Best Supp. Actress",
+      "subtitle": "top 5 nominated supporting actresses",
+      "sortOrder": 60,
+      "isPersonCat": true,
+      "contenders": [
+        { "slug": "anne-hathaway", "name": "Anne Hathaway", "filmSub": "The Odyssey", "polyPct": 83.5, "polyPrev24hPct": 82.0, "kalshiPct": 85.0, "books": [] },
+        { "slug": "penelope-cruz", "name": "Penélope Cruz", "filmSub": "The Invite", "polyPct": 68.0, "polyPrev24hPct": 66.5, "kalshiPct": 70.0, "books": [] },
+        { "slug": "parker-posey", "name": "Parker Posey", "filmSub": "Wild Horse Nine", "polyPct": 59.0, "polyPrev24hPct": 57.2, "kalshiPct": 60.5, "books": [] },
+        { "slug": "sandra-bullock", "name": "Sandra Bullock", "filmSub": "Digger", "polyPct": 46.5, "polyPrev24hPct": 45.0, "kalshiPct": 48.0, "books": [] },
+        { "slug": "florence-pugh", "name": "Florence Pugh", "filmSub": "Dune: Part Three", "polyPct": 38.5, "polyPrev24hPct": 39.8, "kalshiPct": 40.0, "books": [] },
+        { "slug": "charlize-theron", "name": "Charlize Theron", "filmSub": "The Odyssey", "polyPct": 24.0, "polyPrev24hPct": 23.0, "kalshiPct": 25.5, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-original-screenplay",
+      "name": "Best Original Screenplay Nominations",
+      "shortName": "Orig. Screenplay",
+      "subtitle": "top 5 nominated original screenplays",
+      "sortOrder": 70,
+      "isPersonCat": false,
+      "contenders": [
+        { "slug": "wild-horse-nine", "name": "Wild Horse Nine", "filmSub": "Martin McDonagh", "polyPct": 91.0, "polyPrev24hPct": 90.0, "kalshiPct": 92.5, "books": [] },
+        { "slug": "disclosure-day", "name": "Disclosure Day", "filmSub": "David Koepp", "polyPct": 78.0, "polyPrev24hPct": 76.5, "kalshiPct": 79.5, "books": [] },
+        { "slug": "la-bola-negra", "name": "La Bola Negra", "filmSub": "Javier Ambrossi & Javier Calvo", "polyPct": 71.0, "polyPrev24hPct": 69.5, "kalshiPct": 72.5, "books": [] },
+        { "slug": "fjording", "name": "Fjording", "filmSub": "Joachim Trier & Eskil Vogt", "polyPct": 64.0, "polyPrev24hPct": 62.5, "kalshiPct": 66.0, "books": [] },
+        { "slug": "digger", "name": "Digger", "filmSub": "Alejandro G. Iñárritu", "polyPct": 45.0, "polyPrev24hPct": 44.0, "kalshiPct": 47.0, "books": [] },
+        { "slug": "werwulf", "name": "Werwulf", "filmSub": "Robert Eggers", "polyPct": 19.0, "polyPrev24hPct": 18.2, "kalshiPct": 20.5, "books": [] }
+      ]
+    },
+    {
+      "slug": "best-adapted-screenplay",
+      "name": "Best Adapted Screenplay Nominations",
+      "shortName": "Adapt. Screenplay",
+      "subtitle": "top 5 nominated adapted screenplays",
+      "sortOrder": 80,
+      "isPersonCat": false,
+      "contenders": [
+        { "slug": "the-odyssey", "name": "The Odyssey", "filmSub": "Christopher Nolan", "polyPct": 93.0, "polyPrev24hPct": 92.4, "kalshiPct": 94.0, "books": [] },
+        { "slug": "project-hail-mary", "name": "Project Hail Mary", "filmSub": "Drew Goddard", "polyPct": 86.0, "polyPrev24hPct": 84.8, "kalshiPct": 87.5, "books": [] },
+        { "slug": "the-invite", "name": "The Invite", "filmSub": "Rashida Jones & Will McCormack", "polyPct": 77.0, "polyPrev24hPct": 75.5, "kalshiPct": 78.5, "books": [] },
+        { "slug": "the-social-reckoning", "name": "The Social Reckoning", "filmSub": "Aaron Sorkin", "polyPct": 68.5, "polyPrev24hPct": 67.0, "kalshiPct": 70.0, "books": [] },
+        { "slug": "the-adventures-of-cliff-booth", "name": "The Adventures of Cliff Booth", "filmSub": "Quentin Tarantino", "polyPct": 52.0, "polyPrev24hPct": 50.5, "kalshiPct": 54.0, "books": [] },
+        { "slug": "dune-part-three", "name": "Dune: Part Three", "filmSub": "Denis Villeneuve", "polyPct": 34.0, "polyPrev24hPct": 35.5, "kalshiPct": 36.0, "books": [] }
+      ]
+    }
+  ]
+}

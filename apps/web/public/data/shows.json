@@ -1,6 +1,6 @@
 {
   "version": "5.2",
-  "generatedAt": "2026-12-02T02:52:07.173Z",
+  "generatedAt": "2026-12-08T03:04:38.533Z",
   "shows": [
     {
       "slug": "critics-choice",
@@ -10,11 +10,11 @@
       "ceremonyDate": "2027-01-10",
       "status": "live",
       "categoryCount": 8,
-      "generatedAt": "2026-12-02T02:52:07.167Z",
+      "generatedAt": "2026-12-08T03:04:38.500Z",
       "headline": {
         "category": "Best Picture",
         "leader": "The Odyssey",
-        "pct": 39
+        "pct": 39.4
       },
       "topOutlier": {
         "name": "The Odyssey",
@@ -31,11 +31,12 @@
       "ceremonyDate": "2027-03-14",
       "status": "live",
       "categoryCount": 8,
-      "generatedAt": "2026-12-02T02:52:07.167Z",
+      "generatedAt": "2026-12-08T03:04:38.500Z",
+      "hasNominations": true,
       "headline": {
         "category": "Best Picture",
         "leader": "The Odyssey",
-        "pct": 35
+        "pct": 34.8
       },
       "topOutlier": {
         "name": "Dune: Part Three",

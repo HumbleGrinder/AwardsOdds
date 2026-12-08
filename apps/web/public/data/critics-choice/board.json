@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-02T02:52:07.167Z",
+  "generatedAt": "2026-12-08T03:04:38.500Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -100,14 +100,14 @@
             "odds": "+205",
             "oddsNum": 205,
             "imp": 32.79,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+180",
             "oddsNum": 180,
             "imp": 35.71,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -115,35 +115,35 @@
               "odds": "+205",
               "oddsNum": 205,
               "imp": 32.79,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+180",
               "oddsNum": 180,
               "imp": 35.71,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+175",
               "oddsNum": 175,
               "imp": 36.36,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+170",
               "oddsNum": 170,
               "imp": 37.04,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+165",
               "oddsNum": 165,
               "imp": 37.74,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -162,14 +162,14 @@
             "odds": "+360",
             "oddsNum": 360,
             "imp": 21.74,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+340",
             "oddsNum": 340,
             "imp": 22.73,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -177,28 +177,28 @@
               "odds": "+360",
               "oddsNum": 360,
               "imp": 21.74,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+340",
               "oddsNum": 340,
               "imp": 22.73,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+330",
               "oddsNum": 330,
               "imp": 23.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+325",
               "oddsNum": 325,
               "imp": 23.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -217,14 +217,14 @@
             "odds": "+450",
             "oddsNum": 450,
             "imp": 18.18,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+425",
             "oddsNum": 425,
             "imp": 19.05,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -232,21 +232,21 @@
               "odds": "+450",
               "oddsNum": 450,
               "imp": 18.18,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+425",
               "oddsNum": 425,
               "imp": 19.05,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+400",
               "oddsNum": 400,
               "imp": 20,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -265,14 +265,14 @@
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -280,21 +280,21 @@
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -313,14 +313,14 @@
             "odds": "+1200",
             "oddsNum": 1200,
             "imp": 7.69,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+1100",
             "oddsNum": 1100,
             "imp": 8.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -328,14 +328,14 @@
               "odds": "+1200",
               "oddsNum": 1200,
               "imp": 7.69,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+1100",
               "oddsNum": 1100,
               "imp": 8.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -354,14 +354,14 @@
             "odds": "+2000",
             "oddsNum": 2000,
             "imp": 4.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+1800",
             "oddsNum": 1800,
             "imp": 5.26,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -369,14 +369,14 @@
               "odds": "+2000",
               "oddsNum": 2000,
               "imp": 4.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+1800",
               "oddsNum": 1800,
               "imp": 5.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -403,14 +403,14 @@
             "odds": "+145",
             "oddsNum": 145,
             "imp": 40.82,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+130",
             "oddsNum": 130,
             "imp": 43.48,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -418,28 +418,28 @@
               "odds": "+145",
               "oddsNum": 145,
               "imp": 40.82,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+130",
               "oddsNum": 130,
               "imp": 43.48,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+125",
               "oddsNum": 125,
               "imp": 44.44,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+120",
               "oddsNum": 120,
               "imp": 45.45,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -458,14 +458,14 @@
             "odds": "+380",
             "oddsNum": 380,
             "imp": 20.83,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+350",
             "oddsNum": 350,
             "imp": 22.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -473,21 +473,21 @@
               "odds": "+380",
               "oddsNum": 380,
               "imp": 20.83,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+350",
               "oddsNum": 350,
               "imp": 22.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+330",
               "oddsNum": 330,
               "imp": 23.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -506,14 +506,14 @@
             "odds": "+490",
             "oddsNum": 490,
             "imp": 16.95,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+460",
             "oddsNum": 460,
             "imp": 17.86,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -521,14 +521,14 @@
               "odds": "+490",
               "oddsNum": 490,
               "imp": 16.95,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+460",
               "oddsNum": 460,
               "imp": 17.86,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -547,14 +547,14 @@
             "odds": "+900",
             "oddsNum": 900,
             "imp": 10,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -562,14 +562,14 @@
               "odds": "+900",
               "oddsNum": 900,
               "imp": 10,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -588,14 +588,14 @@
             "odds": "+1200",
             "oddsNum": 1200,
             "imp": 7.69,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+1100",
             "oddsNum": 1100,
             "imp": 8.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -603,14 +603,14 @@
               "odds": "+1200",
               "oddsNum": 1200,
               "imp": 7.69,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+1100",
               "oddsNum": 1100,
               "imp": 8.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -637,14 +637,14 @@
             "odds": "+225",
             "oddsNum": 225,
             "imp": 30.77,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+200",
             "oddsNum": 200,
             "imp": 33.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -652,21 +652,21 @@
               "odds": "+225",
               "oddsNum": 225,
               "imp": 30.77,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+200",
               "oddsNum": 200,
               "imp": 33.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+190",
               "oddsNum": 190,
               "imp": 34.48,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -685,14 +685,14 @@
             "odds": "+320",
             "oddsNum": 320,
             "imp": 23.81,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+300",
             "oddsNum": 300,
             "imp": 25,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -700,21 +700,21 @@
               "odds": "+320",
               "oddsNum": 320,
               "imp": 23.81,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+300",
               "oddsNum": 300,
               "imp": 25,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+290",
               "oddsNum": 290,
               "imp": 25.64,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -733,14 +733,14 @@
             "odds": "+450",
             "oddsNum": 450,
             "imp": 18.18,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+430",
             "oddsNum": 430,
             "imp": 18.87,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -748,14 +748,14 @@
               "odds": "+450",
               "oddsNum": 450,
               "imp": 18.18,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+430",
               "oddsNum": 430,
               "imp": 18.87,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -774,14 +774,14 @@
             "odds": "+550",
             "oddsNum": 550,
             "imp": 15.38,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+525",
             "oddsNum": 525,
             "imp": 16,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -789,14 +789,14 @@
               "odds": "+550",
               "oddsNum": 550,
               "imp": 15.38,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+525",
               "oddsNum": 525,
               "imp": 16,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -815,14 +815,14 @@
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -830,14 +830,14 @@
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -864,14 +864,14 @@
             "odds": "+240",
             "oddsNum": 240,
             "imp": 29.41,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+215",
             "oddsNum": 215,
             "imp": 31.75,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -879,21 +879,21 @@
               "odds": "+240",
               "oddsNum": 240,
               "imp": 29.41,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+215",
               "oddsNum": 215,
               "imp": 31.75,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+200",
               "oddsNum": 200,
               "imp": 33.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -912,14 +912,14 @@
             "odds": "+275",
             "oddsNum": 275,
             "imp": 26.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+260",
             "oddsNum": 260,
             "imp": 27.78,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -927,21 +927,21 @@
               "odds": "+275",
               "oddsNum": 275,
               "imp": 26.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+260",
               "oddsNum": 260,
               "imp": 27.78,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+250",
               "oddsNum": 250,
               "imp": 28.57,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -960,14 +960,14 @@
             "odds": "+410",
             "oddsNum": 410,
             "imp": 19.61,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+390",
             "oddsNum": 390,
             "imp": 20.41,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -975,14 +975,14 @@
               "odds": "+410",
               "oddsNum": 410,
               "imp": 19.61,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+390",
               "oddsNum": 390,
               "imp": 20.41,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1001,14 +1001,14 @@
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+700",
             "oddsNum": 700,
             "imp": 12.5,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1016,14 +1016,14 @@
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+700",
               "oddsNum": 700,
               "imp": 12.5,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1042,14 +1042,14 @@
             "odds": "+1100",
             "oddsNum": 1100,
             "imp": 8.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+1000",
             "oddsNum": 1000,
             "imp": 9.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1057,14 +1057,14 @@
               "odds": "+1100",
               "oddsNum": 1100,
               "imp": 8.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+1000",
               "oddsNum": 1000,
               "imp": 9.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1091,14 +1091,14 @@
             "odds": "+185",
             "oddsNum": 185,
             "imp": 35.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+160",
             "oddsNum": 160,
             "imp": 38.46,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1106,21 +1106,21 @@
               "odds": "+185",
               "oddsNum": 185,
               "imp": 35.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+160",
               "oddsNum": 160,
               "imp": 38.46,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+150",
               "oddsNum": 150,
               "imp": 40,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1139,14 +1139,14 @@
             "odds": "+290",
             "oddsNum": 290,
             "imp": 25.64,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+275",
             "oddsNum": 275,
             "imp": 26.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1154,14 +1154,14 @@
               "odds": "+290",
               "oddsNum": 290,
               "imp": 25.64,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+275",
               "oddsNum": 275,
               "imp": 26.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1180,14 +1180,14 @@
             "odds": "+470",
             "oddsNum": 470,
             "imp": 17.54,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+440",
             "oddsNum": 440,
             "imp": 18.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1195,14 +1195,14 @@
               "odds": "+470",
               "oddsNum": 470,
               "imp": 17.54,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+440",
               "oddsNum": 440,
               "imp": 18.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1221,14 +1221,14 @@
             "odds": "+900",
             "oddsNum": 900,
             "imp": 10,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1236,14 +1236,14 @@
               "odds": "+900",
               "oddsNum": 900,
               "imp": 10,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1262,7 +1262,7 @@
             "odds": "+1400",
             "oddsNum": 1400,
             "imp": 6.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1271,7 +1271,7 @@
               "odds": "+1400",
               "oddsNum": 1400,
               "imp": 6.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1298,14 +1298,14 @@
             "odds": "+205",
             "oddsNum": 205,
             "imp": 32.79,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+185",
             "oddsNum": 185,
             "imp": 35.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1313,21 +1313,21 @@
               "odds": "+205",
               "oddsNum": 205,
               "imp": 32.79,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+185",
               "oddsNum": 185,
               "imp": 35.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+175",
               "oddsNum": 175,
               "imp": 36.36,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1346,14 +1346,14 @@
             "odds": "+310",
             "oddsNum": 310,
             "imp": 24.39,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+290",
             "oddsNum": 290,
             "imp": 25.64,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1361,14 +1361,14 @@
               "odds": "+310",
               "oddsNum": 310,
               "imp": 24.39,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+290",
               "oddsNum": 290,
               "imp": 25.64,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1387,14 +1387,14 @@
             "odds": "+440",
             "oddsNum": 440,
             "imp": 18.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+420",
             "oddsNum": 420,
             "imp": 19.23,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1402,14 +1402,14 @@
               "odds": "+440",
               "oddsNum": 440,
               "imp": 18.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+420",
               "oddsNum": 420,
               "imp": 19.23,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1428,14 +1428,14 @@
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+700",
             "oddsNum": 700,
             "imp": 12.5,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1443,14 +1443,14 @@
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+700",
               "oddsNum": 700,
               "imp": 12.5,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1469,7 +1469,7 @@
             "odds": "+1000",
             "oddsNum": 1000,
             "imp": 9.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1478,7 +1478,7 @@
               "odds": "+1000",
               "oddsNum": 1000,
               "imp": 9.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1505,14 +1505,14 @@
             "odds": "+140",
             "oddsNum": 140,
             "imp": 41.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+125",
             "oddsNum": 125,
             "imp": 44.44,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1520,14 +1520,14 @@
               "odds": "+140",
               "oddsNum": 140,
               "imp": 41.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+125",
               "oddsNum": 125,
               "imp": 44.44,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1546,14 +1546,14 @@
             "odds": "+350",
             "oddsNum": 350,
             "imp": 22.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+330",
             "oddsNum": 330,
             "imp": 23.26,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1561,14 +1561,14 @@
               "odds": "+350",
               "oddsNum": 350,
               "imp": 22.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+330",
               "oddsNum": 330,
               "imp": 23.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1587,7 +1587,7 @@
             "odds": "+480",
             "oddsNum": 480,
             "imp": 17.24,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1596,7 +1596,7 @@
               "odds": "+480",
               "oddsNum": 480,
               "imp": 17.24,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1615,7 +1615,7 @@
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1624,7 +1624,7 @@
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1665,14 +1665,14 @@
             "odds": "+195",
             "oddsNum": 195,
             "imp": 33.9,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+180",
             "oddsNum": 180,
             "imp": 35.71,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1680,14 +1680,14 @@
               "odds": "+195",
               "oddsNum": 195,
               "imp": 33.9,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+180",
               "oddsNum": 180,
               "imp": 35.71,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1706,14 +1706,14 @@
             "odds": "+260",
             "oddsNum": 260,
             "imp": 27.78,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+245",
             "oddsNum": 245,
             "imp": 28.99,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1721,14 +1721,14 @@
               "odds": "+260",
               "oddsNum": 260,
               "imp": 27.78,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+245",
               "oddsNum": 245,
               "imp": 28.99,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1747,7 +1747,7 @@
             "odds": "+420",
             "oddsNum": 420,
             "imp": 19.23,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1756,7 +1756,7 @@
               "odds": "+420",
               "oddsNum": 420,
               "imp": 19.23,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
@@ -1775,7 +1775,7 @@
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1784,7 +1784,7 @@
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },

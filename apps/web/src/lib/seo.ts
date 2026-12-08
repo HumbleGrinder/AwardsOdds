@@ -1,4 +1,4 @@
-import type { BoardSnapshot, ShowSummary } from "@awardsodds/shared";
+import type { BoardSnapshot, NominationsSnapshot, ShowSummary } from "@awardsodds/shared";
 import { hasAnyBooks } from "./books.js";
 import { esc } from "./escape.js";
 
@@ -6,6 +6,7 @@ function formatSeoPct(p: number): string {
   if (!Number.isFinite(p) || p < 0) return "—";
   if (p === 0) return "0%";
   if (p > 0 && p < 1) return "<1%";
+  if (p < 10) return `${p.toFixed(1)}%`;
   return `${Math.round(p)}%`;
 }
 
@@ -14,6 +15,22 @@ export interface RouteSeoMeta {
   ogTitle: string;
   description: string;
   url: string;
+}
+
+export function buildShowNominationsSeo(
+  slug: string,
+  nomBoard: NominationsSnapshot | null,
+  summary: ShowSummary | null
+): RouteSeoMeta {
+  const showName = nomBoard?.showName ?? summary?.name ?? slug;
+  const baseUrl = `https://awardsodds.com/${encodeURIComponent(slug)}/nominations`;
+  const catCount = nomBoard?.categories.length ?? summary?.categoryCount ?? 8;
+  return {
+    title: `${showName} Nominations & Slate Builder · awardsodds.com`,
+    ogTitle: `🏆 ${showName} — Nomination Odds & Build-Your-Own Slate`,
+    description: `Live Polymarket & Kalshi nomination odds across ${catCount} film categories, plus the interactive Oscar Nominations Slate Builder.`,
+    url: baseUrl,
+  };
 }
 
 export function buildShowBoardSeo(

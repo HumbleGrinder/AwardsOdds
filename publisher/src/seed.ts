@@ -10,7 +10,7 @@ async function main(): Promise<void> {
     console.log("[db:seed] Ensuring schema migrations are applied...");
     await runMigrations(sql);
 
-    const overrideSlugs = ["critics-choice", "oscars"];
+    const overrideSlugs = ["critics-choice", "oscars", "oscars-nominations"];
     for (const slug of overrideSlugs) {
       const filePath = path.join(REPO_ROOT, `publisher/overrides/${slug}.json`);
       const raw = JSON.parse(fs.readFileSync(filePath, "utf8"));

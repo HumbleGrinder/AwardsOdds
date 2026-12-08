@@ -34,6 +34,12 @@ export function renderBoardPage(
 
   const enterableShows = showsIndex.shows.filter((s) => s.status !== "upcoming");
 
+  const activeShowSummary = showsIndex.shows.find((s) => s.slug === board.showSlug);
+  const showHasNoms = Boolean(activeShowSummary?.hasNominations || board.showSlug === "oscars");
+  const nomsTabHtml = showHasNoms
+    ? `<a class="seg-btn seg-link" href="/${esc(board.showSlug)}/nominations" data-nav id="viewNomsLink">★ Noms</a>`
+    : "";
+
   container.innerHTML = `
     <div class="page-shell">
       <header class="topbar">
@@ -74,6 +80,7 @@ export function renderBoardPage(
               >
                 B · Terminal
               </button>
+              ${nomsTabHtml}
             </div>
           </div>
 

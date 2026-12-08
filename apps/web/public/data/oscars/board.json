@@ -4,74 +4,74 @@
   "showName": "99th Oscars",
   "showShortName": "Oscars",
   "ceremonyDate": "2027-03-14",
-  "generatedAt": "2026-12-02T02:52:07.167Z",
+  "generatedAt": "2026-12-08T03:04:38.500Z",
   "staleAfterHours": 30,
   "movers": [
     {
-      "contenderId": 58,
+      "contenderId": 115,
       "name": "Renate Reinsve",
       "cat": "Best Actress",
       "catSlug": "best-actress",
       "chg": 2.8
     },
     {
-      "contenderId": 44,
+      "contenderId": 101,
       "name": "Dune: Part Three",
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": -2.7
     },
     {
-      "contenderId": 53,
+      "contenderId": 110,
       "name": "Colin Farrell",
       "cat": "Best Actor",
       "catSlug": "best-actor",
       "chg": 2.6
     },
     {
-      "contenderId": 48,
+      "contenderId": 105,
       "name": "Christopher Nolan",
       "cat": "Best Director",
       "catSlug": "best-director",
       "chg": 2.4
     },
     {
-      "contenderId": 42,
+      "contenderId": 99,
       "name": "The Odyssey",
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": 2.4
     },
     {
-      "contenderId": 63,
+      "contenderId": 120,
       "name": "Sam Rockwell",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
       "chg": 1.9
     },
     {
-      "contenderId": 43,
+      "contenderId": 100,
       "name": "Wild Horse Nine",
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": 1.9
     },
     {
-      "contenderId": 50,
+      "contenderId": 107,
       "name": "Cristian Mungiu",
       "cat": "Best Director",
       "catSlug": "best-director",
       "chg": 1.9
     },
     {
-      "contenderId": 69,
+      "contenderId": 126,
       "name": "Parker Posey",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
       "chg": 1.8
     },
     {
-      "contenderId": 55,
+      "contenderId": 112,
       "name": "Timothée Chalamet",
       "cat": "Best Actor",
       "catSlug": "best-actor",
@@ -86,7 +86,7 @@
       "sub": "the big one",
       "contenders": [
         {
-          "id": 42,
+          "id": 99,
           "slug": "the-odyssey",
           "name": "The Odyssey",
           "sub": "Christopher Nolan · Universal",
@@ -100,14 +100,14 @@
             "odds": "+250",
             "oddsNum": 250,
             "imp": 28.57,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+215",
             "oddsNum": 215,
             "imp": 31.75,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -115,40 +115,40 @@
               "odds": "+250",
               "oddsNum": 250,
               "imp": 28.57,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+215",
               "oddsNum": 215,
               "imp": 31.75,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+210",
               "oddsNum": 210,
               "imp": 32.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+200",
               "oddsNum": 200,
               "imp": 33.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+195",
               "oddsNum": 195,
               "imp": 33.9,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 43,
+          "id": 100,
           "slug": "wild-horse-nine",
           "name": "Wild Horse Nine",
           "sub": "Martin McDonagh · Searchlight",
@@ -162,14 +162,14 @@
             "odds": "+350",
             "oddsNum": 350,
             "imp": 22.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+320",
             "oddsNum": 320,
             "imp": 23.81,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -177,33 +177,33 @@
               "odds": "+350",
               "oddsNum": 350,
               "imp": 22.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+320",
               "oddsNum": 320,
               "imp": 23.81,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+310",
               "oddsNum": 310,
               "imp": 24.39,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+300",
               "oddsNum": 300,
               "imp": 25,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 44,
+          "id": 101,
           "slug": "dune-part-three",
           "name": "Dune: Part Three",
           "sub": "Denis Villeneuve · Warner Bros.",
@@ -217,14 +217,14 @@
             "odds": "+350",
             "oddsNum": 350,
             "imp": 22.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+330",
             "oddsNum": 330,
             "imp": 23.26,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -232,26 +232,26 @@
               "odds": "+350",
               "oddsNum": 350,
               "imp": 22.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+330",
               "oddsNum": 330,
               "imp": 23.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+325",
               "oddsNum": 325,
               "imp": 23.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 45,
+          "id": 102,
           "slug": "fjord",
           "name": "Fjord",
           "sub": "Cristian Mungiu · Neon",
@@ -265,14 +265,14 @@
             "odds": "+900",
             "oddsNum": 900,
             "imp": 10,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -280,26 +280,26 @@
               "odds": "+900",
               "oddsNum": 900,
               "imp": 10,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 46,
+          "id": 103,
           "slug": "disclosure-day",
           "name": "Disclosure Day",
           "sub": "Steven Spielberg · Universal",
@@ -313,14 +313,14 @@
             "odds": "+1000",
             "oddsNum": 1000,
             "imp": 9.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+950",
             "oddsNum": 950,
             "imp": 9.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -328,19 +328,19 @@
               "odds": "+1000",
               "oddsNum": 1000,
               "imp": 9.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+950",
               "oddsNum": 950,
               "imp": 9.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 47,
+          "id": 104,
           "slug": "digger",
           "name": "Digger",
           "sub": "Alejandro G. Iñárritu · Warner Bros.",
@@ -354,14 +354,14 @@
             "odds": "+1400",
             "oddsNum": 1400,
             "imp": 6.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+1200",
             "oddsNum": 1200,
             "imp": 7.69,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -369,14 +369,14 @@
               "odds": "+1400",
               "oddsNum": 1400,
               "imp": 6.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+1200",
               "oddsNum": 1200,
               "imp": 7.69,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -389,7 +389,7 @@
       "sub": "directors branch · craft & scale",
       "contenders": [
         {
-          "id": 48,
+          "id": 105,
           "slug": "christopher-nolan",
           "name": "Christopher Nolan",
           "sub": "The Odyssey",
@@ -403,14 +403,14 @@
             "odds": "+175",
             "oddsNum": 175,
             "imp": 36.36,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+155",
             "oddsNum": 155,
             "imp": 39.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -418,33 +418,33 @@
               "odds": "+175",
               "oddsNum": 175,
               "imp": 36.36,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+155",
               "oddsNum": 155,
               "imp": 39.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+150",
               "oddsNum": 150,
               "imp": 40,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+145",
               "oddsNum": 145,
               "imp": 40.82,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 49,
+          "id": 106,
           "slug": "martin-mcdonagh",
           "name": "Martin McDonagh",
           "sub": "Wild Horse Nine",
@@ -458,14 +458,14 @@
             "odds": "+370",
             "oddsNum": 370,
             "imp": 21.28,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+340",
             "oddsNum": 340,
             "imp": 22.73,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -473,19 +473,19 @@
               "odds": "+370",
               "oddsNum": 370,
               "imp": 21.28,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+340",
               "oddsNum": 340,
               "imp": 22.73,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 50,
+          "id": 107,
           "slug": "cristian-mungiu",
           "name": "Cristian Mungiu",
           "sub": "Fjord",
@@ -499,14 +499,14 @@
             "odds": "+650",
             "oddsNum": 650,
             "imp": 13.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+600",
             "oddsNum": 600,
             "imp": 14.29,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -514,19 +514,19 @@
               "odds": "+650",
               "oddsNum": 650,
               "imp": 13.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+600",
               "oddsNum": 600,
               "imp": 14.29,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 51,
+          "id": 108,
           "slug": "denis-villeneuve",
           "name": "Denis Villeneuve",
           "sub": "Dune: Part Three",
@@ -540,14 +540,14 @@
             "odds": "+550",
             "oddsNum": 550,
             "imp": 15.38,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+500",
             "oddsNum": 500,
             "imp": 16.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -555,19 +555,19 @@
               "odds": "+550",
               "oddsNum": 550,
               "imp": 15.38,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+500",
               "oddsNum": 500,
               "imp": 16.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 52,
+          "id": 109,
           "slug": "steven-spielberg",
           "name": "Steven Spielberg",
           "sub": "Disclosure Day",
@@ -581,14 +581,14 @@
             "odds": "+1000",
             "oddsNum": 1000,
             "imp": 9.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+950",
             "oddsNum": 950,
             "imp": 9.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -596,14 +596,14 @@
               "odds": "+1000",
               "oddsNum": 1000,
               "imp": 9.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+950",
               "oddsNum": 950,
               "imp": 9.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -616,7 +616,7 @@
       "sub": "leading actor in a motion picture",
       "contenders": [
         {
-          "id": 53,
+          "id": 110,
           "slug": "colin-farrell",
           "name": "Colin Farrell",
           "sub": "Wild Horse Nine",
@@ -630,14 +630,14 @@
             "odds": "+245",
             "oddsNum": 245,
             "imp": 28.99,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+220",
             "oddsNum": 220,
             "imp": 31.25,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -645,26 +645,26 @@
               "odds": "+245",
               "oddsNum": 245,
               "imp": 28.99,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+220",
               "oddsNum": 220,
               "imp": 31.25,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+205",
               "oddsNum": 205,
               "imp": 32.79,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 54,
+          "id": 111,
           "slug": "matt-damon",
           "name": "Matt Damon",
           "sub": "The Odyssey",
@@ -678,14 +678,14 @@
             "odds": "+250",
             "oddsNum": 250,
             "imp": 28.57,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+235",
             "oddsNum": 235,
             "imp": 29.85,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -693,26 +693,26 @@
               "odds": "+250",
               "oddsNum": 250,
               "imp": 28.57,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+235",
               "oddsNum": 235,
               "imp": 29.85,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "theScore",
               "odds": "+230",
               "oddsNum": 230,
               "imp": 30.3,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 55,
+          "id": 112,
           "slug": "timothee-chalamet",
           "name": "Timothée Chalamet",
           "sub": "Dune: Part Three",
@@ -726,14 +726,14 @@
             "odds": "+450",
             "oddsNum": 450,
             "imp": 18.18,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+425",
             "oddsNum": 425,
             "imp": 19.05,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -741,19 +741,19 @@
               "odds": "+450",
               "oddsNum": 450,
               "imp": 18.18,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+425",
               "oddsNum": 425,
               "imp": 19.05,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 56,
+          "id": 113,
           "slug": "ryan-gosling",
           "name": "Ryan Gosling",
           "sub": "Project Hail Mary",
@@ -767,14 +767,14 @@
             "odds": "+650",
             "oddsNum": 650,
             "imp": 13.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+600",
             "oddsNum": 600,
             "imp": 14.29,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -782,19 +782,19 @@
               "odds": "+650",
               "oddsNum": 650,
               "imp": 13.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+600",
               "oddsNum": 600,
               "imp": 14.29,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 57,
+          "id": 114,
           "slug": "tom-cruise",
           "name": "Tom Cruise",
           "sub": "Digger",
@@ -808,14 +808,14 @@
             "odds": "+900",
             "oddsNum": 900,
             "imp": 10,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -823,14 +823,14 @@
               "odds": "+900",
               "oddsNum": 900,
               "imp": 10,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -843,7 +843,7 @@
       "sub": "leading actress in a motion picture",
       "contenders": [
         {
-          "id": 58,
+          "id": 115,
           "slug": "renate-reinsve",
           "name": "Renate Reinsve",
           "sub": "Fjord",
@@ -857,14 +857,14 @@
             "odds": "+230",
             "oddsNum": 230,
             "imp": 30.3,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+205",
             "oddsNum": 205,
             "imp": 32.79,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -872,26 +872,26 @@
               "odds": "+230",
               "oddsNum": 230,
               "imp": 30.3,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+205",
               "oddsNum": 205,
               "imp": 32.79,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+190",
               "oddsNum": 190,
               "imp": 34.48,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 59,
+          "id": 116,
           "slug": "zendaya",
           "name": "Zendaya",
           "sub": "The Drama",
@@ -905,14 +905,14 @@
             "odds": "+265",
             "oddsNum": 265,
             "imp": 27.4,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+250",
             "oddsNum": 250,
             "imp": 28.57,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -920,26 +920,26 @@
               "odds": "+265",
               "oddsNum": 265,
               "imp": 27.4,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+250",
               "oddsNum": 250,
               "imp": 28.57,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetOnline",
               "odds": "+240",
               "oddsNum": 240,
               "imp": 29.41,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 60,
+          "id": 117,
           "slug": "emily-blunt",
           "name": "Emily Blunt",
           "sub": "Disclosure Day",
@@ -953,14 +953,14 @@
             "odds": "+450",
             "oddsNum": 450,
             "imp": 18.18,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+425",
             "oddsNum": 425,
             "imp": 19.05,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -968,19 +968,19 @@
               "odds": "+450",
               "oddsNum": 450,
               "imp": 18.18,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+425",
               "oddsNum": 425,
               "imp": 19.05,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 61,
+          "id": 118,
           "slug": "sandra-huller",
           "name": "Sandra Hüller",
           "sub": "Digger",
@@ -994,14 +994,14 @@
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+700",
             "oddsNum": 700,
             "imp": 12.5,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1009,19 +1009,19 @@
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+700",
               "oddsNum": 700,
               "imp": 12.5,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 62,
+          "id": 119,
           "slug": "lea-seydoux",
           "name": "Léa Seydoux",
           "sub": "All of a Sudden",
@@ -1035,14 +1035,14 @@
             "odds": "+1200",
             "oddsNum": 1200,
             "imp": 7.69,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+1100",
             "oddsNum": 1100,
             "imp": 8.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1050,14 +1050,14 @@
               "odds": "+1200",
               "oddsNum": 1200,
               "imp": 7.69,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+1100",
               "oddsNum": 1100,
               "imp": 8.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1070,7 +1070,7 @@
       "sub": "scene stealers · supporting actor",
       "contenders": [
         {
-          "id": 63,
+          "id": 120,
           "slug": "sam-rockwell",
           "name": "Sam Rockwell",
           "sub": "Wild Horse Nine",
@@ -1084,14 +1084,14 @@
             "odds": "+200",
             "oddsNum": 200,
             "imp": 33.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+180",
             "oddsNum": 180,
             "imp": 35.71,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1099,26 +1099,26 @@
               "odds": "+200",
               "oddsNum": 200,
               "imp": 33.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+180",
               "oddsNum": 180,
               "imp": 35.71,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+170",
               "oddsNum": 170,
               "imp": 37.04,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 64,
+          "id": 121,
           "slug": "robert-pattinson",
           "name": "Robert Pattinson",
           "sub": "The Odyssey",
@@ -1132,14 +1132,14 @@
             "odds": "+280",
             "oddsNum": 280,
             "imp": 26.32,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+265",
             "oddsNum": 265,
             "imp": 27.4,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1147,19 +1147,19 @@
               "odds": "+280",
               "oddsNum": 280,
               "imp": 26.32,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+265",
               "oddsNum": 265,
               "imp": 27.4,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 65,
+          "id": 122,
           "slug": "jeremy-strong",
           "name": "Jeremy Strong",
           "sub": "The Social Reckoning",
@@ -1173,14 +1173,14 @@
             "odds": "+480",
             "oddsNum": 480,
             "imp": 17.24,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+450",
             "oddsNum": 450,
             "imp": 18.18,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1188,19 +1188,19 @@
               "odds": "+480",
               "oddsNum": 480,
               "imp": 17.24,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+450",
               "oddsNum": 450,
               "imp": 18.18,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 66,
+          "id": 123,
           "slug": "paul-giamatti",
           "name": "Paul Giamatti",
           "sub": "Saturn Return",
@@ -1214,14 +1214,14 @@
             "odds": "+800",
             "oddsNum": 800,
             "imp": 11.11,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1229,19 +1229,19 @@
               "odds": "+800",
               "oddsNum": 800,
               "imp": 11.11,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 67,
+          "id": 124,
           "slug": "jesse-plemons",
           "name": "Jesse Plemons",
           "sub": "Digger",
@@ -1255,7 +1255,7 @@
             "odds": "+1100",
             "oddsNum": 1100,
             "imp": 8.33,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1264,7 +1264,7 @@
               "odds": "+1100",
               "oddsNum": 1100,
               "imp": 8.33,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1277,7 +1277,7 @@
       "sub": "scene stealers · supporting actress",
       "contenders": [
         {
-          "id": 68,
+          "id": 125,
           "slug": "anne-hathaway",
           "name": "Anne Hathaway",
           "sub": "The Odyssey",
@@ -1291,14 +1291,14 @@
             "odds": "+215",
             "oddsNum": 215,
             "imp": 31.75,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+195",
             "oddsNum": 195,
             "imp": 33.9,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1306,26 +1306,26 @@
               "odds": "+215",
               "oddsNum": 215,
               "imp": 31.75,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+195",
               "oddsNum": 195,
               "imp": 33.9,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "BetMGM",
               "odds": "+185",
               "oddsNum": 185,
               "imp": 35.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 69,
+          "id": 126,
           "slug": "parker-posey",
           "name": "Parker Posey",
           "sub": "Wild Horse Nine",
@@ -1339,14 +1339,14 @@
             "odds": "+295",
             "oddsNum": 295,
             "imp": 25.32,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+275",
             "oddsNum": 275,
             "imp": 26.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1354,19 +1354,19 @@
               "odds": "+295",
               "oddsNum": 295,
               "imp": 25.32,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+275",
               "oddsNum": 275,
               "imp": 26.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 70,
+          "id": 127,
           "slug": "lupita-nyongo",
           "name": "Lupita Nyong'o",
           "sub": "The Odyssey",
@@ -1380,14 +1380,14 @@
             "odds": "+460",
             "oddsNum": 460,
             "imp": 17.86,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+440",
             "oddsNum": 440,
             "imp": 18.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1395,19 +1395,19 @@
               "odds": "+460",
               "oddsNum": 460,
               "imp": 17.86,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+440",
               "oddsNum": 440,
               "imp": 18.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 71,
+          "id": 128,
           "slug": "isabella-rossellini",
           "name": "Isabella Rossellini",
           "sub": "Fjord",
@@ -1421,14 +1421,14 @@
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+700",
             "oddsNum": 700,
             "imp": 12.5,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1436,19 +1436,19 @@
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+700",
               "oddsNum": 700,
               "imp": 12.5,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 72,
+          "id": 129,
           "slug": "margaret-qualley",
           "name": "Margaret Qualley",
           "sub": "The Invite",
@@ -1462,7 +1462,7 @@
             "odds": "+1000",
             "oddsNum": 1000,
             "imp": 9.09,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1471,7 +1471,7 @@
               "odds": "+1000",
               "oddsNum": 1000,
               "imp": 9.09,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         }
@@ -1484,7 +1484,7 @@
       "sub": "writers branch · original screenplay",
       "contenders": [
         {
-          "id": 73,
+          "id": 130,
           "slug": "wild-horse-nine",
           "name": "Wild Horse Nine",
           "sub": "Martin McDonagh",
@@ -1498,14 +1498,14 @@
             "odds": "+155",
             "oddsNum": 155,
             "imp": 39.22,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+140",
             "oddsNum": 140,
             "imp": 41.67,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1513,19 +1513,19 @@
               "odds": "+155",
               "oddsNum": 155,
               "imp": 39.22,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+140",
               "oddsNum": 140,
               "imp": 41.67,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 74,
+          "id": 131,
           "slug": "fjord",
           "name": "Fjord",
           "sub": "Cristian Mungiu",
@@ -1539,14 +1539,14 @@
             "odds": "+330",
             "oddsNum": 330,
             "imp": 23.26,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+310",
             "oddsNum": 310,
             "imp": 24.39,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1554,19 +1554,19 @@
               "odds": "+330",
               "oddsNum": 330,
               "imp": 23.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+310",
               "oddsNum": 310,
               "imp": 24.39,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 75,
+          "id": 132,
           "slug": "the-drama",
           "name": "The Drama",
           "sub": "Kristoffer Borgli",
@@ -1580,7 +1580,7 @@
             "odds": "+460",
             "oddsNum": 460,
             "imp": 17.86,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1589,12 +1589,12 @@
               "odds": "+460",
               "oddsNum": 460,
               "imp": 17.86,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 76,
+          "id": 133,
           "slug": "disclosure-day",
           "name": "Disclosure Day",
           "sub": "David Koepp & Steven Spielberg",
@@ -1608,7 +1608,7 @@
             "odds": "+850",
             "oddsNum": 850,
             "imp": 10.53,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1617,12 +1617,12 @@
               "odds": "+850",
               "oddsNum": 850,
               "imp": 10.53,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 77,
+          "id": 134,
           "slug": "digger",
           "name": "Digger",
           "sub": "Alejandro G. Iñárritu & Sabina Berman",
@@ -1644,7 +1644,7 @@
       "sub": "writers branch · adapted screenplay",
       "contenders": [
         {
-          "id": 78,
+          "id": 135,
           "slug": "the-odyssey",
           "name": "The Odyssey",
           "sub": "Christopher Nolan · after Homer",
@@ -1658,14 +1658,14 @@
             "odds": "+210",
             "oddsNum": 210,
             "imp": 32.26,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "FanDuel",
             "odds": "+195",
             "oddsNum": 195,
             "imp": 33.9,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1673,19 +1673,19 @@
               "odds": "+210",
               "oddsNum": 210,
               "imp": 32.26,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "FanDuel",
               "odds": "+195",
               "oddsNum": 195,
               "imp": 33.9,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 79,
+          "id": 136,
           "slug": "the-social-reckoning",
           "name": "The Social Reckoning",
           "sub": "Aaron Sorkin",
@@ -1699,14 +1699,14 @@
             "odds": "+245",
             "oddsNum": 245,
             "imp": 28.99,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": {
             "book": "DraftKings",
             "odds": "+230",
             "oddsNum": 230,
             "imp": 30.3,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "allBooks": [
             {
@@ -1714,19 +1714,19 @@
               "odds": "+245",
               "oddsNum": 245,
               "imp": 28.99,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             },
             {
               "book": "DraftKings",
               "odds": "+230",
               "oddsNum": 230,
               "imp": 30.3,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 80,
+          "id": 137,
           "slug": "project-hail-mary",
           "name": "Project Hail Mary",
           "sub": "Drew Goddard · after Andy Weir",
@@ -1740,7 +1740,7 @@
             "odds": "+440",
             "oddsNum": 440,
             "imp": 18.52,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1749,12 +1749,12 @@
               "odds": "+440",
               "oddsNum": 440,
               "imp": 18.52,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 81,
+          "id": 138,
           "slug": "dune-part-three",
           "name": "Dune: Part Three",
           "sub": "Denis Villeneuve & Jon Spaihts",
@@ -1768,7 +1768,7 @@
             "odds": "+750",
             "oddsNum": 750,
             "imp": 11.76,
-            "capturedAt": "2026-12-02T02:52:07.167Z"
+            "capturedAt": "2026-12-08T03:04:38.500Z"
           },
           "second": null,
           "allBooks": [
@@ -1777,12 +1777,12 @@
               "odds": "+750",
               "oddsNum": 750,
               "imp": 11.76,
-              "capturedAt": "2026-12-02T02:52:07.167Z"
+              "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ]
         },
         {
-          "id": 82,
+          "id": 139,
           "slug": "the-adventures-of-cliff-booth",
           "name": "The Adventures of Cliff Booth",
           "sub": "Quentin Tarantino",
@@ -1800,7 +1800,7 @@
   ],
   "outliers": [
     {
-      "contenderId": 44,
+      "contenderId": 101,
       "name": "Dune: Part Three",
       "cat": "Best Picture",
       "catSlug": "best-picture",
@@ -1812,7 +1812,7 @@
       "pic": false
     },
     {
-      "contenderId": 42,
+      "contenderId": 99,
       "name": "The Odyssey",
       "cat": "Best Picture",
       "catSlug": "best-picture",
@@ -1824,7 +1824,7 @@
       "pic": false
     },
     {
-      "contenderId": 58,
+      "contenderId": 115,
       "name": "Renate Reinsve",
       "cat": "Best Actress",
       "catSlug": "best-actress",
@@ -1836,7 +1836,7 @@
       "pic": true
     },
     {
-      "contenderId": 63,
+      "contenderId": 120,
       "name": "Sam Rockwell",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
@@ -1848,7 +1848,7 @@
       "pic": true
     },
     {
-      "contenderId": 48,
+      "contenderId": 105,
       "name": "Christopher Nolan",
       "cat": "Best Director",
       "catSlug": "best-director",
@@ -1860,7 +1860,7 @@
       "pic": true
     },
     {
-      "contenderId": 53,
+      "contenderId": 110,
       "name": "Colin Farrell",
       "cat": "Best Actor",
       "catSlug": "best-actor",

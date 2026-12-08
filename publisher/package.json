@@ -6,11 +6,14 @@
   "scripts": {
     "db:migrate": "tsx src/migrate.ts",
     "db:seed": "tsx src/seed.ts",
+    "db:clear-mock": "tsx src/clear-mock.ts",
     "db:import-override": "tsx src/import-override.ts",
     "publish:data": "tsx src/publish.ts",
     "pi:sync": "tsx src/pi-sync.ts",
     "map:list": "tsx src/map-cli.ts list",
     "map:link": "tsx src/map-cli.ts link",
+    "map:promote": "tsx src/map-cli.ts promote",
+    "map:ignore": "tsx src/map-cli.ts ignore",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

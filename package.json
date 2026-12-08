@@ -14,10 +14,13 @@
     "typecheck": "pnpm -r typecheck",
     "db:migrate": "pnpm --filter @awardsodds/publisher db:migrate",
     "db:seed": "pnpm --filter @awardsodds/publisher db:seed",
+    "db:clear-mock": "pnpm --filter @awardsodds/publisher db:clear-mock",
     "db:import-override": "pnpm --filter @awardsodds/publisher db:import-override",
     "publish:data": "pnpm --filter @awardsodds/publisher publish:data",
     "pi:sync": "pnpm --filter @awardsodds/publisher pi:sync",
     "map:list": "pnpm --filter @awardsodds/publisher map:list",
-    "map:link": "pnpm --filter @awardsodds/publisher map:link"
+    "map:link": "pnpm --filter @awardsodds/publisher map:link",
+    "map:promote": "pnpm --filter @awardsodds/publisher map:promote",
+    "map:ignore": "pnpm --filter @awardsodds/publisher map:ignore"
   }
 }

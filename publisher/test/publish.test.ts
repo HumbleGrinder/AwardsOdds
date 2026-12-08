@@ -76,6 +76,154 @@ describe("publish.ts static snapshot compiler", () => {
     expect(compiled.showsIndex.shows[0]?.headline).toBeNull();
     expect(compiled.boards["bafta"]).toBeUndefined();
   });
+
+  it("omits contenders with zero live quotes and categories with zero quoted contenders", () => {
+    const refDate = new Date("2026-12-01T18:00:00Z");
+    const compiled = compileAllSnapshots(
+      [
+        {
+          id: 1,
+          slug: "oscars",
+          name: "99th Oscars",
+          shortName: "Oscars",
+          subtitle: "film categories only",
+          ceremonyDate: "2027-03-14",
+          status: "live",
+          sortOrder: 10,
+          staleAfterHours: 30,
+          catalysts: [],
+          categories: [
+            {
+              id: 10,
+              slug: "best-picture",
+              name: "Best Picture",
+              shortName: "Best Picture",
+              subtitle: "the big one",
+              sortOrder: 10,
+              isPersonCat: false,
+              contenders: [
+                {
+                  id: 101,
+                  slug: "the-odyssey",
+                  name: "The Odyssey",
+                  filmSub: "Universal",
+                  hasPic: false,
+                  marketSnapshots: [
+                    { source: "polymarket", probPct: 35.5, capturedAt: "2026-12-01T17:00:00Z" },
+                  ],
+                  bookQuotes: [],
+                },
+                {
+                  id: 102,
+                  slug: "unpolled-film",
+                  name: "Unpolled Film",
+                  filmSub: "Indie",
+                  hasPic: false,
+                  marketSnapshots: [],
+                  bookQuotes: [],
+                },
+              ],
+            },
+            {
+              id: 11,
+              slug: "best-supporting-actor",
+              name: "Best Supporting Actor",
+              shortName: "Best Supp. Actor",
+              subtitle: "",
+              sortOrder: 20,
+              isPersonCat: true,
+              contenders: [
+                {
+                  id: 201,
+                  slug: "unpolled-actor",
+                  name: "Unpolled Actor",
+                  filmSub: "",
+                  hasPic: true,
+                  marketSnapshots: [],
+                  bookQuotes: [],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+      refDate
+    );
+
+    const board = compiled.boards["oscars"];
+    expect(board).toBeDefined();
+    expect(board!.categories).toHaveLength(1);
+    expect(board!.categories[0]!.slug).toBe("best-picture");
+    expect(board!.categories[0]!.contenders.map((c) => c.slug)).toEqual(["the-odyssey"]);
+    expect(compiled.histories["oscars"]?.["best-picture"]?.series["unpolled-film"]).toBeUndefined();
+    expect(compiled.histories["oscars"]?.["best-supporting-actor"]).toBeUndefined();
+  });
+
+  it("includes contenders with only Kalshi or only active sportsbook quotes", () => {
+    const refDate = new Date("2026-12-01T18:00:00Z");
+    const compiled = compileAllSnapshots(
+      [
+        {
+          id: 1,
+          slug: "oscars",
+          name: "99th Oscars",
+          shortName: "Oscars",
+          subtitle: "film categories only",
+          ceremonyDate: "2027-03-14",
+          status: "live",
+          sortOrder: 10,
+          staleAfterHours: 30,
+          catalysts: [],
+          categories: [
+            {
+              id: 10,
+              slug: "best-picture",
+              name: "Best Picture",
+              shortName: "Best Picture",
+              subtitle: "",
+              sortOrder: 10,
+              isPersonCat: false,
+              contenders: [
+                {
+                  id: 101,
+                  slug: "kalshi-only",
+                  name: "Kalshi Only",
+                  filmSub: "",
+                  hasPic: false,
+                  marketSnapshots: [
+                    { source: "kalshi", probPct: 24.0, capturedAt: "2026-12-01T17:30:00Z" },
+                  ],
+                  bookQuotes: [],
+                },
+                {
+                  id: 102,
+                  slug: "book-only",
+                  name: "Book Only",
+                  filmSub: "",
+                  hasPic: false,
+                  marketSnapshots: [],
+                  bookQuotes: [
+                    {
+                      book: "FanDuel",
+                      oddsAmerican: 300,
+                      isActive: true,
+                      capturedAt: "2026-12-01T17:00:00Z",
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+      refDate
+    );
+
+    const contenders = compiled.boards["oscars"]?.categories[0]?.contenders ?? [];
+    expect(contenders.map((c) => c.slug)).toEqual(["kalshi-only", "book-only"]);
+    expect(contenders[0]?.pct).toBe(24);
+    expect(contenders[1]?.best?.book).toBe("FanDuel");
+  });
 });
 
 import { evaluatePublishGate } from "../src/pi-sync.js";

@@ -33,3 +33,11 @@ Thumbs.db
 # Local Docker overrides
 compose.override.yml
 postgres-data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/

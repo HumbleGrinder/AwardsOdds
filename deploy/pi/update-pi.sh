@@ -116,7 +116,15 @@ if [[ "${FORCE_STEPS}" -eq 1 ]] || printf '%s\n' "${CHANGED_FILES}" | grep -Eq '
   pnpm db:migrate
 fi
 
-# 3. Reapply Pi Postgres tuning only if 99-awardsodds-pi3.conf changed
+# 3. Sync Python collector venv if requirements changed (or --force) and ~/bots-venv exists
+if [[ -x "${HOME}/bots-venv/bin/pip" && -f "${REPO_ROOT}/collectors/requirements.txt" ]]; then
+  if [[ "${FORCE_STEPS}" -eq 1 ]] || printf '%s\n' "${CHANGED_FILES}" | grep -Fxq 'collectors/requirements.txt'; then
+    echo "[ao-update] Collector requirements changed — syncing ~/bots-venv..."
+    "${HOME}/bots-venv/bin/pip" install -q -r "${REPO_ROOT}/collectors/requirements.txt"
+  fi
+fi
+
+# 4. Reapply Pi Postgres tuning only if 99-awardsodds-pi3.conf changed
 if printf '%s\n' "${CHANGED_FILES}" | grep -Fxq 'deploy/pi/99-awardsodds-pi3.conf'; then
   if command -v pg_lsclusters >/dev/null 2>&1; then
     PG_VER="$(pg_lsclusters -h | awk '$2 == "main" {print $1; exit}')"
@@ -130,7 +138,7 @@ if printf '%s\n' "${CHANGED_FILES}" | grep -Fxq 'deploy/pi/99-awardsodds-pi3.con
   fi
 fi
 
-# 4. Quick database health verification if .env exists
+# 5. Quick database health verification if .env exists
 if [[ -f "${REPO_ROOT}/.env" ]] && command -v pg_isready >/dev/null 2>&1; then
   "${SCRIPT_DIR}/healthcheck.sh" --quiet && echo "[ao-update] Healthcheck OK (all 9 tables healthy)."
 fi

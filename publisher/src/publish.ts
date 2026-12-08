@@ -128,9 +128,6 @@ export function compileAllSnapshots(
         const latestPoly = polySnaps.length > 0 ? polySnaps[polySnaps.length - 1]! : null;
         const latestKalshi = kalshiSnaps.length > 0 ? kalshiSnaps[kalshiSnaps.length - 1]! : null;
 
-        if (latestPoly && latestPoly.ts > latestCaptureMs) latestCaptureMs = latestPoly.ts;
-        if (latestKalshi && latestKalshi.ts > latestCaptureMs) latestCaptureMs = latestKalshi.ts;
-
         // Nearest Polymarket snapshot in [18h, 36h] lookback window
         let prev24hPoly: number | null = null;
         let bestDist = Number.POSITIVE_INFINITY;
@@ -159,6 +156,13 @@ export function compileAllSnapshots(
           refMs,
           48
         );
+
+        if (polyPct === null && kalshiPct === null && allBooks.length === 0) {
+          continue;
+        }
+
+        if (latestPoly && latestPoly.ts > latestCaptureMs) latestCaptureMs = latestPoly.ts;
+        if (latestKalshi && latestKalshi.ts > latestCaptureMs) latestCaptureMs = latestKalshi.ts;
 
         for (const q of contender.bookQuotes) {
           const qTs = Date.parse(q.capturedAt);
@@ -219,6 +223,10 @@ export function compileAllSnapshots(
           polymarket: Array.from(polyByDay.entries()).sort((a, b) => a[0].localeCompare(b[0])),
           kalshi: Array.from(kalshiByDay.entries()).sort((a, b) => a[0].localeCompare(b[0])),
         };
+      }
+
+      if (contenderItems.length === 0) {
+        continue;
       }
 
       // Sort contenders descending by headline pct, then poly, then name
@@ -506,9 +514,25 @@ export async function fetchRawShowsFromPostgres(): Promise<RawShowDataInput[]> {
         captured_at: Date;
       }>
     >`
-      SELECT contender_id, source, prob_pct::text AS prob_pct, captured_at
-      FROM market_snapshots
-      WHERE captured_at >= NOW() - INTERVAL '180 days'
+      WITH recent AS (
+        SELECT contender_id, source, prob_pct::text AS prob_pct, captured_at
+        FROM market_snapshots
+        WHERE captured_at >= NOW() - INTERVAL '48 hours'
+      ),
+      daily AS (
+        SELECT DISTINCT ON (contender_id, source, (captured_at AT TIME ZONE 'UTC')::date)
+               contender_id, source, prob_pct::text AS prob_pct, captured_at
+        FROM market_snapshots
+        WHERE captured_at >= NOW() - INTERVAL '180 days'
+          AND captured_at < NOW() - INTERVAL '48 hours'
+        ORDER BY contender_id, source, (captured_at AT TIME ZONE 'UTC')::date, captured_at DESC
+      )
+      SELECT contender_id, source, prob_pct, captured_at
+      FROM (
+        SELECT * FROM recent
+        UNION ALL
+        SELECT * FROM daily
+      ) combined
       ORDER BY captured_at ASC
     `;
 

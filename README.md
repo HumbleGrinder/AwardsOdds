@@ -80,7 +80,7 @@ No cloud Postgres (Neon/Supabase) or inbound Tailscale exposure to GitHub Action
    ./deploy/pi/setup-pi.sh --install-cron
    ./deploy/pi/healthcheck.sh
    ```
-   *(On a 1 GB Pi 3B+, always keep `NODE_OPTIONS="--max-old-space-size=384"` set for `pnpm` / `tsx` commands.)*
+   *(On a 1 GB Pi 3B+, always keep `NODE_OPTIONS="--max-old-space-size=384"` set for `pnpm` / `tsx` commands. `setup-pi.sh` also installs the global `ao-update` command so you can pull future updates from any folder.)*
 2. **Expose privately to your PC over Tailscale (zero boot-order fragility):**
    ```bash
    sudo tailscale serve --bg --tcp=5432 tcp://127.0.0.1:5432

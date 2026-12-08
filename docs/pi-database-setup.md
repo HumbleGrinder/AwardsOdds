@@ -196,8 +196,9 @@ git branch --show-current   # MUST output: 2027
 3. Creates role `awardsodds` (with a random 192-bit hex password), creates database `awardsodds`, and transfers `public` schema ownership (required on PostgreSQL 15+).
 4. Writes `~/AwardsOdds/.env` with `chmod 600`.
 5. Runs `pnpm install` (with `NODE_OPTIONS="--max-old-space-size=384"`), `pnpm db:migrate`, and `pnpm db:seed` (only if `award_shows` is empty).
-6. Installs a nightly 03:15 compressed `pg_dump` cron job (14-day retention) into your user crontab (`--install-cron`).
-7. Runs [`deploy/pi/healthcheck.sh`](../deploy/pi/healthcheck.sh) to verify all 9 tables.
+6. Installs the global `ao-update` command (`/usr/local/bin/ao-update` → `deploy/pi/update-pi.sh`) so you can pull future updates from any folder.
+7. Installs a nightly 03:15 compressed `pg_dump` cron job (14-day retention) into your user crontab (`--install-cron`).
+8. Runs [`deploy/pi/healthcheck.sh`](../deploy/pi/healthcheck.sh) to verify all 9 tables.
 
 ```bash
 cd ~/AwardsOdds
@@ -370,6 +371,8 @@ ORDER BY name;
 
 | Task | Command |
 | :--- | :--- |
+| Pull latest `2027` updates (from any folder) | `ao-update` |
+| Preview incoming updates without pulling | `ao-update --check` |
 | Healthcheck (DB + 9 tables + RAM/disk) | `~/AwardsOdds/deploy/pi/healthcheck.sh` |
 | Manual compressed backup | `~/AwardsOdds/deploy/pi/backup-db.sh` |
 | Restore latest verified backup | `~/AwardsOdds/deploy/pi/restore-db.sh --latest` |

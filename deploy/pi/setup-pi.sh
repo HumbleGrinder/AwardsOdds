@@ -257,7 +257,13 @@ if [[ "${SKIP_NODE}" -eq 0 ]]; then
   fi
 fi
 
-# 10. Optionally install nightly compressed backup cron job
+# 10. Install easy-to-remember `ao-update` command on PATH
+if [[ -f "${SCRIPT_DIR}/update-pi.sh" ]]; then
+  sudo ln -sf "${SCRIPT_DIR}/update-pi.sh" /usr/local/bin/ao-update
+  log "Installed global command: ao-update -> ${SCRIPT_DIR}/update-pi.sh"
+fi
+
+# 11. Optionally install nightly compressed backup cron job
 if [[ "${INSTALL_CRON}" -eq 1 ]]; then
   CRON_MARKER="# awardsodds-pg-backup"
   CRON_LINE="15 3 * * * BACKUP_DIR=\"${BACKUP_DIR}\" \"${SCRIPT_DIR}/backup-db.sh\" >> \"${BACKUP_DIR}/backup.log\" 2>&1 ${CRON_MARKER}"
@@ -270,10 +276,11 @@ if [[ "${INSTALL_CRON}" -eq 1 ]]; then
   log "Installed nightly 03:15 backup cron job."
 fi
 
-# 11. Run healthcheck
+# 12. Run healthcheck
 log "Running post-setup healthcheck..."
 "${SCRIPT_DIR}/healthcheck.sh"
 
 log "Setup complete!"
+log "Pull future updates from any folder anytime with: ao-update"
 log "Next: expose Postgres privately over Tailscale with:"
 log "  sudo tailscale serve --bg --tcp=5432 tcp://127.0.0.1:5432"

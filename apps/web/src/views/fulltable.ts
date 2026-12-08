@@ -74,19 +74,34 @@ export function renderFullTablePage(
               (c.allBooks ?? [c.best, c.second].filter(Boolean)).map((o) => [o!.book, o!])
             );
 
-            const polyDisplay =
+            const diff =
+              !booksExist && c.poly !== null && c.kalshi !== null
+                ? c.poly - c.kalshi
+                : 0;
+            const polyHigher = !booksExist && c.poly !== null && c.kalshi !== null && diff >= 1.0;
+            const kalshiHigher = !booksExist && c.poly !== null && c.kalshi !== null && diff <= -1.0;
+
+            const polyText =
               c.poly === null
                 ? `<span class="muted-dash">—</span>`
                 : mode === "pct"
                 ? esc(formatPctTable(c.poly))
                 : esc(pctToAm(c.poly));
+            const polyDisplay =
+              polyHigher && !polyText.includes("muted-dash")
+                ? `<span class="odd-hi">${polyText}</span>`
+                : polyText;
 
-            const kalshiDisplay =
+            const kalshiText =
               c.kalshi === null
                 ? `<span class="muted-dash">—</span>`
                 : mode === "pct"
                 ? esc(formatPctTable(c.kalshi))
                 : esc(pctToAm(c.kalshi));
+            const kalshiDisplay =
+              kalshiHigher && !kalshiText.includes("muted-dash")
+                ? `<span class="odd-hi">${kalshiText}</span>`
+                : kalshiText;
 
             const bookCells = booksList
               .map((bookName) => {

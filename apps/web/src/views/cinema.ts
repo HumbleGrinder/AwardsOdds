@@ -256,7 +256,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
   container.innerHTML = `
     ${moversHtml}
 
-    <div id="cinemaCategories">
+    <div id="cinemaCategories" class="cinema-grid">
       ${board.categories
         .map(
           (cat, catIdx) => `

@@ -109,9 +109,9 @@ svg.pixel-svg {
 
 .wrap {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 20px 18px 48px;
+  padding: 18px 18px 44px;
   flex: 1;
 }
 
@@ -125,7 +125,7 @@ svg.pixel-svg {
 }
 
 .topbar-inner {
-  max-width: 1180px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 10px 18px;
   display: flex;
@@ -639,8 +639,15 @@ svg.pixel-svg {
    Variant A — Cinema View (`/{show-slug}`)
    ========================================================================== */
 
+.cinema-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+
 .cat-section {
-  margin-bottom: 36px;
+  min-width: 0;
+  margin-bottom: 0;
 }
 
 h2.cat {
@@ -663,8 +670,8 @@ h2.cat {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  max-height: 480px;
-  min-height: 250px;
+  max-height: 440px;
+  min-height: 240px;
   background: #18050c;
   border: 3px solid var(--line);
   box-shadow: 6px 6px 0 #000;
@@ -721,7 +728,7 @@ h2.cat {
 
 .phbg-watermark {
   font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: clamp(32px, 6.5vw, 76px);
+  font-size: clamp(28px, 4.8vw, 62px);
   font-weight: 700;
   color: rgba(255, 110, 199, 0.14);
   text-align: right;
@@ -748,8 +755,8 @@ h2.cat {
 
 .back-leader-btn {
   position: absolute;
-  top: 18px;
-  left: 20px;
+  top: 14px;
+  left: 16px;
   z-index: 6;
   background: #1b060f;
   color: var(--gold);
@@ -768,32 +775,36 @@ h2.cat {
 
 .hero-bottom-left {
   position: absolute;
-  left: 22px;
-  bottom: 20px;
-  right: 260px;
+  left: 20px;
+  bottom: 18px;
+  right: 240px;
   z-index: 5;
 }
 
 .hero-pct-row {
   display: flex;
   align-items: baseline;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .hero-pct {
-  font-family: "Silkscreen", "Press Start 2P", monospace;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   font-weight: 700;
-  font-size: clamp(34px, 6vw, 58px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  font-size: clamp(34px, 5vw, 52px);
   color: var(--gold);
-  line-height: 1;
-  text-shadow: 4px 4px 0 #000;
+  line-height: 0.95;
+  text-shadow: 3px 3px 0 #000;
 }
 
 .hero-chg {
-  font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: 13px;
-  padding: 3px 7px;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  padding: 2px 7px;
   background: #19050d;
   border: 2px solid var(--line);
   box-shadow: 2px 2px 0 #000;
@@ -802,7 +813,7 @@ h2.cat {
 .hero-name {
   margin: 6px 0 2px;
   font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: clamp(16px, 2.5vw, 24px);
+  font-size: clamp(16px, 2.2vw, 22px);
   color: var(--txt);
   text-shadow: 2px 2px 0 #000;
 }
@@ -810,18 +821,18 @@ h2.cat {
 .hero-sub {
   margin: 0;
   color: var(--mut);
-  font-size: 20px;
+  font-size: 19px;
 }
 
 .bookpill {
   position: absolute;
-  right: 22px;
-  bottom: 20px;
+  right: 18px;
+  bottom: 18px;
   z-index: 6;
   background: #10261e;
   border: 2px solid var(--gold);
   box-shadow: 4px 4px 0 #000;
-  padding: 9px 13px;
+  padding: 8px 12px;
   text-align: right;
   cursor: pointer;
   display: flex;
@@ -839,8 +850,9 @@ h2.cat {
 .bookpill-main {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-family: "Silkscreen", "Press Start 2P", monospace;
+  gap: 6px;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
   font-size: 16px;
   font-weight: 700;
   color: var(--gold);
@@ -861,16 +873,16 @@ h2.cat {
 
 .scell {
   flex: 0 0 auto;
-  min-width: 184px;
-  width: 196px;
+  min-width: 176px;
+  width: 188px;
   background: var(--card);
   border: 2px solid var(--line);
   box-shadow: 4px 4px 0 #000;
-  padding: 10px;
+  padding: 9px;
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
   text-align: left;
 }
 
@@ -891,8 +903,8 @@ h2.cat {
 }
 
 .scell-avatar {
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   flex-shrink: 0;
   border: 2px solid var(--line);
   background: #18050c;
@@ -957,9 +969,79 @@ h2.cat {
 }
 
 .scell-pct {
-  font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: 15px;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: 17px;
   color: var(--gold);
+}
+
+@media (min-width: 980px) {
+  .cinema-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 22px;
+    align-items: start;
+  }
+
+  .cinema-grid h2.cat {
+    font-size: clamp(16px, 1.5vw, 19px);
+    padding-bottom: 5px;
+  }
+
+  .cinema-grid .cat-sub {
+    margin: 4px 0 8px;
+    font-size: 17px;
+  }
+
+  .cinema-grid .hero-stage {
+    aspect-ratio: auto;
+    height: 220px;
+    min-height: 210px;
+    max-height: 230px;
+    margin-bottom: 10px;
+  }
+
+  .cinema-grid .hero-bottom-left {
+    left: 16px;
+    bottom: 14px;
+    right: 200px;
+  }
+
+  .cinema-grid .hero-pct {
+    font-size: 40px;
+  }
+
+  .cinema-grid .hero-name {
+    font-size: clamp(15px, 1.45vw, 18px);
+    margin: 4px 0 1px;
+  }
+
+  .cinema-grid .hero-sub {
+    font-size: 17px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .cinema-grid .bookpill {
+    right: 14px;
+    bottom: 14px;
+    padding: 7px 10px;
+  }
+
+  .cinema-grid .bookpill-main {
+    font-size: 15px;
+  }
+
+  .cinema-grid .bookpill-sub {
+    font-size: 14px;
+  }
+
+  .cinema-grid .scell {
+    min-width: 158px;
+    width: 166px;
+    padding: 8px;
+  }
 }
 
 /* ==========================================================================
@@ -1080,7 +1162,7 @@ h2.cat {
 }
 
 .term-cat-block {
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 
 .term-cat-head {
@@ -1088,7 +1170,7 @@ h2.cat {
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
-  padding: 6px 2px;
+  padding: 5px 2px;
   border-bottom: 3px solid var(--pink);
   margin-bottom: 8px;
 }
@@ -1116,7 +1198,7 @@ h2.cat {
   font-size: 10px;
   font-weight: 400;
   text-align: left;
-  padding: 8px 7px;
+  padding: 7px 7px;
   border-bottom: 2px solid var(--line);
   white-space: nowrap;
   overflow: hidden;
@@ -1150,7 +1232,7 @@ h2.cat {
 }
 
 .term-table tbody td {
-  padding: 8px 7px;
+  padding: 6px 7px;
   vertical-align: middle;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1241,6 +1323,17 @@ h2.cat {
 .muted-dash {
   color: var(--mut);
   opacity: 0.65;
+}
+
+.odd-hi {
+  display: inline-block;
+  padding: 1px 6px;
+  background: rgba(253, 224, 71, 0.16);
+  border: 2px solid #fde047;
+  color: #fde047;
+  font-weight: 700;
+  line-height: 1.15;
+  box-shadow: 2px 2px 0 #000;
 }
 
 /* ==========================================================================

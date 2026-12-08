@@ -12,15 +12,23 @@ import { formatChgBadge, renderOutliersSection } from "./cinema.js";
 
 export type TerminalOddsMode = "pct" | "american";
 
-function formatMarketCell(val: number | null, mode: TerminalOddsMode): string {
+function formatMarketCell(
+  val: number | null,
+  mode: TerminalOddsMode,
+  isHighlighted: boolean = false
+): string {
   if (val === null || !Number.isFinite(val)) {
     return `<span class="muted-dash">—</span>`;
   }
-  if (mode === "american") {
-    const am = pctToAm(val);
-    return am === "—" ? `<span class="muted-dash">—</span>` : esc(am);
-  }
-  return esc(formatPctTable(val));
+  const raw =
+    mode === "american"
+      ? (() => {
+          const am = pctToAm(val);
+          return am === "—" ? `<span class="muted-dash">—</span>` : esc(am);
+        })()
+      : esc(formatPctTable(val));
+  if (raw.includes("muted-dash")) return raw;
+  return isHighlighted ? `<span class="odd-hi">${raw}</span>` : raw;
 }
 
 function formatBookPill(
@@ -50,6 +58,13 @@ export function renderTerminalTablesHtml(
           const chg = formatChgBadge(c.chg);
           const barWidth = Math.max(2, Math.min(100, Math.round(c.pct)));
 
+          const diff =
+            c.poly !== null && c.kalshi !== null ? c.poly - c.kalshi : 0;
+          const polyHigher =
+            c.poly !== null && c.kalshi !== null && diff >= 1.0;
+          const kalshiHigher =
+            c.poly !== null && c.kalshi !== null && diff <= -1.0;
+
           const bookCols = booksExist
             ? `
               <td class="num">${formatBookPill(c.best, mode, isLeader)}</td>
@@ -75,8 +90,8 @@ export function renderTerminalTablesHtml(
               </td>
               <td class="${booksExist ? "hideM " : ""}num td-prob">${formatMarketCell(c.pct, mode)}</td>
               <td class="num ${chg.cls}">${esc(chg.text)}</td>
-              <td class="hideM num">${formatMarketCell(c.kalshi, mode)}</td>
-              <td class="hideM num">${formatMarketCell(c.poly, mode)}</td>
+              <td class="hideM num">${formatMarketCell(c.kalshi, mode, kalshiHigher)}</td>
+              <td class="hideM num">${formatMarketCell(c.poly, mode, polyHigher)}</td>
               ${bookCols}
             </tr>
           `;

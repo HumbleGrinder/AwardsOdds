@@ -174,6 +174,12 @@ describe("frontend routing, badges, portraits, and terminal parity", () => {
     expect(html).toContain('<th class="num">prob</th>');
     expect(html).toContain('<td class="num td-prob">28%</td>');
     expect(html).toContain('<td class="num td-prob">0.4%</td>');
+    // Frontrunner has Poly 28.4 vs Kalshi 27.0 (diff >= 1.0) -> Poly highlighted, Kalshi plain
+    expect(html).toContain('<td class="hideM num">27%</td>');
+    expect(html).toContain('<td class="hideM num"><span class="odd-hi">28%</span></td>');
+    // Longshot has Poly 0.4 vs Kalshi 0.5 (diff < 1.0) -> neither highlighted
+    expect(html).toContain('<td class="hideM num">0.5%</td>');
+    expect(html).toContain('<td class="hideM num">0.4%</td>');
   });
 
   it("injects show-specific OpenGraph metadata safely into emitted route HTML", async () => {

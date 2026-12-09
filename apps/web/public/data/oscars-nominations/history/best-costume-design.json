@@ -1,0 +1,148 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-costume-design",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 617,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          88.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 618,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          88.35
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 619,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          43
+        ]
+      ],
+      "kalshi": []
+    },
+    "wuthering-heights": {
+      "contenderId": 620,
+      "name": "Wuthering Heights",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          41.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "digger": {
+      "contenderId": 621,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          19
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 622,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          77
+        ]
+      ],
+      "kalshi": []
+    },
+    "sense-and-sensibility": {
+      "contenderId": 623,
+      "name": "Sense and Sensibility",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          51
+        ]
+      ],
+      "kalshi": []
+    },
+    "michael": {
+      "contenderId": 624,
+      "name": "Michael",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          28.05
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 625,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          16.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "wild-horse-nine": {
+      "contenderId": 626,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          10.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          10
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-devil-wears-prada-2": {
+      "contenderId": 627,
+      "name": "The Devil Wears Prada 2",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          24
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          24.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "i-love-boosters": {
+      "contenderId": 628,
+      "name": "I Love Boosters",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          38.5
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

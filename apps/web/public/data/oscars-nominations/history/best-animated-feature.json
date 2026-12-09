@@ -1,0 +1,191 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-animated-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "wildwood": {
+      "contenderId": 565,
+      "name": "Wildwood",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          96.1
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          98.5
+        ]
+      ]
+    },
+    "toy-story-5": {
+      "contenderId": 566,
+      "name": "Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          95.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          96.5
+        ]
+      ]
+    },
+    "forgotten-island": {
+      "contenderId": 567,
+      "name": "Forgotten Island",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          11.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          11
+        ]
+      ]
+    },
+    "ray-gunn": {
+      "contenderId": 568,
+      "name": "Ray Gunn",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          78.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          80
+        ]
+      ]
+    },
+    "iron-boy": {
+      "contenderId": 569,
+      "name": "Iron Boy",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          63
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          63.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          66.5
+        ]
+      ]
+    },
+    "hoppers": {
+      "contenderId": 570,
+      "name": "Hoppers",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          17.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          17
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          15.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          14
+        ]
+      ]
+    },
+    "tangles": {
+      "contenderId": 571,
+      "name": "Tangles",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          65
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          64
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          65
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          64.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          61
+        ]
+      ]
+    },
+    "shaun-the-sheep-the-beast-of-mossy-bottom": {
+      "contenderId": 572,
+      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          7.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          5
+        ],
+        [
+          "2026-12-09T03:56:40Z",
+          5.5
+        ]
+      ]
+    },
+    "minions-monsters": {
+      "contenderId": 573,
+      "name": "Minions & Monsters",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          7
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          7.5
+        ]
+      ]
+    },
+    "coyote-vs-acme": {
+      "contenderId": 709,
+      "name": "Coyote vs. Acme",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          76
+        ]
+      ]
+    }
+  }
+}

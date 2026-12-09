@@ -1,0 +1,145 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-costume-design",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 521,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          73
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          73.5
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          73
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 522,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          8.3
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 523,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          5.3
+        ]
+      ],
+      "kalshi": []
+    },
+    "wuthering-heights": {
+      "contenderId": 524,
+      "name": "Wuthering Heights",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          5.55
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 525,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          13.25
+        ],
+        [
+          "2026-12-09T02:54:26Z",
+          12.75
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          13.2
+        ]
+      ],
+      "kalshi": []
+    },
+    "sense-and-sensibility": {
+      "contenderId": 526,
+      "name": "Sense and Sensibility",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          4.15
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          5.75
+        ],
+        [
+          "2026-12-09T02:54:26Z",
+          3.55
+        ]
+      ],
+      "kalshi": []
+    },
+    "i-love-boosters": {
+      "contenderId": 527,
+      "name": "I Love Boosters",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          8.3
+        ]
+      ],
+      "kalshi": []
+    },
+    "wild-horse-nine": {
+      "contenderId": 732,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:54:26Z",
+          4.55
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          5.45
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

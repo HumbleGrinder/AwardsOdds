@@ -1,0 +1,106 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-original-song",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "your-god-is-sleeping": {
+      "contenderId": 430,
+      "name": "Your God is Sleeping",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          5
+        ]
+      ]
+    },
+    "when-im-home": {
+      "contenderId": 431,
+      "name": "When I’m Home",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          15.5
+        ]
+      ]
+    },
+    "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out": {
+      "contenderId": 432,
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out)",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          5
+        ]
+      ]
+    },
+    "the-better-part-of-bravery": {
+      "contenderId": 433,
+      "name": "The Better Part of Bravery",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4.5
+        ]
+      ]
+    },
+    "la-nieve": {
+      "contenderId": 434,
+      "name": "La Nieve",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          18
+        ],
+        [
+          "2026-12-09T02:53:53Z",
+          66
+        ],
+        [
+          "2026-12-09T03:24:52Z",
+          64
+        ],
+        [
+          "2026-12-09T03:55:33Z",
+          44
+        ]
+      ]
+    },
+    "i-knew-it-i-knew-you": {
+      "contenderId": 435,
+      "name": "I Knew It, I Knew You",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          28
+        ]
+      ]
+    }
+  }
+}

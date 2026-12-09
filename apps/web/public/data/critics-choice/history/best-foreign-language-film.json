@@ -1,0 +1,95 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-foreign-language-film",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "possible-love": {
+      "contenderId": 451,
+      "name": "Possible Love",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          20
+        ]
+      ]
+    },
+    "minotaur": {
+      "contenderId": 452,
+      "name": "Minotaur",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          0.5
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 453,
+      "name": "La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          66.5
+        ],
+        [
+          "2026-12-09T02:54:12Z",
+          67
+        ]
+      ]
+    },
+    "fjord": {
+      "contenderId": 454,
+      "name": "Fjord",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2
+        ]
+      ]
+    },
+    "fatherland": {
+      "contenderId": 455,
+      "name": "Fatherland",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          0.5
+        ]
+      ]
+    },
+    "all-of-a-sudden": {
+      "contenderId": 456,
+      "name": "All of a Sudden",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          3.5
+        ]
+      ]
+    }
+  }
+}

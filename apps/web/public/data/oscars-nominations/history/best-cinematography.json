@@ -1,0 +1,212 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-cinematography",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 608,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          95
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          95.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 609,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          84
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          82.5
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 610,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          79.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          79
+        ]
+      ]
+    },
+    "fatherland": {
+      "contenderId": 611,
+      "name": "Fatherland",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          43.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          41.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          44.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 612,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          33
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          34
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 613,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          36.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          36
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          35.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          36
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          36.5
+        ]
+      ]
+    },
+    "obsession": {
+      "contenderId": 614,
+      "name": "Obsession",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          7.75
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          6.95
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          4.5
+        ]
+      ]
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 615,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          10.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          11
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          11.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          10
+        ]
+      ]
+    },
+    "josephine": {
+      "contenderId": 616,
+      "name": "Josephine",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          4.3
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3.5
+        ]
+      ]
+    },
+    "the-black-ball-la-bola-negra": {
+      "contenderId": 725,
+      "name": "The Black Ball / La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          77.5
+        ]
+      ]
+    },
+    "the-whisper-man": {
+      "contenderId": 726,
+      "name": "The Whisper Man",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "1949-fatherland": {
+      "contenderId": 727,
+      "name": "1949 / Fatherland",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          49
+        ]
+      ]
+    }
+  }
+}

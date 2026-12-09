@@ -1,0 +1,107 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-director",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "christopher-nolan": {
+      "contenderId": 353,
+      "name": "Christopher Nolan",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          70.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          71
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          68
+        ]
+      ]
+    },
+    "javier-calvo-and-javier-ambrossi": {
+      "contenderId": 354,
+      "name": "Javier Calvo & Javier Ambrossi",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          27
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          28
+        ]
+      ]
+    },
+    "olivia-wilde": {
+      "contenderId": 355,
+      "name": "Olivia Wilde",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          3.05
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          2.35
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "martin-mcdonagh": {
+      "contenderId": 356,
+      "name": "Martin McDonagh",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          0.6
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "alejandro-g-inarritu": {
+      "contenderId": 357,
+      "name": "Alejandro G. Iñárritu",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          2.1
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "jesse-eisenberg": {
+      "contenderId": 423,
+      "name": "Jesse Eisenberg",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3
+        ]
+      ]
+    }
+  }
+}

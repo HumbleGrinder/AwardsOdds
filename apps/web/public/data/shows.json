@@ -1,6 +1,6 @@
 {
   "version": "5.2",
-  "generatedAt": "2026-12-08T03:04:38.533Z",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
   "shows": [
     {
       "slug": "critics-choice",
@@ -9,19 +9,30 @@
       "subtitle": "film categories only · pundit bellwether",
       "ceremonyDate": "2027-01-10",
       "status": "live",
-      "categoryCount": 8,
-      "generatedAt": "2026-12-08T03:04:38.500Z",
+      "categoryCount": 18,
+      "generatedAt": "2026-12-09T03:55:52.956Z",
       "headline": {
         "category": "Best Picture",
-        "leader": "The Odyssey",
-        "pct": 39.4
+        "leader": "You Can See Everything",
+        "pct": 55.25
       },
-      "topOutlier": {
-        "name": "The Odyssey",
-        "book": "FanDuel",
-        "odds": "+205",
-        "off": 6.6
-      }
+      "topOutlier": null
+    },
+    {
+      "slug": "golden-globes",
+      "name": "84th Golden Globe Awards",
+      "shortName": "Golden Globes",
+      "subtitle": "film categories only · drama vs musical/comedy",
+      "ceremonyDate": "2027-01-10",
+      "status": "live",
+      "categoryCount": 15,
+      "generatedAt": "2026-12-09T03:55:33.517Z",
+      "headline": {
+        "category": "Best Motion Picture – Drama",
+        "leader": "La Bola Negra",
+        "pct": 52.5
+      },
+      "topOutlier": null
     },
     {
       "slug": "oscars",
@@ -30,20 +41,15 @@
       "subtitle": "film categories only · 99th academy awards",
       "ceremonyDate": "2027-03-14",
       "status": "live",
-      "categoryCount": 8,
-      "generatedAt": "2026-12-08T03:04:38.500Z",
+      "categoryCount": 21,
+      "generatedAt": "2026-12-09T03:56:16.181Z",
       "hasNominations": true,
       "headline": {
         "category": "Best Picture",
         "leader": "The Odyssey",
-        "pct": 34.8
+        "pct": 44
       },
-      "topOutlier": {
-        "name": "Dune: Part Three",
-        "book": "FanDuel",
-        "odds": "+350",
-        "off": 7.1
-      }
+      "topOutlier": null
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-comedy",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "wild-horse-nine": {
+      "contenderId": 439,
+      "name": "Wild Horse Nine",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          13.5
+        ]
+      ]
+    },
+    "the-sheep-detectives": {
+      "contenderId": 440,
+      "name": "The Sheep Detectives",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2.5
+        ]
+      ]
+    },
+    "the-invite": {
+      "contenderId": 441,
+      "name": "The Invite",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          42
+        ]
+      ]
+    },
+    "the-debut": {
+      "contenderId": 442,
+      "name": "The Debut",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          5
+        ]
+      ]
+    },
+    "coyote-vs-acme": {
+      "contenderId": 443,
+      "name": "Coyote vs. Acme",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          13.5
+        ]
+      ]
+    },
+    "club-kid": {
+      "contenderId": 444,
+      "name": "Club Kid",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          9
+        ]
+      ]
+    }
+  }
+}

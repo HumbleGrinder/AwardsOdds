@@ -1,0 +1,158 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-non-english-film",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "la-bola-negra": {
+      "contenderId": 402,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          48.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          48
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          48.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          58.5
+        ]
+      ]
+    },
+    "fjord": {
+      "contenderId": 403,
+      "name": "Fjord",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          45
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          45.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          7.5
+        ]
+      ]
+    },
+    "minotaur": {
+      "contenderId": 404,
+      "name": "Minotaur",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          45
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          45.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4.5
+        ]
+      ]
+    },
+    "possible-love": {
+      "contenderId": 405,
+      "name": "Possible Love",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          45.45
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          45.8
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45.4
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          14.5
+        ]
+      ]
+    },
+    "all-of-a-sudden": {
+      "contenderId": 406,
+      "name": "All of a Sudden",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          45
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          45.45
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          9.5
+        ]
+      ]
+    },
+    "fatherland": {
+      "contenderId": 407,
+      "name": "Fatherland",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          45
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          45.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45
+        ]
+      ],
+      "kalshi": []
+    },
+    "fatherland-2026-film": {
+      "contenderId": 428,
+      "name": "Fatherland (2026 Film)",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          5
+        ]
+      ]
+    }
+  }
+}

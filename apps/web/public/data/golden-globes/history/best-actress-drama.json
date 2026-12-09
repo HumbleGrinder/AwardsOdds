@@ -1,0 +1,139 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-actress-drama",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "sandra-huller": {
+      "contenderId": 364,
+      "name": "Sandra Hüller",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          48.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          21
+        ]
+      ]
+    },
+    "virginie-efira": {
+      "contenderId": 365,
+      "name": "Virginie Efira",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          39
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          39.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          41
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          41.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          41
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          8
+        ]
+      ]
+    },
+    "renate-reinsve": {
+      "contenderId": 366,
+      "name": "Renate Reinsve",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          39.5
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          38.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          40
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          40.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          1.5
+        ]
+      ]
+    },
+    "lea-seydoux": {
+      "contenderId": 367,
+      "name": "Léa Seydoux",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          40.95
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          40.4
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          39.85
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          40.15
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          1
+        ]
+      ]
+    },
+    "jeon-do-yeon": {
+      "contenderId": 368,
+      "name": "Jeon Do-yeon",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          46.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          66.5
+        ]
+      ]
+    },
+    "emily-blunt": {
+      "contenderId": 424,
+      "name": "Emily Blunt",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3
+        ]
+      ]
+    }
+  }
+}

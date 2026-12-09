@@ -1,0 +1,121 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "cinematic-and-box-office-achievement",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 417,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          52.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          22
+        ]
+      ]
+    },
+    "michael": {
+      "contenderId": 418,
+      "name": "Michael",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          50
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4
+        ]
+      ]
+    },
+    "spider-man-brand-new-day": {
+      "contenderId": 419,
+      "name": "Spider-Man: Brand New Day",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          50
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          6.5
+        ]
+      ]
+    },
+    "toy-story-5": {
+      "contenderId": 420,
+      "name": "Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          48
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          5.5
+        ]
+      ]
+    },
+    "obsession": {
+      "contenderId": 421,
+      "name": "Obsession",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          50
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          8.5
+        ]
+      ]
+    },
+    "you-can-see-everything": {
+      "contenderId": 436,
+      "name": "You Can See Everything",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          49
+        ]
+      ]
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 437,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3.5
+        ]
+      ]
+    },
+    "backrooms": {
+      "contenderId": 438,
+      "name": "Backrooms",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4
+        ]
+      ]
+    }
+  }
+}

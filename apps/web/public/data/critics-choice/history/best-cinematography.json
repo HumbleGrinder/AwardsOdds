@@ -1,0 +1,99 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-cinematography",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "wildwood": {
+      "contenderId": 457,
+      "name": "Wildwood",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 458,
+      "name": "Project Hail Mary",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2
+        ],
+        [
+          "2026-12-09T03:25:12Z",
+          2.5
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 459,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          55.5
+        ],
+        [
+          "2026-12-09T03:55:52Z",
+          56
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 460,
+      "name": "La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          6.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 461,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          22.5
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 462,
+      "name": "Digger",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          1.5
+        ]
+      ]
+    }
+  }
+}

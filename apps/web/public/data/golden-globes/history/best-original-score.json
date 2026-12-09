@@ -1,0 +1,119 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-original-score",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 408,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          36
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          61.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 409,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          46
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          45
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          45.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          9.5
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 410,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          46
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          45.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          7.5
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 411,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          46.5
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          46
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          7.5
+        ]
+      ]
+    },
+    "behemoth": {
+      "contenderId": 412,
+      "name": "Behemoth!",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          46
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          45.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          6.5
+        ]
+      ]
+    },
+    "artificial": {
+      "contenderId": 429,
+      "name": "Artificial",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          5
+        ]
+      ]
+    }
+  }
+}

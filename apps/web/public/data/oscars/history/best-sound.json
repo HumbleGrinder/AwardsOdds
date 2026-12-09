@@ -1,0 +1,118 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-sound",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 552,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          45.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 553,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          44
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          44.5
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          42
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          42.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "project-hail-mary": {
+      "contenderId": 554,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          6.95
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-mosquito-bowl": {
+      "contenderId": 555,
+      "name": "The Mosquito Bowl",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          3.15
+        ]
+      ],
+      "kalshi": []
+    },
+    "disclosure-day": {
+      "contenderId": 556,
+      "name": "Disclosure Day",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          2.65
+        ]
+      ],
+      "kalshi": []
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 557,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          6.85
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 558,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          6.75
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

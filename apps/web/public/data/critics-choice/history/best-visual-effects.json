@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-visual-effects",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "coyote-vs-acme": {
+      "contenderId": 493,
+      "name": "Coyote vs. Acme",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          3.5
+        ]
+      ]
+    },
+    "wildwood": {
+      "contenderId": 494,
+      "name": "Wildwood",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          3
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 495,
+      "name": "Project Hail Mary",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          13
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 496,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          8.5
+        ]
+      ]
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 497,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          6
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 498,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          54.5
+        ]
+      ]
+    }
+  }
+}

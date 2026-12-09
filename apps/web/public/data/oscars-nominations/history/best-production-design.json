@@ -1,0 +1,157 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-production-design",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 679,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          93.95
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 680,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          84.75
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 681,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          71
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 682,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          30.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          31
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          30.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "digger": {
+      "contenderId": 683,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          74
+        ]
+      ],
+      "kalshi": []
+    },
+    "project-hail-mary": {
+      "contenderId": 684,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          89
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 685,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          36.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "wuthering-heights": {
+      "contenderId": 686,
+      "name": "Wuthering Heights",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          13.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "sense-and-sensibility": {
+      "contenderId": 687,
+      "name": "Sense and Sensibility",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          26
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          25.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          26
+        ]
+      ],
+      "kalshi": []
+    },
+    "backrooms": {
+      "contenderId": 688,
+      "name": "Backrooms",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          24
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          25
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          24
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          25
+        ]
+      ],
+      "kalshi": []
+    },
+    "wildwood": {
+      "contenderId": 689,
+      "name": "Wildwood",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          11.4
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

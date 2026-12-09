@@ -1,0 +1,105 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-casting",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 512,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          51
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          49
+        ],
+        [
+          "2026-12-09T02:54:26Z",
+          47.5
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          49
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 513,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          26.1
+        ]
+      ],
+      "kalshi": []
+    },
+    "wild-horse-nine": {
+      "contenderId": 514,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          7.65
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          7.25
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 515,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          6.6
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          5.7
+        ],
+        [
+          "2026-12-09T02:54:26Z",
+          7.35
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          6.45
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          6.75
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-visual-effects",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "dune-part-three": {
+      "contenderId": 703,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          91.95
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          91.5
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 704,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          91
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          90
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          88
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          87.5
+        ]
+      ]
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 705,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          90.85
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          96.5
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          94
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 706,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          92
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          91
+        ]
+      ]
+    },
+    "avengers-doomsday": {
+      "contenderId": 707,
+      "name": "Avengers: Doomsday",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          28.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          30.5
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          28.5
+        ]
+      ]
+    },
+    "spider-man-brand-new-day": {
+      "contenderId": 708,
+      "name": "Spider-Man: Brand New Day",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          19.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          19
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          21.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          20
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          16
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          17.5
+        ]
+      ]
+    }
+  }
+}

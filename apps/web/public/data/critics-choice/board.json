@@ -4,78 +4,78 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-08T03:04:38.500Z",
+  "generatedAt": "2026-12-09T03:55:52.956Z",
   "staleAfterHours": 30,
   "movers": [
     {
-      "contenderId": 1,
-      "name": "The Odyssey",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": 3.2
-    },
-    {
-      "contenderId": 12,
-      "name": "Matt Damon",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": 2.8
-    },
-    {
-      "contenderId": 22,
-      "name": "Sam Rockwell",
+      "contenderId": 115,
+      "name": "Andrew Garfield",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
-      "chg": 2.6
+      "chg": 12.5
     },
     {
-      "contenderId": 7,
-      "name": "Christopher Nolan",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 2.4
-    },
-    {
-      "contenderId": 3,
-      "name": "Dune: Part Three",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": -2.4
-    },
-    {
-      "contenderId": 17,
-      "name": "Zendaya",
+      "contenderId": 110,
+      "name": "Jeon Do-yeon",
       "cat": "Best Actress",
       "catSlug": "best-actress",
-      "chg": 2.2
+      "chg": 11.8
     },
     {
-      "contenderId": 27,
+      "contenderId": 100,
+      "name": "Andrew Scott",
+      "cat": "Best Actor",
+      "catSlug": "best-actor",
+      "chg": 9.5
+    },
+    {
+      "contenderId": 106,
+      "name": "Sandra Hüller",
+      "cat": "Best Actress",
+      "catSlug": "best-actress",
+      "chg": -9
+    },
+    {
+      "contenderId": 121,
+      "name": "Amanda Seyfried",
+      "cat": "Best Supp. Actress",
+      "catSlug": "best-supporting-actress",
+      "chg": 7
+    },
+    {
+      "contenderId": 118,
       "name": "Anne Hathaway",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
-      "chg": 1.9
+      "chg": -6.5
     },
     {
-      "contenderId": 15,
-      "name": "Timothée Chalamet",
+      "contenderId": 104,
+      "name": "Anthony Ippolito",
       "cat": "Best Actor",
       "catSlug": "best-actor",
-      "chg": -1.9
+      "chg": 6.4
     },
     {
-      "contenderId": 32,
-      "name": "Wild Horse Nine",
-      "cat": "Orig. Screenplay",
-      "catSlug": "best-original-screenplay",
-      "chg": 1.8
-    },
-    {
-      "contenderId": 16,
-      "name": "Tom Cruise",
+      "contenderId": 99,
+      "name": "John Malkovich",
       "cat": "Best Actor",
       "catSlug": "best-actor",
-      "chg": -1.8
+      "chg": -6
+    },
+    {
+      "contenderId": 108,
+      "name": "Olivia Wilde",
+      "cat": "Best Actress",
+      "catSlug": "best-actress",
+      "chg": -5.3
+    },
+    {
+      "contenderId": 112,
+      "name": "Sam Rockwell",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": -4.3
     }
   ],
   "categories": [
@@ -86,305 +86,154 @@
       "sub": "the big one",
       "contenders": [
         {
-          "id": 1,
+          "id": 92,
+          "slug": "you-can-see-everything",
+          "name": "You Can See Everything",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/you-can-see-everything.jpg",
+          "pct": 55.25,
+          "chg": 0.5,
+          "kalshi": 55.5,
+          "poly": 55,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 83,
           "slug": "the-odyssey",
           "name": "The Odyssey",
-          "sub": "Christopher Nolan · Universal",
+          "sub": "",
           "pic": false,
-          "pct": 39.4,
-          "chg": 3.2,
-          "kalshi": 38,
-          "poly": 39.4,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+205",
-            "oddsNum": 205,
-            "imp": 32.79,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+180",
-            "oddsNum": 180,
-            "imp": 35.71,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+205",
-              "oddsNum": 205,
-              "imp": 32.79,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+180",
-              "oddsNum": 180,
-              "imp": 35.71,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "theScore",
-              "odds": "+175",
-              "oddsNum": 175,
-              "imp": 36.36,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetOnline",
-              "odds": "+170",
-              "oddsNum": 170,
-              "imp": 37.04,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+165",
-              "oddsNum": 165,
-              "imp": 37.74,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/the-odyssey.jpg"
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 28,
+          "chg": 0.5,
+          "kalshi": 28.5,
+          "poly": 27.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 2,
-          "slug": "wild-horse-nine",
-          "name": "Wild Horse Nine",
-          "sub": "Martin McDonagh · Searchlight",
+          "id": 86,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
           "pic": false,
-          "pct": 22.8,
-          "chg": 1.7,
-          "kalshi": 22,
-          "poly": 22.8,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+360",
-            "oddsNum": 360,
-            "imp": 21.74,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+340",
-            "oddsNum": 340,
-            "imp": 22.73,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+360",
-              "oddsNum": 360,
-              "imp": 21.74,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+340",
-              "oddsNum": 340,
-              "imp": 22.73,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "theScore",
-              "odds": "+330",
-              "oddsNum": 330,
-              "imp": 23.26,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+325",
-              "oddsNum": 325,
-              "imp": 23.53,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/wild-horse-nine.jpg"
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 5.5,
+          "chg": 0,
+          "kalshi": 5,
+          "poly": 6,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 3,
-          "slug": "dune-part-three",
-          "name": "Dune: Part Three",
-          "sub": "Denis Villeneuve · Warner Bros.",
-          "pic": false,
-          "pct": 16.5,
-          "chg": -2.4,
-          "kalshi": 17,
-          "poly": 16.5,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+450",
-            "oddsNum": 450,
-            "imp": 18.18,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+425",
-            "oddsNum": 425,
-            "imp": 19.05,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+450",
-              "oddsNum": 450,
-              "imp": 18.18,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+425",
-              "oddsNum": 425,
-              "imp": 19.05,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetOnline",
-              "odds": "+400",
-              "oddsNum": 400,
-              "imp": 20,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/dune-part-three.jpg"
-        },
-        {
-          "id": 4,
-          "slug": "disclosure-day",
-          "name": "Disclosure Day",
-          "sub": "Steven Spielberg · Universal",
-          "pic": false,
-          "pct": 10.2,
-          "chg": -0.4,
-          "kalshi": 10,
-          "poly": 10.2,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+850",
-            "oddsNum": 850,
-            "imp": 10.53,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+800",
-            "oddsNum": 800,
-            "imp": 11.11,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+850",
-              "oddsNum": 850,
-              "imp": 10.53,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+800",
-              "oddsNum": 800,
-              "imp": 11.11,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+750",
-              "oddsNum": 750,
-              "imp": 11.76,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/disclosure-day.jpg"
-        },
-        {
-          "id": 5,
-          "slug": "digger",
-          "name": "Digger",
-          "sub": "Alejandro G. Iñárritu · Warner Bros.",
-          "pic": false,
-          "pct": 6.8,
-          "chg": -1.6,
-          "kalshi": 7,
-          "poly": 6.8,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+1200",
-            "oddsNum": 1200,
-            "imp": 7.69,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+1100",
-            "oddsNum": 1100,
-            "imp": 8.33,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+1200",
-              "oddsNum": 1200,
-              "imp": 7.69,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+1100",
-              "oddsNum": 1100,
-              "imp": 8.33,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/digger.jpg"
-        },
-        {
-          "id": 6,
+          "id": 87,
           "slug": "project-hail-mary",
           "name": "Project Hail Mary",
-          "sub": "Phil Lord & Christopher Miller · Amazon MGM",
+          "sub": "",
           "pic": false,
-          "pct": 4.3,
-          "chg": 0.3,
-          "kalshi": 4,
-          "poly": 4.3,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+2000",
-            "oddsNum": 2000,
-            "imp": 4.76,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+1800",
-            "oddsNum": 1800,
-            "imp": 5.26,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+2000",
-              "oddsNum": 2000,
-              "imp": 4.76,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+1800",
-              "oddsNum": 1800,
-              "imp": 5.26,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/project-hail-mary.jpg"
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 1.73,
+          "chg": 0,
+          "kalshi": 2.5,
+          "poly": 0.95,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 88,
+          "slug": "the-invite",
+          "name": "The Invite",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-invite.jpg",
+          "pct": 1.7,
+          "chg": 0.6,
+          "kalshi": 1.5,
+          "poly": 1.9,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 85,
+          "slug": "wild-horse-nine",
+          "name": "Wild Horse Nine",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "pct": 1.7,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": 1.9,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 84,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 1.68,
+          "chg": -0.4,
+          "kalshi": 0.5,
+          "poly": 2.85,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 90,
+          "slug": "possible-love",
+          "name": "Possible Love",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/possible-love.jpg",
+          "pct": 0.55,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": 0.6,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 91,
+          "slug": "elsinore",
+          "name": "Elsinore",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/elsinore.jpg",
+          "pct": 0.5,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": 0.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 89,
+          "slug": "i-play-rocky",
+          "name": "I Play Rocky",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/i-play-rocky.jpg",
+          "pct": 0.45,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": 0.4,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -395,235 +244,94 @@
       "sub": "behind the camera · auteur race",
       "contenders": [
         {
-          "id": 7,
+          "id": 93,
           "slug": "christopher-nolan",
           "name": "Christopher Nolan",
-          "sub": "The Odyssey",
+          "sub": "",
           "pic": true,
-          "pct": 46.2,
-          "chg": 2.4,
-          "kalshi": 45,
-          "poly": 46.2,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+145",
-            "oddsNum": 145,
-            "imp": 40.82,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+130",
-            "oddsNum": 130,
-            "imp": 43.48,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+145",
-              "oddsNum": 145,
-              "imp": 40.82,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+130",
-              "oddsNum": 130,
-              "imp": 43.48,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "theScore",
-              "odds": "+125",
-              "oddsNum": 125,
-              "imp": 44.44,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+120",
-              "oddsNum": 120,
-              "imp": 45.45,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/christopher-nolan.jpg"
+          "img": "/images/people/christopher-nolan.jpg",
+          "pct": 69.25,
+          "chg": 0,
+          "kalshi": 66.5,
+          "poly": 72,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 8,
-          "slug": "martin-mcdonagh",
-          "name": "Martin McDonagh",
-          "sub": "Wild Horse Nine",
+          "id": 98,
+          "slug": "nathan-fielder-lance-oppenheim",
+          "name": "Nathan Fielder & Lance Oppenheim",
+          "sub": "",
           "pic": true,
-          "pct": 21.5,
-          "chg": 1.2,
-          "kalshi": 21,
-          "poly": 21.5,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+380",
-            "oddsNum": 380,
-            "imp": 20.83,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+350",
-            "oddsNum": 350,
-            "imp": 22.22,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+380",
-              "oddsNum": 380,
-              "imp": 20.83,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+350",
-              "oddsNum": 350,
-              "imp": 22.22,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetOnline",
-              "odds": "+330",
-              "oddsNum": 330,
-              "imp": 23.26,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/martin-mcdonagh.jpg"
+          "img": "/images/people/nathan-fielder-lance-oppenheim.jpg",
+          "pct": 12.33,
+          "chg": 0,
+          "kalshi": 15,
+          "poly": 9.65,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 9,
+          "id": 94,
+          "slug": "javier-calvo-javier-ambrossi",
+          "name": "Javier Calvo & Javier Ambrossi",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
+          "pct": 11.08,
+          "chg": 1.5,
+          "kalshi": 2.5,
+          "poly": 19.65,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 97,
           "slug": "denis-villeneuve",
           "name": "Denis Villeneuve",
-          "sub": "Dune: Part Three",
+          "sub": "",
           "pic": true,
-          "pct": 16,
-          "chg": -1.4,
-          "kalshi": 16,
-          "poly": 16,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+490",
-            "oddsNum": 490,
-            "imp": 16.95,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+460",
-            "oddsNum": 460,
-            "imp": 17.86,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+490",
-              "oddsNum": 490,
-              "imp": 16.95,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+460",
-              "oddsNum": 460,
-              "imp": 17.86,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/denis-villeneuve.jpg"
+          "img": "/images/people/denis-villeneuve.jpg",
+          "pct": 9.95,
+          "chg": 0.6,
+          "kalshi": 2.5,
+          "poly": 17.4,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 10,
-          "slug": "steven-spielberg",
-          "name": "Steven Spielberg",
-          "sub": "Disclosure Day",
+          "id": 95,
+          "slug": "martin-mcdonagh",
+          "name": "Martin McDonagh",
+          "sub": "",
           "pic": true,
-          "pct": 9.4,
+          "img": "/images/people/martin-mcdonagh.jpg",
+          "pct": 9.38,
+          "chg": -0.1,
+          "kalshi": 3,
+          "poly": 15.75,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 96,
+          "slug": "olivia-wilde",
+          "name": "Olivia Wilde",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/olivia-wilde.jpg",
+          "pct": 8.68,
           "chg": -0.5,
-          "kalshi": 9,
-          "poly": 9.4,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+900",
-            "oddsNum": 900,
-            "imp": 10,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+850",
-            "oddsNum": 850,
-            "imp": 10.53,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+900",
-              "oddsNum": 900,
-              "imp": 10,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+850",
-              "oddsNum": 850,
-              "imp": 10.53,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/steven-spielberg.jpg"
-        },
-        {
-          "id": 11,
-          "slug": "alejandro-g-inarritu",
-          "name": "Alejandro G. Iñárritu",
-          "sub": "Digger",
-          "pic": true,
-          "pct": 6.9,
-          "chg": -1.7,
-          "kalshi": 7,
-          "poly": 6.9,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+1200",
-            "oddsNum": 1200,
-            "imp": 7.69,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+1100",
-            "oddsNum": 1100,
-            "imp": 8.33,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+1200",
-              "oddsNum": 1200,
-              "imp": 7.69,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+1100",
-              "oddsNum": 1100,
-              "imp": 8.33,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/alejandro-g-inarritu.jpg"
+          "kalshi": 2.5,
+          "poly": 14.85,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -634,228 +342,94 @@
       "sub": "leading actor · critics darling",
       "contenders": [
         {
-          "id": 12,
+          "id": 99,
+          "slug": "john-malkovich",
+          "name": "John Malkovich",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/john-malkovich.jpg",
+          "pct": 60,
+          "chg": -6,
+          "kalshi": 58.5,
+          "poly": 61.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 100,
+          "slug": "andrew-scott",
+          "name": "Andrew Scott",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/andrew-scott.jpg",
+          "pct": 27,
+          "chg": 9.5,
+          "kalshi": 20.5,
+          "poly": 33.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 104,
+          "slug": "anthony-ippolito",
+          "name": "Anthony Ippolito",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/anthony-ippolito.jpg",
+          "pct": 11.4,
+          "chg": 6.4,
+          "kalshi": 10.5,
+          "poly": 12.3,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 102,
+          "slug": "john-turturro",
+          "name": "John Turturro",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/john-turturro.jpg",
+          "pct": 4.03,
+          "chg": -0.2,
+          "kalshi": 3.5,
+          "poly": 4.55,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 101,
           "slug": "matt-damon",
           "name": "Matt Damon",
-          "sub": "The Odyssey",
+          "sub": "",
           "pic": true,
-          "pct": 35.8,
-          "chg": 2.8,
-          "kalshi": 35,
-          "poly": 35.8,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+225",
-            "oddsNum": 225,
-            "imp": 30.77,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+200",
-            "oddsNum": 200,
-            "imp": 33.33,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+225",
-              "oddsNum": 225,
-              "imp": 30.77,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+200",
-              "oddsNum": 200,
-              "imp": 33.33,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+190",
-              "oddsNum": 190,
-              "imp": 34.48,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/matt-damon.jpg"
+          "img": "/images/people/matt-damon.jpg",
+          "pct": 3.33,
+          "chg": 0,
+          "kalshi": 3.5,
+          "poly": 3.15,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 13,
-          "slug": "colin-farrell",
-          "name": "Colin Farrell",
-          "sub": "Wild Horse Nine",
-          "pic": true,
-          "pct": 24.4,
-          "chg": 1.5,
-          "kalshi": 24,
-          "poly": 24.4,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+320",
-            "oddsNum": 320,
-            "imp": 23.81,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+300",
-            "oddsNum": 300,
-            "imp": 25,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+320",
-              "oddsNum": 320,
-              "imp": 23.81,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+300",
-              "oddsNum": 300,
-              "imp": 25,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "theScore",
-              "odds": "+290",
-              "oddsNum": 290,
-              "imp": 25.64,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/colin-farrell.jpg"
-        },
-        {
-          "id": 14,
+          "id": 103,
           "slug": "ryan-gosling",
           "name": "Ryan Gosling",
-          "sub": "Project Hail Mary",
+          "sub": "",
           "pic": true,
-          "pct": 17.6,
-          "chg": -0.6,
-          "kalshi": 17,
-          "poly": 17.6,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+450",
-            "oddsNum": 450,
-            "imp": 18.18,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+430",
-            "oddsNum": 430,
-            "imp": 18.87,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+450",
-              "oddsNum": 450,
-              "imp": 18.18,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+430",
-              "oddsNum": 430,
-              "imp": 18.87,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/ryan-gosling.jpg"
-        },
-        {
-          "id": 15,
-          "slug": "timothee-chalamet",
-          "name": "Timothée Chalamet",
-          "sub": "Dune: Part Three",
-          "pic": true,
-          "pct": 12.9,
-          "chg": -1.9,
-          "kalshi": 13,
-          "poly": 12.9,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+550",
-            "oddsNum": 550,
-            "imp": 15.38,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+525",
-            "oddsNum": 525,
-            "imp": 16,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+550",
-              "oddsNum": 550,
-              "imp": 15.38,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+525",
-              "oddsNum": 525,
-              "imp": 16,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/timothee-chalamet.jpg"
-        },
-        {
-          "id": 16,
-          "slug": "tom-cruise",
-          "name": "Tom Cruise",
-          "sub": "Digger",
-          "pic": true,
-          "pct": 9.3,
-          "chg": -1.8,
-          "kalshi": 9,
-          "poly": 9.3,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+850",
-            "oddsNum": 850,
-            "imp": 10.53,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+800",
-            "oddsNum": 800,
-            "imp": 11.11,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+850",
-              "oddsNum": 850,
-              "imp": 10.53,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+800",
-              "oddsNum": 800,
-              "imp": 11.11,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/tom-cruise.jpg"
+          "img": "/images/people/ryan-gosling.jpg",
+          "pct": 0.78,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": 1.05,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -866,228 +440,94 @@
       "sub": "leading actress · photo finish",
       "contenders": [
         {
-          "id": 17,
-          "slug": "zendaya",
-          "name": "Zendaya",
-          "sub": "The Drama",
+          "id": 105,
+          "slug": "julianne-moore",
+          "name": "Julianne Moore",
+          "sub": "",
           "pic": true,
-          "pct": 33.6,
-          "chg": 2.2,
-          "kalshi": 33,
-          "poly": 33.6,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+240",
-            "oddsNum": 240,
-            "imp": 29.41,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+215",
-            "oddsNum": 215,
-            "imp": 31.75,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+240",
-              "oddsNum": 240,
-              "imp": 29.41,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+215",
-              "oddsNum": 215,
-              "imp": 31.75,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+200",
-              "oddsNum": 200,
-              "imp": 33.33,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/zendaya.jpg"
+          "img": "/images/people/julianne-moore.jpg",
+          "pct": 68,
+          "chg": 1,
+          "kalshi": 68.5,
+          "poly": 67.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 18,
-          "slug": "renate-reinsve",
-          "name": "Renate Reinsve",
-          "sub": "Fjord",
+          "id": 110,
+          "slug": "jeon-do-yeon",
+          "name": "Jeon Do-yeon",
+          "sub": "",
           "pic": true,
-          "pct": 27.9,
-          "chg": 1.1,
-          "kalshi": 27,
-          "poly": 27.9,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+275",
-            "oddsNum": 275,
-            "imp": 26.67,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+260",
-            "oddsNum": 260,
-            "imp": 27.78,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+275",
-              "oddsNum": 275,
-              "imp": 26.67,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+260",
-              "oddsNum": 260,
-              "imp": 27.78,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetOnline",
-              "odds": "+250",
-              "oddsNum": 250,
-              "imp": 28.57,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/renate-reinsve.jpg"
+          "img": "/images/people/jeon-do-yeon.jpg",
+          "pct": 15.88,
+          "chg": 11.8,
+          "kalshi": 14,
+          "poly": 17.75,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 19,
-          "slug": "emily-blunt",
-          "name": "Emily Blunt",
-          "sub": "Disclosure Day",
+          "id": 107,
+          "slug": "inde-navarrette",
+          "name": "Inde Navarrette",
+          "sub": "",
           "pic": true,
-          "pct": 19.2,
-          "chg": -1.3,
-          "kalshi": 19,
-          "poly": 19.2,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+410",
-            "oddsNum": 410,
-            "imp": 19.61,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+390",
-            "oddsNum": 390,
-            "imp": 20.41,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+410",
-              "oddsNum": 410,
-              "imp": 19.61,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+390",
-              "oddsNum": 390,
-              "imp": 20.41,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/emily-blunt.jpg"
+          "img": "/images/people/inde-navarrette.jpg",
+          "pct": 7.88,
+          "chg": -1.8,
+          "kalshi": 7,
+          "poly": 8.75,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 20,
+          "id": 106,
           "slug": "sandra-huller",
           "name": "Sandra Hüller",
-          "sub": "Digger",
+          "sub": "",
           "pic": true,
-          "pct": 11.4,
-          "chg": -0.5,
-          "kalshi": 11,
-          "poly": 11.4,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+750",
-            "oddsNum": 750,
-            "imp": 11.76,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+700",
-            "oddsNum": 700,
-            "imp": 12.5,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+750",
-              "oddsNum": 750,
-              "imp": 11.76,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+700",
-              "oddsNum": 700,
-              "imp": 12.5,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/sandra-huller.jpg"
+          "img": "/images/people/sandra-huller.jpg",
+          "pct": 5.3,
+          "chg": -9,
+          "kalshi": 2.5,
+          "poly": 8.1,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 21,
-          "slug": "scarlett-johansson",
-          "name": "Scarlett Johansson",
-          "sub": "Project Hail Mary",
+          "id": 108,
+          "slug": "olivia-wilde",
+          "name": "Olivia Wilde",
+          "sub": "",
           "pic": true,
-          "pct": 7.9,
-          "chg": 0.3,
-          "kalshi": 8,
-          "poly": 7.9,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+1100",
-            "oddsNum": 1100,
-            "imp": 8.33,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+1000",
-            "oddsNum": 1000,
-            "imp": 9.09,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+1100",
-              "oddsNum": 1100,
-              "imp": 8.33,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+1000",
-              "oddsNum": 1000,
-              "imp": 9.09,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/scarlett-johansson.jpg"
+          "img": "/images/people/olivia-wilde.jpg",
+          "pct": 3.38,
+          "chg": -5.3,
+          "kalshi": 3,
+          "poly": 3.75,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 109,
+          "slug": "emily-blunt",
+          "name": "Emily Blunt",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/emily-blunt.jpg",
+          "pct": 2.1,
+          "chg": 0.1,
+          "kalshi": 3.5,
+          "poly": 0.7,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -1098,208 +538,94 @@
       "sub": "scene stealers · supporting actor",
       "contenders": [
         {
-          "id": 22,
+          "id": 115,
+          "slug": "andrew-garfield",
+          "name": "Andrew Garfield",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/andrew-garfield.jpg",
+          "pct": 42.25,
+          "chg": 12.5,
+          "kalshi": 41,
+          "poly": 43.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 111,
+          "slug": "paul-giamatti",
+          "name": "Paul Giamatti",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/paul-giamatti.jpg",
+          "pct": 20.75,
+          "chg": -4,
+          "kalshi": 20.5,
+          "poly": 21,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 112,
           "slug": "sam-rockwell",
           "name": "Sam Rockwell",
-          "sub": "Wild Horse Nine",
+          "sub": "",
           "pic": true,
-          "pct": 41.5,
-          "chg": 2.6,
-          "kalshi": 40,
-          "poly": 41.5,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+185",
-            "oddsNum": 185,
-            "imp": 35.09,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+160",
-            "oddsNum": 160,
-            "imp": 38.46,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+185",
-              "oddsNum": 185,
-              "imp": 35.09,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+160",
-              "oddsNum": 160,
-              "imp": 38.46,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "theScore",
-              "odds": "+150",
-              "oddsNum": 150,
-              "imp": 40,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/sam-rockwell.jpg"
+          "img": "/images/people/sam-rockwell.jpg",
+          "pct": 15.53,
+          "chg": -4.3,
+          "kalshi": 17,
+          "poly": 14.05,
+          "best": null,
+          "second": null,
+          "allBooks": []
         },
         {
-          "id": 23,
+          "id": 113,
+          "slug": "john-leguizamo",
+          "name": "John Leguizamo",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/john-leguizamo.jpg",
+          "pct": 12.68,
+          "chg": -1.6,
+          "kalshi": 12.5,
+          "poly": 12.85,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 114,
           "slug": "robert-pattinson",
           "name": "Robert Pattinson",
-          "sub": "The Odyssey",
+          "sub": "",
           "pic": true,
-          "pct": 26.2,
-          "chg": 0.8,
-          "kalshi": 26,
-          "poly": 26.2,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+290",
-            "oddsNum": 290,
-            "imp": 25.64,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+275",
-            "oddsNum": 275,
-            "imp": 26.67,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+290",
-              "oddsNum": 290,
-              "imp": 25.64,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+275",
-              "oddsNum": 275,
-              "imp": 26.67,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/robert-pattinson.jpg"
-        },
-        {
-          "id": 24,
-          "slug": "jeremy-strong",
-          "name": "Jeremy Strong",
-          "sub": "The Social Reckoning",
-          "pic": true,
-          "pct": 16.8,
-          "chg": -1.2,
-          "kalshi": 17,
-          "poly": 16.8,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+470",
-            "oddsNum": 470,
-            "imp": 17.54,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+440",
-            "oddsNum": 440,
-            "imp": 18.52,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+470",
-              "oddsNum": 470,
-              "imp": 17.54,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+440",
-              "oddsNum": 440,
-              "imp": 18.52,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/jeremy-strong.jpg"
-        },
-        {
-          "id": 25,
-          "slug": "jesse-plemons",
-          "name": "Jesse Plemons",
-          "sub": "Digger",
-          "pic": true,
-          "pct": 9.5,
-          "chg": -0.3,
-          "kalshi": 9,
-          "poly": 9.5,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+900",
-            "oddsNum": 900,
-            "imp": 10,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+850",
-            "oddsNum": 850,
-            "imp": 10.53,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+900",
-              "oddsNum": 900,
-              "imp": 10,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+850",
-              "oddsNum": 850,
-              "imp": 10.53,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/jesse-plemons.jpg"
-        },
-        {
-          "id": 26,
-          "slug": "colman-domingo",
-          "name": "Colman Domingo",
-          "sub": "Disclosure Day",
-          "pic": true,
-          "pct": 6,
-          "chg": 0.1,
-          "kalshi": 6,
-          "poly": 6,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+1400",
-            "oddsNum": 1400,
-            "imp": 6.67,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
+          "img": "/images/people/robert-pattinson.jpg",
+          "pct": 6.68,
+          "chg": 0.4,
+          "kalshi": 6.5,
+          "poly": 6.85,
+          "best": null,
           "second": null,
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+1400",
-              "oddsNum": 1400,
-              "imp": 6.67,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/colman-domingo.jpg"
+          "allBooks": []
+        },
+        {
+          "id": 116,
+          "slug": "guitarricadelafuente",
+          "name": "Guitarricadelafuente",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/guitarricadelafuente.jpg",
+          "pct": 5,
+          "chg": -2,
+          "kalshi": 5,
+          "poly": 5,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -1310,208 +636,94 @@
       "sub": "scene stealers · supporting actress",
       "contenders": [
         {
-          "id": 27,
+          "id": 121,
+          "slug": "amanda-seyfried",
+          "name": "Amanda Seyfried",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/amanda-seyfried.jpg",
+          "pct": 52.25,
+          "chg": 7,
+          "kalshi": 53,
+          "poly": 51.5,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 118,
           "slug": "anne-hathaway",
           "name": "Anne Hathaway",
-          "sub": "The Odyssey",
+          "sub": "",
           "pic": true,
-          "pct": 37.4,
-          "chg": 1.9,
-          "kalshi": 37,
-          "poly": 37.4,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+205",
-            "oddsNum": 205,
-            "imp": 32.79,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+185",
-            "oddsNum": 185,
-            "imp": 35.09,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+205",
-              "oddsNum": 205,
-              "imp": 32.79,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+185",
-              "oddsNum": 185,
-              "imp": 35.09,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "BetMGM",
-              "odds": "+175",
-              "oddsNum": 175,
-              "imp": 36.36,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/anne-hathaway.jpg"
-        },
-        {
-          "id": 28,
-          "slug": "parker-posey",
-          "name": "Parker Posey",
-          "sub": "Wild Horse Nine",
-          "pic": true,
-          "pct": 25.1,
-          "chg": 1.5,
-          "kalshi": 24,
-          "poly": 25.1,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+310",
-            "oddsNum": 310,
-            "imp": 24.39,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+290",
-            "oddsNum": 290,
-            "imp": 25.64,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+310",
-              "oddsNum": 310,
-              "imp": 24.39,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+290",
-              "oddsNum": 290,
-              "imp": 25.64,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/parker-posey.jpg"
-        },
-        {
-          "id": 29,
-          "slug": "lupita-nyongo",
-          "name": "Lupita Nyong'o",
-          "sub": "The Odyssey",
-          "pic": true,
-          "pct": 18.3,
-          "chg": -0.8,
-          "kalshi": 18,
-          "poly": 18.3,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+440",
-            "oddsNum": 440,
-            "imp": 18.52,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+420",
-            "oddsNum": 420,
-            "imp": 19.23,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+440",
-              "oddsNum": 440,
-              "imp": 18.52,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+420",
-              "oddsNum": 420,
-              "imp": 19.23,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/lupita-nyongo.jpg"
-        },
-        {
-          "id": 30,
-          "slug": "danielle-deadwyler",
-          "name": "Danielle Deadwyler",
-          "sub": "Cry to Heaven",
-          "pic": true,
-          "pct": 11.2,
-          "chg": -0.3,
-          "kalshi": 11,
-          "poly": 11.2,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+750",
-            "oddsNum": 750,
-            "imp": 11.76,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+700",
-            "oddsNum": 700,
-            "imp": 12.5,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+750",
-              "oddsNum": 750,
-              "imp": 11.76,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+700",
-              "oddsNum": 700,
-              "imp": 12.5,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/danielle-deadwyler.jpg"
-        },
-        {
-          "id": 31,
-          "slug": "isabella-rossellini",
-          "name": "Isabella Rossellini",
-          "sub": "Fjord",
-          "pic": true,
-          "pct": 8,
-          "chg": -0.2,
-          "kalshi": null,
-          "poly": 8,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+1000",
-            "oddsNum": 1000,
-            "imp": 9.09,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
+          "img": "/images/people/anne-hathaway.jpg",
+          "pct": 23.25,
+          "chg": -6.5,
+          "kalshi": 23,
+          "poly": 23.5,
+          "best": null,
           "second": null,
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+1000",
-              "oddsNum": 1000,
-              "imp": 9.09,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/people/isabella-rossellini.jpg"
+          "allBooks": []
+        },
+        {
+          "id": 119,
+          "slug": "penelope-cruz",
+          "name": "Penélope Cruz",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/penelope-cruz.jpg",
+          "pct": 14.95,
+          "chg": 0.1,
+          "kalshi": 14.5,
+          "poly": 15.4,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 120,
+          "slug": "sophie-okonedo",
+          "name": "Sophie Okonedo",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/sophie-okonedo.jpg",
+          "pct": 5.4,
+          "chg": -1.8,
+          "kalshi": 4.5,
+          "poly": 6.3,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 122,
+          "slug": "tao-okamoto",
+          "name": "Tao Okamoto",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/tao-okamoto.jpg",
+          "pct": 4.5,
+          "chg": -0.2,
+          "kalshi": 2,
+          "poly": 7,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 117,
+          "slug": "samantha-morton",
+          "name": "Samantha Morton",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/samantha-morton.jpg",
+          "pct": 2.38,
+          "chg": -3.2,
+          "kalshi": 1.5,
+          "poly": 3.25,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -1522,161 +734,94 @@
       "sub": "written straight from scratch",
       "contenders": [
         {
-          "id": 32,
+          "id": 123,
           "slug": "wild-horse-nine",
           "name": "Wild Horse Nine",
-          "sub": "Martin McDonagh",
+          "sub": "",
           "pic": false,
-          "pct": 44.6,
-          "chg": 1.8,
-          "kalshi": null,
-          "poly": 44.6,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+140",
-            "oddsNum": 140,
-            "imp": 41.67,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+125",
-            "oddsNum": 125,
-            "imp": 44.44,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+140",
-              "oddsNum": 140,
-              "imp": 41.67,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+125",
-              "oddsNum": 125,
-              "imp": 44.44,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/wild-horse-nine.jpg"
-        },
-        {
-          "id": 33,
-          "slug": "the-drama",
-          "name": "The Drama",
-          "sub": "Kristoffer Borgli",
-          "pic": false,
-          "pct": 22.4,
-          "chg": 0.9,
-          "kalshi": null,
-          "poly": 22.4,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+350",
-            "oddsNum": 350,
-            "imp": 22.22,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+330",
-            "oddsNum": 330,
-            "imp": 23.26,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+350",
-              "oddsNum": 350,
-              "imp": 22.22,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+330",
-              "oddsNum": 330,
-              "imp": 23.26,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/the-drama.jpg"
-        },
-        {
-          "id": 34,
-          "slug": "disclosure-day",
-          "name": "Disclosure Day",
-          "sub": "David Koepp & Steven Spielberg",
-          "pic": false,
-          "pct": 16.5,
-          "chg": -0.7,
-          "kalshi": null,
-          "poly": 16.5,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+480",
-            "oddsNum": 480,
-            "imp": 17.24,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": null,
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+480",
-              "oddsNum": 480,
-              "imp": 17.24,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/disclosure-day.jpg"
-        },
-        {
-          "id": 35,
-          "slug": "fjord",
-          "name": "Fjord",
-          "sub": "Cristian Mungiu",
-          "pic": false,
-          "pct": 10.8,
-          "chg": -0.1,
-          "kalshi": null,
-          "poly": 10.8,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+800",
-            "oddsNum": 800,
-            "imp": 11.11,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": null,
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+800",
-              "oddsNum": 800,
-              "imp": 11.11,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/fjord.jpg"
-        },
-        {
-          "id": 36,
-          "slug": "digger",
-          "name": "Digger",
-          "sub": "Alejandro G. Iñárritu & Sabina Berman",
-          "pic": false,
-          "pct": 5.7,
-          "chg": -0.7,
-          "kalshi": null,
-          "poly": 5.7,
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "pct": 66.5,
+          "chg": 2,
+          "kalshi": 66.5,
+          "poly": null,
           "best": null,
           "second": null,
-          "allBooks": [],
-          "img": "/images/movies/digger.jpg"
+          "allBooks": []
+        },
+        {
+          "id": 124,
+          "slug": "obsession",
+          "name": "Obsession",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/obsession.jpg",
+          "pct": 7.5,
+          "chg": -0.5,
+          "kalshi": 7.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 127,
+          "slug": "club-kid",
+          "name": "Club Kid",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/club-kid.jpg",
+          "pct": 5.5,
+          "chg": 0,
+          "kalshi": 5.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 125,
+          "slug": "i-play-rocky",
+          "name": "I Play Rocky",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/i-play-rocky.jpg",
+          "pct": 4.5,
+          "chg": -2.5,
+          "kalshi": 4.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 126,
+          "slug": "the-debut",
+          "name": "The Debut",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-debut.jpg",
+          "pct": 4,
+          "chg": 0,
+          "kalshi": 4,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 128,
+          "slug": "artificial",
+          "name": "Artificial",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/artificial.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -1687,243 +832,1077 @@
       "sub": "page to screen · book & sequel scripts",
       "contenders": [
         {
-          "id": 37,
-          "slug": "the-odyssey",
-          "name": "The Odyssey",
-          "sub": "Christopher Nolan · after Homer",
+          "id": 132,
+          "slug": "the-invite",
+          "name": "The Invite",
+          "sub": "",
           "pic": false,
-          "pct": 36.5,
-          "chg": 1.3,
-          "kalshi": null,
-          "poly": 36.5,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+195",
-            "oddsNum": 195,
-            "imp": 33.9,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "FanDuel",
-            "odds": "+180",
-            "oddsNum": 180,
-            "imp": 35.71,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+195",
-              "oddsNum": 195,
-              "imp": 33.9,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "FanDuel",
-              "odds": "+180",
-              "oddsNum": 180,
-              "imp": 35.71,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/the-odyssey.jpg"
-        },
-        {
-          "id": 38,
-          "slug": "the-social-reckoning",
-          "name": "The Social Reckoning",
-          "sub": "Aaron Sorkin",
-          "pic": false,
-          "pct": 28.1,
-          "chg": -1.4,
-          "kalshi": null,
-          "poly": 28.1,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+260",
-            "oddsNum": 260,
-            "imp": 27.78,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": {
-            "book": "DraftKings",
-            "odds": "+245",
-            "oddsNum": 245,
-            "imp": 28.99,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+260",
-              "oddsNum": 260,
-              "imp": 27.78,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            },
-            {
-              "book": "DraftKings",
-              "odds": "+245",
-              "oddsNum": 245,
-              "imp": 28.99,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/the-social-reckoning.jpg"
-        },
-        {
-          "id": 39,
-          "slug": "project-hail-mary",
-          "name": "Project Hail Mary",
-          "sub": "Drew Goddard · after Andy Weir",
-          "pic": false,
-          "pct": 19.4,
-          "chg": 0.6,
-          "kalshi": null,
-          "poly": 19.4,
-          "best": {
-            "book": "FanDuel",
-            "odds": "+420",
-            "oddsNum": 420,
-            "imp": 19.23,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": null,
-          "allBooks": [
-            {
-              "book": "FanDuel",
-              "odds": "+420",
-              "oddsNum": 420,
-              "imp": 19.23,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/project-hail-mary.jpg"
-        },
-        {
-          "id": 40,
-          "slug": "dune-part-three",
-          "name": "Dune: Part Three",
-          "sub": "Denis Villeneuve & Jon Spaihts",
-          "pic": false,
-          "pct": 10.6,
-          "chg": -0.6,
-          "kalshi": null,
-          "poly": 10.6,
-          "best": {
-            "book": "DraftKings",
-            "odds": "+800",
-            "oddsNum": 800,
-            "imp": 11.11,
-            "capturedAt": "2026-12-08T03:04:38.500Z"
-          },
-          "second": null,
-          "allBooks": [
-            {
-              "book": "DraftKings",
-              "odds": "+800",
-              "oddsNum": 800,
-              "imp": 11.11,
-              "capturedAt": "2026-12-08T03:04:38.500Z"
-            }
-          ],
-          "img": "/images/movies/dune-part-three.jpg"
-        },
-        {
-          "id": 41,
-          "slug": "the-adventures-of-cliff-booth",
-          "name": "The Adventures of Cliff Booth",
-          "sub": "Quentin Tarantino",
-          "pic": false,
-          "pct": 5.4,
-          "chg": 0.1,
-          "kalshi": null,
-          "poly": 5.4,
+          "img": "/images/movies/the-invite.jpg",
+          "pct": 50,
+          "chg": 0.5,
+          "kalshi": 50,
+          "poly": null,
           "best": null,
           "second": null,
-          "allBooks": [],
-          "img": "/images/movies/the-adventures-of-cliff-booth.jpg"
+          "allBooks": []
+        },
+        {
+          "id": 131,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 29.5,
+          "chg": 2.5,
+          "kalshi": 29.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 130,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 12,
+          "chg": 1,
+          "kalshi": 12,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 129,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 7.5,
+          "chg": 0.5,
+          "kalshi": 7.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 134,
+          "slug": "all-of-a-sudden",
+          "name": "All of a Sudden",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/all-of-a-sudden.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 133,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-comedy",
+      "name": "Best Comedy",
+      "shortName": "Best Comedy",
+      "sub": "comedy feature race",
+      "contenders": [
+        {
+          "id": 441,
+          "slug": "the-invite",
+          "name": "The Invite",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-invite.jpg",
+          "pct": 42,
+          "chg": 0,
+          "kalshi": 42,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 443,
+          "slug": "coyote-vs-acme",
+          "name": "Coyote vs. Acme",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/coyote-vs-acme.jpg",
+          "pct": 13.5,
+          "chg": 0,
+          "kalshi": 13.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 439,
+          "slug": "wild-horse-nine",
+          "name": "Wild Horse Nine",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "pct": 13.5,
+          "chg": 0,
+          "kalshi": 13.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 444,
+          "slug": "club-kid",
+          "name": "Club Kid",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/club-kid.jpg",
+          "pct": 9,
+          "chg": 0,
+          "kalshi": 9,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 442,
+          "slug": "the-debut",
+          "name": "The Debut",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-debut.jpg",
+          "pct": 5,
+          "chg": 0,
+          "kalshi": 5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 440,
+          "slug": "the-sheep-detectives",
+          "name": "The Sheep Detectives",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-sheep-detectives.jpg",
+          "pct": 2.5,
+          "chg": 0,
+          "kalshi": 2.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-animated-feature",
+      "name": "Best Animated Feature",
+      "shortName": "Animated",
+      "sub": "animated feature race",
+      "contenders": [
+        {
+          "id": 446,
+          "slug": "wildwood",
+          "name": "Wildwood",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wildwood.jpg",
+          "pct": 85.5,
+          "chg": 0,
+          "kalshi": 85.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 445,
+          "slug": "coyote-vs-acme",
+          "name": "Coyote vs. Acme",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/coyote-vs-acme.jpg",
+          "pct": 8,
+          "chg": 0,
+          "kalshi": 8,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 450,
+          "slug": "hoppers",
+          "name": "Hoppers",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/hoppers.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 449,
+          "slug": "ray-gunn",
+          "name": "Ray Gunn",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/ray-gunn.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 448,
+          "slug": "tangles",
+          "name": "Tangles",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/tangles.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 447,
+          "slug": "toy-story-5",
+          "name": "Toy Story 5",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/toy-story-5.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-foreign-language-film",
+      "name": "Best Foreign Language Film",
+      "shortName": "Foreign Film",
+      "sub": "foreign language film",
+      "contenders": [
+        {
+          "id": 453,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 67,
+          "chg": 0,
+          "kalshi": 67,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 451,
+          "slug": "possible-love",
+          "name": "Possible Love",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/possible-love.jpg",
+          "pct": 20,
+          "chg": 0,
+          "kalshi": 20,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 456,
+          "slug": "all-of-a-sudden",
+          "name": "All of a Sudden",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/all-of-a-sudden.jpg",
+          "pct": 3.5,
+          "chg": 0,
+          "kalshi": 3.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 454,
+          "slug": "fjord",
+          "name": "Fjord",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/fjord.jpg",
+          "pct": 2,
+          "chg": 0,
+          "kalshi": 2,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 455,
+          "slug": "fatherland",
+          "name": "Fatherland",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/fatherland.jpg",
+          "pct": 0.5,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 452,
+          "slug": "minotaur",
+          "name": "Minotaur",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/minotaur.jpg",
+          "pct": 0.5,
+          "chg": 0,
+          "kalshi": 0.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-cinematography",
+      "name": "Best Cinematography",
+      "shortName": "Cinematography",
+      "sub": "cinematography craft",
+      "contenders": [
+        {
+          "id": 459,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 56,
+          "chg": 0,
+          "kalshi": 56,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 461,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 22.5,
+          "chg": 0,
+          "kalshi": 22.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 460,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 6.5,
+          "chg": 0,
+          "kalshi": 6.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 458,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 2.5,
+          "chg": 0,
+          "kalshi": 2.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 457,
+          "slug": "wildwood",
+          "name": "Wildwood",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wildwood.jpg",
+          "pct": 2,
+          "chg": 0,
+          "kalshi": 2,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 462,
+          "slug": "digger",
+          "name": "Digger",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/digger.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-costume-design",
+      "name": "Best Costume Design",
+      "shortName": "Costume Design",
+      "sub": "costume design craft",
+      "contenders": [
+        {
+          "id": 465,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 66.5,
+          "chg": 0,
+          "kalshi": 66.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 467,
+          "slug": "i-love-boosters",
+          "name": "I Love Boosters",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/i-love-boosters.jpg",
+          "pct": 9.5,
+          "chg": 0,
+          "kalshi": 9.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 468,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 9,
+          "chg": 0,
+          "kalshi": 9,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 466,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 4,
+          "chg": 0,
+          "kalshi": 4,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 464,
+          "slug": "wuthering-heights",
+          "name": "Wuthering Heights",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wuthering-heights.jpg",
+          "pct": 3.5,
+          "chg": 0,
+          "kalshi": 3.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 463,
+          "slug": "wicker",
+          "name": "Wicker",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wicker.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-editing",
+      "name": "Best Editing",
+      "shortName": "Editing",
+      "sub": "film editing craft",
+      "contenders": [
+        {
+          "id": 470,
+          "slug": "you-can-see-everything",
+          "name": "You Can See Everything",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/you-can-see-everything.jpg",
+          "pct": 54.5,
+          "chg": 0,
+          "kalshi": 54.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 472,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 29,
+          "chg": 0,
+          "kalshi": 29,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 473,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 4.5,
+          "chg": 0,
+          "kalshi": 4.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 474,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 2.5,
+          "chg": 0,
+          "kalshi": 2.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 471,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 2.5,
+          "chg": 0,
+          "kalshi": 2.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 469,
+          "slug": "obsession",
+          "name": "Obsession",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/obsession.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-hair-and-makeup",
+      "name": "Best Hair and Makeup",
+      "shortName": "Hair & Makeup",
+      "sub": "hair and makeup craft",
+      "contenders": [
+        {
+          "id": 477,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 34,
+          "chg": 0,
+          "kalshi": 34,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 476,
+          "slug": "wicker",
+          "name": "Wicker",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wicker.jpg",
+          "pct": 19,
+          "chg": 0,
+          "kalshi": 19,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 480,
+          "slug": "digger",
+          "name": "Digger",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/digger.jpg",
+          "pct": 15,
+          "chg": 0,
+          "kalshi": 15,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 475,
+          "slug": "28-years-later-the-bone-temple",
+          "name": "28 Years Later: The Bone Temple",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/28-years-later-the-bone-temple.jpg",
+          "pct": 8.5,
+          "chg": 0,
+          "kalshi": 8.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 479,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 6,
+          "chg": 0,
+          "kalshi": 6,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 478,
+          "slug": "michael",
+          "name": "Michael",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/michael.jpg",
+          "pct": 1.5,
+          "chg": 0,
+          "kalshi": 1.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-production-design",
+      "name": "Best Production Design",
+      "shortName": "Prod. Design",
+      "sub": "production design craft",
+      "contenders": [
+        {
+          "id": 483,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 54,
+          "chg": 0,
+          "kalshi": 54,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 486,
+          "slug": "backrooms",
+          "name": "Backrooms",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/backrooms.jpg",
+          "pct": 9.5,
+          "chg": 0,
+          "kalshi": 9.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 484,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 7.5,
+          "chg": 0,
+          "kalshi": 7.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 482,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 6.5,
+          "chg": 0,
+          "kalshi": 6.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 481,
+          "slug": "wildwood",
+          "name": "Wildwood",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wildwood.jpg",
+          "pct": 4,
+          "chg": 0,
+          "kalshi": 4,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 485,
+          "slug": "digger",
+          "name": "Digger",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/digger.jpg",
+          "pct": 3.5,
+          "chg": 0,
+          "kalshi": 3.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-score",
+      "name": "Best Score",
+      "shortName": "Best Score",
+      "sub": "original score",
+      "contenders": [
+        {
+          "id": 490,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 41.5,
+          "chg": 0,
+          "kalshi": 41.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 492,
+          "slug": "behemoth",
+          "name": "Behemoth!",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/behemoth.jpg",
+          "pct": 20.5,
+          "chg": 0,
+          "kalshi": 20.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 489,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 10,
+          "chg": 0,
+          "kalshi": 10,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 487,
+          "slug": "you-can-see-everything",
+          "name": "You Can See Everything",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/you-can-see-everything.jpg",
+          "pct": 9.5,
+          "chg": 0,
+          "kalshi": 9.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 491,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 7,
+          "chg": 0,
+          "kalshi": 7,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 488,
+          "slug": "godzilla-minus-zero",
+          "name": "Godzilla Minus Zero",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/godzilla-minus-zero.jpg",
+          "pct": 5,
+          "chg": 0,
+          "kalshi": 5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        }
+      ]
+    },
+    {
+      "slug": "best-visual-effects",
+      "name": "Best Visual Effects",
+      "shortName": "Visual Effects",
+      "sub": "visual effects craft",
+      "contenders": [
+        {
+          "id": 498,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 54.5,
+          "chg": 0,
+          "kalshi": 54.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 495,
+          "slug": "project-hail-mary",
+          "name": "Project Hail Mary",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/project-hail-mary.jpg",
+          "pct": 13,
+          "chg": 0,
+          "kalshi": 13,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 496,
+          "slug": "the-odyssey",
+          "name": "The Odyssey",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/the-odyssey.jpg",
+          "pct": 8.5,
+          "chg": 0,
+          "kalshi": 8.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 497,
+          "slug": "godzilla-minus-zero",
+          "name": "Godzilla Minus Zero",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/godzilla-minus-zero.jpg",
+          "pct": 6,
+          "chg": 0,
+          "kalshi": 6,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 493,
+          "slug": "coyote-vs-acme",
+          "name": "Coyote vs. Acme",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/coyote-vs-acme.jpg",
+          "pct": 3.5,
+          "chg": 0,
+          "kalshi": 3.5,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 494,
+          "slug": "wildwood",
+          "name": "Wildwood",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wildwood.jpg",
+          "pct": 3,
+          "chg": 0,
+          "kalshi": 3,
+          "poly": null,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     }
   ],
-  "outliers": [
-    {
-      "contenderId": 1,
-      "name": "The Odyssey",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "book": "FanDuel",
-      "odds": "+205",
-      "poly": 39.4,
-      "off": 6.6,
-      "dir": "LONG",
-      "pic": false,
-      "img": "/images/movies/the-odyssey.jpg"
-    },
-    {
-      "contenderId": 22,
-      "name": "Sam Rockwell",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "book": "FanDuel",
-      "odds": "+185",
-      "poly": 41.5,
-      "off": 6.4,
-      "dir": "LONG",
-      "pic": true,
-      "img": "/images/people/sam-rockwell.jpg"
-    },
-    {
-      "contenderId": 7,
-      "name": "Christopher Nolan",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "book": "FanDuel",
-      "odds": "+145",
-      "poly": 46.2,
-      "off": 5.4,
-      "dir": "LONG",
-      "pic": true,
-      "img": "/images/people/christopher-nolan.jpg"
-    },
-    {
-      "contenderId": 12,
-      "name": "Matt Damon",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "book": "DraftKings",
-      "odds": "+225",
-      "poly": 35.8,
-      "off": 5,
-      "dir": "LONG",
-      "pic": true,
-      "img": "/images/people/matt-damon.jpg"
-    },
-    {
-      "contenderId": 27,
-      "name": "Anne Hathaway",
-      "cat": "Best Supp. Actress",
-      "catSlug": "best-supporting-actress",
-      "book": "DraftKings",
-      "odds": "+205",
-      "poly": 37.4,
-      "off": 4.6,
-      "dir": "LONG",
-      "pic": true,
-      "img": "/images/people/anne-hathaway.jpg"
-    },
-    {
-      "contenderId": 17,
-      "name": "Zendaya",
-      "cat": "Best Actress",
-      "catSlug": "best-actress",
-      "book": "FanDuel",
-      "odds": "+240",
-      "poly": 33.6,
-      "off": 4.2,
-      "dir": "LONG",
-      "pic": true,
-      "img": "/images/people/zendaya.jpg"
-    }
-  ]
+  "outliers": []
 }

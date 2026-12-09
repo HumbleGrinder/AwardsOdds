@@ -1,0 +1,96 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-animated-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "toy-story-5": {
+      "contenderId": 499,
+      "name": "Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          6.35
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          5.5
+        ]
+      ]
+    },
+    "wildwood": {
+      "contenderId": 500,
+      "name": "Wildwood",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          83
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          84
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          81
+        ]
+      ]
+    },
+    "tangles": {
+      "contenderId": 501,
+      "name": "Tangles",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          2.1
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          1
+        ]
+      ]
+    },
+    "coyote-vs-acme": {
+      "contenderId": 563,
+      "name": "Coyote vs. Acme",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          11
+        ],
+        [
+          "2026-12-09T03:25:35Z",
+          10.5
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-film-editing",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 629,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          88.85
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 630,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          92.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "wild-horse-nine": {
+      "contenderId": 631,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          49.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          49
+        ]
+      ],
+      "kalshi": []
+    },
+    "you-can-see-everything": {
+      "contenderId": 632,
+      "name": "You Can See Everything",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          76.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          78.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          78
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-invite": {
+      "contenderId": 633,
+      "name": "The Invite",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          24.45
+        ]
+      ],
+      "kalshi": []
+    },
+    "project-hail-mary": {
+      "contenderId": 634,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          55.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          56
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          56.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          56
+        ]
+      ],
+      "kalshi": []
+    },
+    "elsinore": {
+      "contenderId": 635,
+      "name": "Elsinore",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          18
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 636,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          35
+        ]
+      ],
+      "kalshi": []
+    },
+    "fjord": {
+      "contenderId": 637,
+      "name": "Fjord",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          14.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "digger": {
+      "contenderId": 638,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          13.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-debut": {
+      "contenderId": 639,
+      "name": "The Debut",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          30.2
+        ]
+      ],
+      "kalshi": []
+    },
+    "club-kid": {
+      "contenderId": 640,
+      "name": "Club Kid",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          14
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          13
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          12.5
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

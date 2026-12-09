@@ -1,0 +1,194 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-original-song",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "la-nieve-la-bola-negra": {
+      "contenderId": 665,
+      "name": "La Nieve - La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          89.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          88.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          89
+        ]
+      ],
+      "kalshi": []
+    },
+    "by-any-means-by-any-means": {
+      "contenderId": 666,
+      "name": "By Any Means - By Any Means",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          13.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "i-knew-it-i-knew-you-toy-story-5": {
+      "contenderId": 667,
+      "name": "I Knew It, I Knew You - Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          76.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out-the-debut": {
+      "contenderId": 668,
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - The Debut",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          92.05
+        ]
+      ],
+      "kalshi": []
+    },
+    "when-im-home-the-odyssey": {
+      "contenderId": 669,
+      "name": "When I'm Home - The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          57
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          59
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          57.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          58.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "how-to-write-a-song-about-you-power-ballad": {
+      "contenderId": 670,
+      "name": "How to Write a Song About You - Power Ballad",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          17
+        ]
+      ],
+      "kalshi": []
+    },
+    "let-me-sell-you-a-dream-musk": {
+      "contenderId": 671,
+      "name": "Let Me Sell You a Dream - Musk",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          10.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "runway-the-devil-wears-prada-2": {
+      "contenderId": 672,
+      "name": "Runway - The Devil Wears Prada 2",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          18.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "too-much-to-ask-ray-gunn": {
+      "contenderId": 673,
+      "name": "Too Much to Ask - Ray Gunn",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          10.7
+        ]
+      ],
+      "kalshi": []
+    },
+    "chains-of-love-wuthering-heights": {
+      "contenderId": 674,
+      "name": "Chains of Love - Wuthering Heights",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          5.9
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          5.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          5.9
+        ]
+      ],
+      "kalshi": []
+    },
+    "your-god-is-sleeping-behemoth": {
+      "contenderId": 675,
+      "name": "Your God is Sleeping - Behemoth!",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          27.75
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-better-part-of-bravery-wildwood": {
+      "contenderId": 676,
+      "name": "The Better Part of Bravery - Wildwood",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          32
+        ]
+      ],
+      "kalshi": []
+    },
+    "one-right-here-maserati-the-brothers": {
+      "contenderId": 677,
+      "name": "One Right Here - Maserati: The Brothers",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          58.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          63
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-saddest-song-artificial": {
+      "contenderId": 678,
+      "name": "The Saddest Song - Artificial",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          30.5
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

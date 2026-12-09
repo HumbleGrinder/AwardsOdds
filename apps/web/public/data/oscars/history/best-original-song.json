@@ -1,0 +1,62 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-original-song",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "la-nieve-the-black-ball": {
+      "contenderId": 544,
+      "name": "La Nieve - The Black Ball",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          69.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "i-knew-it-i-knew-you-toy-story-5": {
+      "contenderId": 545,
+      "name": "I Knew It, I Knew You - Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          15.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out-the-debut": {
+      "contenderId": 546,
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - The Debut",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          15
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-screenplay",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "wild-horse-nine": {
+      "contenderId": 392,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          49
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          50
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          48.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          49.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          27
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 393,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          42
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          43.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          36
+        ]
+      ]
+    },
+    "the-invite": {
+      "contenderId": 394,
+      "name": "The Invite",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          39
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          40
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          39
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          39.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          44
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          21
+        ]
+      ]
+    },
+    "the-debut": {
+      "contenderId": 395,
+      "name": "The Debut",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          28
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          1.5
+        ]
+      ]
+    },
+    "all-of-a-sudden": {
+      "contenderId": 396,
+      "name": "All of a Sudden",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          28
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          6
+        ]
+      ]
+    },
+    "possible-love": {
+      "contenderId": 397,
+      "name": "Possible Love",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          31.45
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          33.05
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          35.7
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          36.65
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          9
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-score",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "you-can-see-everything": {
+      "contenderId": 487,
+      "name": "You Can See Everything",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          9.5
+        ]
+      ]
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 488,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          5
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 489,
+      "name": "Project Hail Mary",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          10
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 490,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          41.5
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 491,
+      "name": "La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          7
+        ]
+      ]
+    },
+    "behemoth": {
+      "contenderId": 492,
+      "name": "Behemoth!",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          20.5
+        ]
+      ]
+    }
+  }
+}

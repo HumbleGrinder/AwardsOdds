@@ -1,0 +1,95 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-production-design",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "wildwood": {
+      "contenderId": 481,
+      "name": "Wildwood",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          4
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 482,
+      "name": "Project Hail Mary",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          6.5
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 483,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          54
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 484,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          7.5
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 485,
+      "name": "Digger",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          3.5
+        ]
+      ]
+    },
+    "backrooms": {
+      "contenderId": 486,
+      "name": "Backrooms",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          8.5
+        ],
+        [
+          "2026-12-09T03:25:12Z",
+          9.5
+        ]
+      ]
+    }
+  }
+}

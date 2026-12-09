@@ -1,0 +1,117 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-makeup-and-hairstyling",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 533,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          36.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          36
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 534,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          21
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          19.5
+        ]
+      ]
+    },
+    "werwulf": {
+      "contenderId": 535,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          31
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          29
+        ],
+        [
+          "2026-12-09T02:54:35Z",
+          26
+        ],
+        [
+          "2026-12-09T03:56:16Z",
+          29
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 536,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          2.3
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          4
+        ]
+      ]
+    },
+    "wicker": {
+      "contenderId": 537,
+      "name": "Wicker",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          5.75
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          5.5
+        ]
+      ]
+    }
+  }
+}

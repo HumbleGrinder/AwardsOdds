@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-hair-and-makeup",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "28-years-later-the-bone-temple": {
+      "contenderId": 475,
+      "name": "28 Years Later: The Bone Temple",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          8.5
+        ]
+      ]
+    },
+    "wicker": {
+      "contenderId": 476,
+      "name": "Wicker",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          19
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 477,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          34
+        ]
+      ]
+    },
+    "michael": {
+      "contenderId": 478,
+      "name": "Michael",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          1.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 479,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          6
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 480,
+      "name": "Digger",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          15
+        ]
+      ]
+    }
+  }
+}

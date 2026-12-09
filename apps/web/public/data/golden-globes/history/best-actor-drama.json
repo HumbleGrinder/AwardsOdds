@@ -1,0 +1,104 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-actor-drama",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "andrew-scott": {
+      "contenderId": 358,
+      "name": "Andrew Scott",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          78
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          77.5
+        ]
+      ]
+    },
+    "matt-damon": {
+      "contenderId": 359,
+      "name": "Matt Damon",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          14
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          17
+        ]
+      ]
+    },
+    "robert-pattinson": {
+      "contenderId": 360,
+      "name": "Robert Pattinson",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          13
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "sebastian-stan": {
+      "contenderId": 361,
+      "name": "Sebastian Stan",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          13
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "pedro-pascal": {
+      "contenderId": 362,
+      "name": "Pedro Pascal",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          13
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          1.5
+        ]
+      ]
+    },
+    "john-turturro": {
+      "contenderId": 363,
+      "name": "John Turturro",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          13
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-sound",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 690,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          89
+        ]
+      ],
+      "kalshi": []
+    },
+    "la-bola-negra": {
+      "contenderId": 691,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          64
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          64.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          63.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          64.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "dune-part-three": {
+      "contenderId": 692,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          73.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "project-hail-mary": {
+      "contenderId": 693,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          83.2
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-mosquito-bowl": {
+      "contenderId": 694,
+      "name": "The Mosquito Bowl",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          8
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          8.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          8
+        ]
+      ],
+      "kalshi": []
+    },
+    "whalefall": {
+      "contenderId": 695,
+      "name": "Whalefall",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          22.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "michael": {
+      "contenderId": 696,
+      "name": "Michael",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          42.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          41.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          43.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          40.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "behemoth": {
+      "contenderId": 697,
+      "name": "Behemoth!",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          30
+        ]
+      ],
+      "kalshi": []
+    },
+    "disclosure-day": {
+      "contenderId": 698,
+      "name": "Disclosure Day",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          43.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          45
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          44
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          40
+        ]
+      ],
+      "kalshi": []
+    },
+    "digger": {
+      "contenderId": 699,
+      "name": "Digger",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          15.2
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          15.6
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          14.8
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          15.1
+        ]
+      ],
+      "kalshi": []
+    },
+    "godzilla-minus-zero": {
+      "contenderId": 700,
+      "name": "Godzilla Minus Zero",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          57.5
+        ]
+      ],
+      "kalshi": []
+    },
+    "werwulf": {
+      "contenderId": 701,
+      "name": "Werwulf",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          24
+        ]
+      ],
+      "kalshi": []
+    },
+    "the-end-of-oak-street": {
+      "contenderId": 702,
+      "name": "The End of Oak Street",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          10.5
+        ]
+      ],
+      "kalshi": []
+    }
+  }
+}

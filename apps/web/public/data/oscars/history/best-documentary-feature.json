@@ -1,0 +1,121 @@
+{
+  "showSlug": "oscars",
+  "categorySlug": "best-documentary-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Run · Oct 18"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Critics Choice · Jan 10"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Oscar Noms · Jan 22"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "BAFTA · Feb 21"
+    }
+  ],
+  "series": {
+    "american-doctor": {
+      "contenderId": 508,
+      "name": "American Doctor",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          2
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          0.5
+        ]
+      ]
+    },
+    "once-upon-a-time-in-harlem": {
+      "contenderId": 509,
+      "name": "Once Upon a Time in Harlem",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          15.2
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          13.5
+        ],
+        [
+          "2026-12-09T03:56:16Z",
+          13
+        ]
+      ]
+    },
+    "naza": {
+      "contenderId": 510,
+      "name": "NAZA",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          17.5
+        ],
+        [
+          "2026-12-09T02:23:47Z",
+          15.5
+        ],
+        [
+          "2026-12-09T02:54:26Z",
+          16
+        ],
+        [
+          "2026-12-09T03:25:26Z",
+          17.5
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          18
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          21.5
+        ]
+      ]
+    },
+    "you-can-see-everything": {
+      "contenderId": 511,
+      "name": "You Can See Everything",
+      "polymarket": [
+        [
+          "2026-12-09T02:15:58Z",
+          65.5
+        ],
+        [
+          "2026-12-09T03:56:07Z",
+          64.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:07Z",
+          63.5
+        ],
+        [
+          "2026-12-09T03:56:16Z",
+          62.5
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-animated-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "wildwood": {
+      "contenderId": 398,
+      "name": "Wildwood",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          83
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          88.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          87
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          88
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          83.5
+        ],
+        [
+          "2026-12-09T02:23:13Z",
+          86
+        ],
+        [
+          "2026-12-09T02:53:53Z",
+          88
+        ],
+        [
+          "2026-12-09T03:24:52Z",
+          86
+        ],
+        [
+          "2026-12-09T03:55:33Z",
+          86.5
+        ]
+      ]
+    },
+    "toy-story-5": {
+      "contenderId": 399,
+      "name": "Toy Story 5",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          2.8
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4
+        ]
+      ]
+    },
+    "ray-gunn": {
+      "contenderId": 400,
+      "name": "Ray Gunn",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          1.25
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2
+        ]
+      ]
+    },
+    "tangles": {
+      "contenderId": 401,
+      "name": "Tangles",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          1.85
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          0.55
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          0.85
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2.5
+        ],
+        [
+          "2026-12-09T03:24:52Z",
+          3.5
+        ]
+      ]
+    },
+    "iron-boy": {
+      "contenderId": 426,
+      "name": "Iron Boy",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2.5
+        ]
+      ]
+    },
+    "coyote-vs-acme": {
+      "contenderId": 427,
+      "name": "Coyote vs. Acme",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-supporting-actor",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "paul-giamatti": {
+      "contenderId": 380,
+      "name": "Paul Giamatti",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          27
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          28
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          29
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          35.5
+        ]
+      ]
+    },
+    "guitarricadelafuente": {
+      "contenderId": 381,
+      "name": "Guitarricadelafuente",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          41
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          41.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          40.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          40
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          22
+        ]
+      ]
+    },
+    "john-leguizamo": {
+      "contenderId": 382,
+      "name": "John Leguizamo",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          38.5
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          15
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          36
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          19.5
+        ],
+        [
+          "2026-12-09T03:55:24Z",
+          15.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          11
+        ]
+      ]
+    },
+    "andrew-garfield": {
+      "contenderId": 383,
+      "name": "Andrew Garfield",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          42.5
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          43
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          44
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          21.5
+        ]
+      ]
+    },
+    "edward-norton": {
+      "contenderId": 384,
+      "name": "Edward Norton",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          40
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          2.5
+        ]
+      ]
+    },
+    "sam-rockwell": {
+      "contenderId": 385,
+      "name": "Sam Rockwell",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          41
+        ],
+        [
+          "2026-12-09T02:23:03Z",
+          41.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          40.5
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          40
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          4.5
+        ]
+      ]
+    }
+  }
+}

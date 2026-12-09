@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-editing",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "obsession": {
+      "contenderId": 469,
+      "name": "Obsession",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          1.5
+        ]
+      ]
+    },
+    "you-can-see-everything": {
+      "contenderId": 470,
+      "name": "You Can See Everything",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          54.5
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 471,
+      "name": "Project Hail Mary",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2.5
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 472,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          29
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 473,
+      "name": "La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          4.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 474,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          2.5
+        ]
+      ]
+    }
+  }
+}

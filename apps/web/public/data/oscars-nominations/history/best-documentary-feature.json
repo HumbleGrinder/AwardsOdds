@@ -1,0 +1,225 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-documentary-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "you-can-see-everything": {
+      "contenderId": 583,
+      "name": "You Can See Everything",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          70.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          69
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          69
+        ],
+        [
+          "2026-12-09T03:56:40Z",
+          69.5
+        ]
+      ]
+    },
+    "naza": {
+      "contenderId": 584,
+      "name": "NAZA",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          84.35
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          83.9
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          83
+        ]
+      ]
+    },
+    "once-upon-a-time-in-harlem": {
+      "contenderId": 585,
+      "name": "Once Upon a Time in Harlem",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          86.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          86
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          86.5
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          86
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          86
+        ],
+        [
+          "2026-12-09T02:24:21Z",
+          84.5
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          86
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          85
+        ]
+      ]
+    },
+    "american-doctor": {
+      "contenderId": 586,
+      "name": "American Doctor",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          64.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          64
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          63.5
+        ]
+      ]
+    },
+    "nuisance-bear": {
+      "contenderId": 587,
+      "name": "Nuisance Bear",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          31
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          29
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          29
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          28
+        ]
+      ]
+    },
+    "one-in-a-million": {
+      "contenderId": 588,
+      "name": "One in a Million",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          21.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          22
+        ]
+      ]
+    },
+    "14th": {
+      "contenderId": 589,
+      "name": "14th",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          12
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          12.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          12.5
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          13
+        ]
+      ]
+    },
+    "musk": {
+      "contenderId": 590,
+      "name": "Musk",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          18.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          18.5
+        ]
+      ]
+    },
+    "everest-the-other-side": {
+      "contenderId": 719,
+      "name": "Everest: The Other Side",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          6.5
+        ]
+      ]
+    },
+    "rehearsals-for-a-revolution": {
+      "contenderId": 720,
+      "name": "Rehearsals for a Revolution",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          38
+        ]
+      ]
+    },
+    "to-hold-a-mountain": {
+      "contenderId": 721,
+      "name": "To Hold a Mountain",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          30
+        ]
+      ]
+    }
+  }
+}

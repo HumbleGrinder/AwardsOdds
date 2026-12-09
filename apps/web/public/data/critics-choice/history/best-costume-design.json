@@ -1,0 +1,91 @@
+{
+  "showSlug": "critics-choice",
+  "categorySlug": "best-costume-design",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [
+    {
+      "date": "2026-10-18",
+      "label": "Fest Buzz · Oct 18"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Screeners · Nov 12"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "NYFCC · Nov 28"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "CC Noms · Dec 11"
+    }
+  ],
+  "series": {
+    "wicker": {
+      "contenderId": 463,
+      "name": "Wicker",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          1.5
+        ]
+      ]
+    },
+    "wuthering-heights": {
+      "contenderId": 464,
+      "name": "Wuthering Heights",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          3.5
+        ]
+      ]
+    },
+    "the-odyssey": {
+      "contenderId": 465,
+      "name": "The Odyssey",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          66.5
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 466,
+      "name": "La Bola Negra",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          4
+        ]
+      ]
+    },
+    "i-love-boosters": {
+      "contenderId": 467,
+      "name": "I Love Boosters",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          9.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 468,
+      "name": "Dune: Part Three",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:14:09Z",
+          9
+        ]
+      ]
+    }
+  }
+}

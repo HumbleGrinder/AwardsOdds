@@ -1,0 +1,306 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-international-feature",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "la-bola-negra": {
+      "contenderId": 574,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          89.45
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          89.15
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          90.6
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          96.5
+        ]
+      ]
+    },
+    "all-of-a-sudden": {
+      "contenderId": 575,
+      "name": "All of a Sudden",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          88.4
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          90.3
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          91.4
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          90.9
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          90.4
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          93
+        ],
+        [
+          "2026-12-09T02:24:21Z",
+          93.5
+        ]
+      ]
+    },
+    "fjord": {
+      "contenderId": 576,
+      "name": "Fjord",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          72
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          73
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          69.5
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          70.5
+        ]
+      ]
+    },
+    "possible-love": {
+      "contenderId": 577,
+      "name": "Possible Love",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          92.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          92.5
+        ]
+      ]
+    },
+    "fatherland": {
+      "contenderId": 578,
+      "name": "Fatherland",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          67.5
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          67
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          66
+        ]
+      ],
+      "kalshi": []
+    },
+    "minotaur": {
+      "contenderId": 579,
+      "name": "Minotaur",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          43.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          40.5
+        ]
+      ]
+    },
+    "coward": {
+      "contenderId": 580,
+      "name": "Coward",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          9.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          10
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          7
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          6.5
+        ],
+        [
+          "2026-12-09T03:56:40Z",
+          7
+        ]
+      ]
+    },
+    "rose": {
+      "contenderId": 581,
+      "name": "Rose",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          15.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          13
+        ]
+      ]
+    },
+    "the-dreamed-adventure": {
+      "contenderId": 582,
+      "name": "The Dreamed Adventure",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          6.6
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          5.65
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          2
+        ]
+      ]
+    },
+    "midday-meal": {
+      "contenderId": 710,
+      "name": "Midday Meal",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "angh": {
+      "contenderId": 711,
+      "name": "Angh",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "shame-and-money": {
+      "contenderId": 712,
+      "name": "Shame and Money",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "growth-of-the-soil": {
+      "contenderId": 713,
+      "name": "Growth of the Soil",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "woman-unknown": {
+      "contenderId": 714,
+      "name": "Woman Unknown",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "sheep-in-the-box": {
+      "contenderId": 715,
+      "name": "Sheep in the Box",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "the-man-i-love": {
+      "contenderId": 716,
+      "name": "The Man I Love",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "bitter-christmas": {
+      "contenderId": 717,
+      "name": "Bitter Christmas",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3
+        ]
+      ]
+    },
+    "1949-fatherland": {
+      "contenderId": 718,
+      "name": "1949 / Fatherland",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          68
+        ]
+      ]
+    }
+  }
+}

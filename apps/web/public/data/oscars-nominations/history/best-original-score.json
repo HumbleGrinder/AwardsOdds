@@ -1,0 +1,298 @@
+{
+  "showSlug": "oscars-nominations",
+  "categorySlug": "best-original-score",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "the-odyssey": {
+      "contenderId": 653,
+      "name": "The Odyssey",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          96.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          95.5
+        ]
+      ]
+    },
+    "dune-part-three": {
+      "contenderId": 654,
+      "name": "Dune: Part Three",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          41.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          44.5
+        ]
+      ]
+    },
+    "la-bola-negra": {
+      "contenderId": 655,
+      "name": "La Bola Negra",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          83.5
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          84
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          81
+        ]
+      ]
+    },
+    "disclosure-day": {
+      "contenderId": 656,
+      "name": "Disclosure Day",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          68
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          63.5
+        ]
+      ]
+    },
+    "behemoth": {
+      "contenderId": 657,
+      "name": "Behemoth!",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          4.8
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          4
+        ]
+      ]
+    },
+    "project-hail-mary": {
+      "contenderId": 658,
+      "name": "Project Hail Mary",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          82
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          81.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          82
+        ],
+        [
+          "2026-12-09T02:24:21Z",
+          81
+        ],
+        [
+          "2026-12-09T03:26:00Z",
+          80.5
+        ]
+      ]
+    },
+    "the-adventures-of-cliff-booth": {
+      "contenderId": 659,
+      "name": "The Adventures of Cliff Booth",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          7
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          5.5
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          4.5
+        ],
+        [
+          "2026-12-09T03:56:40Z",
+          5.5
+        ]
+      ]
+    },
+    "wild-horse-nine": {
+      "contenderId": 660,
+      "name": "Wild Horse Nine",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          21.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          20
+        ]
+      ]
+    },
+    "whalefall": {
+      "contenderId": 661,
+      "name": "Whalefall",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          6.3
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3.5
+        ]
+      ]
+    },
+    "the-social-reckoning": {
+      "contenderId": 662,
+      "name": "The Social Reckoning",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          8.55
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          8.15
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          6.7
+        ],
+        [
+          "2026-12-09T03:25:49Z",
+          7.55
+        ],
+        [
+          "2026-12-09T03:56:30Z",
+          6.75
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          7
+        ],
+        [
+          "2026-12-09T02:24:21Z",
+          6.5
+        ]
+      ]
+    },
+    "the-drama": {
+      "contenderId": 663,
+      "name": "The Drama",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          3.2
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3.5
+        ]
+      ]
+    },
+    "you-can-see-everything": {
+      "contenderId": 664,
+      "name": "You Can See Everything",
+      "polymarket": [
+        [
+          "2026-12-09T02:16:22Z",
+          41
+        ],
+        [
+          "2026-12-09T02:24:11Z",
+          41.5
+        ],
+        [
+          "2026-12-09T02:54:49Z",
+          41
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          50
+        ],
+        [
+          "2026-12-09T02:24:21Z",
+          50.5
+        ],
+        [
+          "2026-12-09T02:54:59Z",
+          50
+        ]
+      ]
+    },
+    "digger": {
+      "contenderId": 729,
+      "name": "Digger",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          7
+        ]
+      ]
+    },
+    "the-mandalorian-and-grogu": {
+      "contenderId": 730,
+      "name": "The Mandalorian and Grogu",
+      "polymarket": [
+        [
+          "2026-12-09T02:24:11Z",
+          2.2
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3.5
+        ]
+      ]
+    },
+    "cry-to-heaven": {
+      "contenderId": 731,
+      "name": "Cry to Heaven",
+      "polymarket": [],
+      "kalshi": [
+        [
+          "2026-12-09T02:16:32Z",
+          3.5
+        ]
+      ]
+    }
+  }
+}

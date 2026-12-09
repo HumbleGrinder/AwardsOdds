@@ -1,0 +1,120 @@
+{
+  "showSlug": "golden-globes",
+  "categorySlug": "best-supporting-actress",
+  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "catalysts": [],
+  "series": {
+    "anne-hathaway": {
+      "contenderId": 386,
+      "name": "Anne Hathaway",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          32.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          34
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          25
+        ]
+      ]
+    },
+    "penelope-cruz": {
+      "contenderId": 387,
+      "name": "Penélope Cruz",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          30.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          34.5
+        ]
+      ]
+    },
+    "samantha-morton": {
+      "contenderId": 388,
+      "name": "Samantha Morton",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          27.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          27
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          14
+        ]
+      ]
+    },
+    "tao-okamoto": {
+      "contenderId": 389,
+      "name": "Tao Okamoto",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          35.5
+        ],
+        [
+          "2026-12-09T02:53:43Z",
+          35
+        ],
+        [
+          "2026-12-09T03:24:43Z",
+          35.5
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          24
+        ]
+      ]
+    },
+    "sandra-huller": {
+      "contenderId": 390,
+      "name": "Sandra Hüller",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          26
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3.5
+        ]
+      ]
+    },
+    "kate-oflynn": {
+      "contenderId": 391,
+      "name": "Kate O’Flynn",
+      "polymarket": [
+        [
+          "2026-12-09T02:13:41Z",
+          26
+        ]
+      ],
+      "kalshi": [
+        [
+          "2026-12-09T02:13:50Z",
+          3
+        ]
+      ]
+    }
+  }
+}

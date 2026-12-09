@@ -60,6 +60,25 @@ class NormalizeTests(unittest.TestCase):
             preferred_display_name("The Odyssey", is_person_cat=False),
             ("The Odyssey", ""),
         )
+        self.assertEqual(
+            preferred_display_name("La Nieve - La Bola Negra", is_person_cat=False),
+            ("La Nieve", "La Bola Negra"),
+        )
+        self.assertEqual(
+            preferred_display_name(
+                "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - The Debut",
+                is_person_cat=False,
+            ),
+            ("This City May Have Chewed Me Up (But It Hasn't Spit Me Out)", "The Debut"),
+        )
+        self.assertTrue(
+            match_keys("La Nieve", is_person_cat=False)
+            & match_keys("La Nieve - La Bola Negra", is_person_cat=False)
+        )
+        self.assertTrue(
+            match_keys("When I\u2019m Home", is_person_cat=False)
+            & match_keys("When I'm Home - The Odyssey", is_person_cat=False)
+        )
 
     def test_normalize_probability_midpoint_boundary_and_clamping(self) -> None:
         # Tight spread uses midpoint

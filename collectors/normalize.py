@@ -13,6 +13,7 @@ _HUNDRED = Decimal("100.00")
 _LEADING_ARTICLE_RE = re.compile(r"^(?:the|a|an)\s+", re.IGNORECASE)
 _CONJUNCTION_RE = re.compile(r"\s+(?:&|and|or)\s+", re.IGNORECASE)
 _TRAILING_PAREN_RE = re.compile(r"^(.*?)\s*\(([^()]+)\)\s*$")
+_TRAILING_DASH_SUBTITLE_RE = re.compile(r"^(.*?)\s+[-–—]\s+([^-–—]+)$")
 _COMMA_PAIR_RE = re.compile(r"\s*,\s*")
 _PERSON_CONJ_DISPLAY_RE = re.compile(r"\s+(?:and|or)\s+", re.IGNORECASE)
 _NAME_SUFFIXES = frozenset({"jr", "sr", "ii", "iii", "iv", "v"})
@@ -42,9 +43,22 @@ def extract_parenthetical_hint(value: str) -> tuple[str, str]:
     return prefix, hint
 
 
+def extract_dash_subtitle(value: str) -> tuple[str, str]:
+    """Splits 'Song Title - Film Title' (or en/em dash) into ('Song Title', 'Film Title')."""
+    stripped = value.strip()
+    match = _TRAILING_DASH_SUBTITLE_RE.match(stripped)
+    if not match:
+        return stripped, ""
+    prefix = match.group(1).strip()
+    hint = match.group(2).strip()
+    if not prefix or not hint:
+        return stripped, ""
+    return prefix, hint
+
+
 def preferred_display_name(raw_name: str, is_person_cat: bool = False) -> tuple[str, str]:
     if not is_person_cat:
-        return raw_name.strip(), ""
+        return extract_dash_subtitle(raw_name)
 
     clean, hint = extract_parenthetical_hint(raw_name)
     normalized = _PERSON_CONJ_DISPLAY_RE.sub(" & ", clean)
@@ -91,6 +105,10 @@ def match_keys(value: str, is_person_cat: bool = False) -> set[str]:
         prefix, _ = extract_parenthetical_hint(value)
         if prefix and prefix != value.strip():
             keys.update(_keys_for_text(prefix, is_person_cat=True))
+    else:
+        prefix, _ = extract_dash_subtitle(value)
+        if prefix and prefix != value.strip():
+            keys.update(_keys_for_text(prefix, is_person_cat=False))
     return keys
 
 

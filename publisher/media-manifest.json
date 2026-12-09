@@ -1,6 +1,75 @@
 {
   "version": 1,
   "movies": {
+    "all-of-a-sudden": {
+      "tmdbId": 1476614,
+      "name": "All of a Sudden",
+      "matchedName": "All of a Sudden",
+      "releaseDate": "2026-06-19",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:56.745Z",
+      "path": "/images/movies/all-of-a-sudden.jpg",
+      "tmdbFilePath": "/kFD1vl6FPt8heIIgFiAyIbZqrYh.jpg"
+    },
+    "artificial": {
+      "tmdbId": 1492198,
+      "name": "Artificial",
+      "matchedName": "Artificial",
+      "releaseDate": "2026-12-25",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:58.036Z",
+      "path": "/images/movies/artificial.jpg",
+      "tmdbFilePath": "/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg"
+    },
+    "avengers-doomsday": {
+      "tmdbId": 1003596,
+      "name": "Avengers: Doomsday",
+      "matchedName": "Avengers: Doomsday",
+      "releaseDate": "2026-12-16",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:58.533Z",
+      "path": "/images/movies/avengers-doomsday.jpg",
+      "tmdbFilePath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+    },
+    "behemoth": {
+      "tmdbId": 1452168,
+      "name": "Behemoth!",
+      "matchedName": "Behemoth!",
+      "releaseDate": "2026-12-02",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:58.997Z",
+      "path": "/images/movies/behemoth.jpg",
+      "tmdbFilePath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+    },
+    "clarissa": {
+      "tmdbId": 1630464,
+      "name": "Clarissa",
+      "matchedName": "Clarissa",
+      "releaseDate": "2026-12-11",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:59.448Z",
+      "path": "/images/movies/clarissa.jpg",
+      "tmdbFilePath": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg"
+    },
+    "club-kid": {
+      "tmdbId": 1585239,
+      "name": "Club Kid",
+      "matchedName": "Club Kid",
+      "releaseDate": "2026-11-04",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:25:59.911Z",
+      "path": "/images/movies/club-kid.jpg",
+      "tmdbFilePath": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+    },
+    "cry-to-heaven": {
+      "tmdbId": 1413113,
+      "name": "Cry to Heaven",
+      "matchedName": "Cry to Heaven",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:00.370Z",
+      "path": "/images/movies/cry-to-heaven.jpg",
+      "tmdbFilePath": "/ps5wvCVpdNZv53YYTwh40tFYnQe.jpg"
+    },
     "digger": {
       "tmdbId": 1248832,
       "name": "Digger",
@@ -31,6 +100,26 @@
       "path": "/images/movies/dune-part-three.jpg",
       "tmdbFilePath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
+    "elsinore": {
+      "tmdbId": 1599230,
+      "name": "Elsinore",
+      "matchedName": "Elsinore",
+      "releaseDate": "2026-11-20",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:00.829Z",
+      "path": "/images/movies/elsinore.jpg",
+      "tmdbFilePath": "/tWhfBy9ErHWao8t1FFZpinXWUzg.jpg"
+    },
+    "fatherland": {
+      "tmdbId": 1437696,
+      "name": "Fatherland",
+      "matchedName": "Fatherland",
+      "releaseDate": "2026-06-19",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:01.378Z",
+      "path": "/images/movies/fatherland.jpg",
+      "tmdbFilePath": "/nvTclCxmG4wGCAAxKUxW9ytQrzc.jpg"
+    },
     "fjord": {
       "tmdbId": 1401459,
       "name": "Fjord",
@@ -51,6 +140,36 @@
       "path": "/images/movies/fjording.jpg",
       "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg"
     },
+    "i-play-rocky": {
+      "tmdbId": 1286656,
+      "name": "I Play Rocky",
+      "matchedName": "I Play Rocky",
+      "releaseDate": "2026-11-06",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:01.827Z",
+      "path": "/images/movies/i-play-rocky.jpg",
+      "tmdbFilePath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    "ink": {
+      "tmdbId": 1532610,
+      "name": "Ink",
+      "matchedName": "INK",
+      "releaseDate": "2026-12-10",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:02.262Z",
+      "path": "/images/movies/ink.jpg",
+      "tmdbFilePath": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg"
+    },
+    "josephine": {
+      "tmdbId": 1299329,
+      "name": "Josephine",
+      "matchedName": "Josephine",
+      "releaseDate": "2026-11-19",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:02.743Z",
+      "path": "/images/movies/josephine.jpg",
+      "tmdbFilePath": "/9YgLJC1dBYhu4usfCHMkz3ruUYG.jpg"
+    },
     "la-bola-negra": {
       "tmdbId": 1422041,
       "name": "La Bola Negra",
@@ -60,6 +179,16 @@
       "fetchedAt": "2026-12-08T22:52:57.220Z",
       "path": "/images/movies/la-bola-negra.jpg",
       "tmdbFilePath": "/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg"
+    },
+    "michael": {
+      "tmdbId": 936075,
+      "name": "Michael",
+      "matchedName": "Michael",
+      "releaseDate": "2026-04-22",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:03.257Z",
+      "path": "/images/movies/michael.jpg",
+      "tmdbFilePath": "/3Qud19bBUrrJAzy0Ilm8gRJlJXP.jpg"
     },
     "misty-green": {
       "tmdbId": 1381221,
@@ -71,6 +200,46 @@
       "path": "/images/movies/misty-green.jpg",
       "tmdbFilePath": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg"
     },
+    "obsession": {
+      "tmdbId": 1339713,
+      "name": "Obsession",
+      "matchedName": "Obsession",
+      "releaseDate": "2026-05-13",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:03.710Z",
+      "path": "/images/movies/obsession.jpg",
+      "tmdbFilePath": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
+    },
+    "paper-tiger": {
+      "tmdbId": 1381273,
+      "name": "Paper Tiger",
+      "matchedName": "Paper Tiger",
+      "releaseDate": "2026-11-13",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:04.139Z",
+      "path": "/images/movies/paper-tiger.jpg",
+      "tmdbFilePath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+    },
+    "possible-love": {
+      "tmdbId": 1483525,
+      "name": "Possible Love",
+      "matchedName": "Possible Love",
+      "releaseDate": "2026-09-23",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:04.605Z",
+      "path": "/images/movies/possible-love.jpg",
+      "tmdbFilePath": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg"
+    },
+    "primetime": {
+      "tmdbId": 1375441,
+      "name": "Primetime",
+      "matchedName": "Primetime",
+      "releaseDate": "2026-09-23",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:05.041Z",
+      "path": "/images/movies/primetime.jpg",
+      "tmdbFilePath": "/51VDtNQFuD2I86hrT4ekytg9Dq3.jpg"
+    },
     "project-hail-mary": {
       "tmdbId": 687163,
       "name": "Project Hail Mary",
@@ -81,6 +250,46 @@
       "path": "/images/movies/project-hail-mary.jpg",
       "tmdbFilePath": "/yihdXomYb5kTeSivtFndMy5iDmf.jpg"
     },
+    "rose": {
+      "tmdbId": 1176962,
+      "name": "Rose",
+      "matchedName": "Rose",
+      "releaseDate": "2026-04-17",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:05.473Z",
+      "path": "/images/movies/rose.jpg",
+      "tmdbFilePath": "/sNie7BSBbckJiJWDXr0GN4QenBs.jpg"
+    },
+    "saturn-return": {
+      "tmdbId": 977548,
+      "name": "Saturn Return",
+      "matchedName": "Saturn Return",
+      "releaseDate": "2024-05-24",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:06.009Z",
+      "path": "/images/movies/saturn-return.jpg",
+      "tmdbFilePath": "/jn5bX0ArpPw9BYi0bvlO9GPdHD8.jpg"
+    },
+    "sense-and-sensibility": {
+      "tmdbId": 1503762,
+      "name": "Sense and Sensibility",
+      "matchedName": "Sense and Sensibility",
+      "releaseDate": "2026-09-23",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:06.544Z",
+      "path": "/images/movies/sense-and-sensibility.jpg",
+      "tmdbFilePath": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg"
+    },
+    "teenage-sex-and-death-at-camp-miasma": {
+      "tmdbId": 1240889,
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "matchedName": "Teenage Sex and Death at Camp Miasma",
+      "releaseDate": "2026-08-06",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:06.992Z",
+      "path": "/images/movies/teenage-sex-and-death-at-camp-miasma.jpg",
+      "tmdbFilePath": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg"
+    },
     "the-adventures-of-cliff-booth": {
       "tmdbId": 1457866,
       "name": "The Adventures of Cliff Booth",
@@ -90,6 +299,16 @@
       "fetchedAt": "2026-12-08T22:52:58.446Z",
       "path": "/images/movies/the-adventures-of-cliff-booth.jpg",
       "tmdbFilePath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    "the-debut": {
+      "tmdbId": 1391239,
+      "name": "The Debut",
+      "matchedName": "The Debut",
+      "releaseDate": "2026-12-10",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:07.493Z",
+      "path": "/images/movies/the-debut.jpg",
+      "tmdbFilePath": "/5CZdxLiBpYMBXwo0rur6YzZTVP4.jpg"
     },
     "the-drama": {
       "tmdbId": 1325734,
@@ -131,6 +350,36 @@
       "path": "/images/movies/the-social-reckoning.jpg",
       "tmdbFilePath": "/qZr5bxGXE1t2A9pNSikb9fQKzov.jpg"
     },
+    "the-whisper-man": {
+      "tmdbId": 860508,
+      "name": "The Whisper Man",
+      "matchedName": "The Whisper Man",
+      "releaseDate": "2026-08-27",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:07.935Z",
+      "path": "/images/movies/the-whisper-man.jpg",
+      "tmdbFilePath": "/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg"
+    },
+    "tony": {
+      "tmdbId": 1329016,
+      "name": "Tony",
+      "matchedName": "Tony",
+      "releaseDate": "2026-08-07",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:08.387Z",
+      "path": "/images/movies/tony.jpg",
+      "tmdbFilePath": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg"
+    },
+    "toy-story-5": {
+      "tmdbId": 1084244,
+      "name": "Toy Story 5",
+      "matchedName": "Toy Story 5",
+      "releaseDate": "2026-06-17",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:08.840Z",
+      "path": "/images/movies/toy-story-5.jpg",
+      "tmdbFilePath": "/pxG26JdyuiDvJbSoucknaFiLeZD.jpg"
+    },
     "werwulf": {
       "tmdbId": 1421903,
       "name": "Werwulf",
@@ -150,9 +399,48 @@
       "fetchedAt": "2026-12-08T22:53:00.994Z",
       "path": "/images/movies/wild-horse-nine.jpg",
       "tmdbFilePath": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
+    },
+    "wildwood": {
+      "tmdbId": 791523,
+      "name": "Wildwood",
+      "matchedName": "Wildwood",
+      "releaseDate": "2026-10-22",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:09.322Z",
+      "path": "/images/movies/wildwood.jpg",
+      "tmdbFilePath": "/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg"
+    },
+    "you-can-see-everything": {
+      "tmdbId": 1765072,
+      "name": "You Can See Everything",
+      "matchedName": "You Can See Everything",
+      "releaseDate": "2026-10-16",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:09.792Z",
+      "path": "/images/movies/you-can-see-everything.jpg",
+      "tmdbFilePath": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
+    },
+    "your-mother-your-mother-your-mother": {
+      "tmdbId": 1437396,
+      "name": "Your Mother Your Mother Your Mother",
+      "matchedName": "Your Mother Your Mother Your Mother",
+      "releaseDate": "2026-09-25",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:10.305Z",
+      "path": "/images/movies/your-mother-your-mother-your-mother.jpg",
+      "tmdbFilePath": "/4KaPZSKnInnArErTTgy9Oy14leR.jpg"
     }
   },
   "people": {
+    "aaron-sorkin": {
+      "tmdbId": 13520,
+      "name": "Aaron Sorkin",
+      "matchedName": "Aaron Sorkin",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:10.762Z",
+      "path": "/images/people/aaron-sorkin.jpg",
+      "tmdbFilePath": "/rcRPzHLGQIKZ6BWu5EVeDFDy75Y.jpg"
+    },
     "alejandro-g-inarritu": {
       "tmdbId": 223,
       "name": "Alejandro G. Iñárritu",
@@ -161,6 +449,51 @@
       "fetchedAt": "2026-12-08T22:53:01.435Z",
       "path": "/images/people/alejandro-g-inarritu.jpg",
       "tmdbFilePath": "/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg"
+    },
+    "alejandro-gonzalez-inarritu": {
+      "tmdbId": 223,
+      "name": "Alejandro González Iñárritu",
+      "matchedName": "Alejandro G. Iñárritu",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:10.996Z",
+      "path": "/images/people/alejandro-gonzalez-inarritu.jpg",
+      "tmdbFilePath": "/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg"
+    },
+    "amanda-seyfried": {
+      "tmdbId": 71070,
+      "name": "Amanda Seyfried",
+      "matchedName": "Amanda Seyfried",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:11.259Z",
+      "path": "/images/people/amanda-seyfried.jpg",
+      "tmdbFilePath": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
+    },
+    "andrew-garfield": {
+      "tmdbId": 37625,
+      "name": "Andrew Garfield",
+      "matchedName": "Andrew Garfield",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:11.501Z",
+      "path": "/images/people/andrew-garfield.jpg",
+      "tmdbFilePath": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+    },
+    "andrew-haigh": {
+      "tmdbId": 586002,
+      "name": "Andrew Haigh",
+      "matchedName": "Andrew Haigh",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:11.733Z",
+      "path": "/images/people/andrew-haigh.jpg",
+      "tmdbFilePath": "/kP9cbEzPh9mswRq47ey7PIaaWbA.jpg"
+    },
+    "andrew-scott": {
+      "tmdbId": 125660,
+      "name": "Andrew Scott",
+      "matchedName": "Andrew Scott",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:11.976Z",
+      "path": "/images/people/andrew-scott.jpg",
+      "tmdbFilePath": "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
     },
     "anne-hathaway": {
       "tmdbId": 1813,
@@ -171,6 +504,42 @@
       "path": "/images/people/anne-hathaway.jpg",
       "tmdbFilePath": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
     },
+    "anthony-ippolito": {
+      "tmdbId": 1496755,
+      "name": "Anthony Ippolito",
+      "matchedName": "Anthony Ippolito",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:12.227Z",
+      "path": "/images/people/anthony-ippolito.jpg",
+      "tmdbFilePath": "/a5wHhLA0HwOHnoajmFGpMRtY6OT.jpg"
+    },
+    "antonio-banderas": {
+      "tmdbId": 3131,
+      "name": "Antonio Banderas",
+      "matchedName": "Antonio Banderas",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:12.462Z",
+      "path": "/images/people/antonio-banderas.jpg",
+      "tmdbFilePath": "/lpzfDt22374NPhOXZpUq74e9mfw.jpg"
+    },
+    "beth-de-araujo": {
+      "tmdbId": 3001518,
+      "name": "Beth de Araujo",
+      "matchedName": "Beth de Araújo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:12.699Z",
+      "path": "/images/people/beth-de-araujo.jpg",
+      "tmdbFilePath": "/g7L3ncrTJEzO3d3leipMQPeQ1Pv.jpg"
+    },
+    "betty-gilpin": {
+      "tmdbId": 92572,
+      "name": "Betty Gilpin",
+      "matchedName": "Betty Gilpin",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:12.938Z",
+      "path": "/images/people/betty-gilpin.jpg",
+      "tmdbFilePath": "/bNY6pwoztA95dzFCcvDQCs7TbbF.jpg"
+    },
     "brad-pitt": {
       "tmdbId": 287,
       "name": "Brad Pitt",
@@ -180,6 +549,24 @@
       "path": "/images/people/brad-pitt.jpg",
       "tmdbFilePath": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
     },
+    "channing-tatum": {
+      "tmdbId": 38673,
+      "name": "Channing Tatum",
+      "matchedName": "Channing Tatum",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:13.169Z",
+      "path": "/images/people/channing-tatum.jpg",
+      "tmdbFilePath": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+    },
+    "charles-melton": {
+      "tmdbId": 1907002,
+      "name": "Charles Melton",
+      "matchedName": "Charles Melton",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:13.416Z",
+      "path": "/images/people/charles-melton.jpg",
+      "tmdbFilePath": "/sxWslNRZdiBcPgwdVqoj7nSclr6.jpg"
+    },
     "charlize-theron": {
       "tmdbId": 6885,
       "name": "Charlize Theron",
@@ -188,6 +575,15 @@
       "fetchedAt": "2026-12-08T22:53:02.191Z",
       "path": "/images/people/charlize-theron.jpg",
       "tmdbFilePath": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
+    },
+    "christopher-miller": {
+      "tmdbId": 155267,
+      "name": "Christopher Miller",
+      "matchedName": "Christopher Miller",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:13.855Z",
+      "path": "/images/people/christopher-miller.jpg",
+      "tmdbFilePath": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     "christopher-nolan": {
       "tmdbId": 525,
@@ -234,6 +630,42 @@
       "path": "/images/people/cristian-mungiu.jpg",
       "tmdbFilePath": "/zqw1IxK1L62GaQgot1HymcVOaug.jpg"
     },
+    "curry-barker": {
+      "tmdbId": 2381985,
+      "name": "Curry Barker",
+      "matchedName": "Curry Barker",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:14.093Z",
+      "path": "/images/people/curry-barker.jpg",
+      "tmdbFilePath": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+    },
+    "cynthia-erivo": {
+      "tmdbId": 1765068,
+      "name": "Cynthia Erivo",
+      "matchedName": "Cynthia Erivo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:14.327Z",
+      "path": "/images/people/cynthia-erivo.jpg",
+      "tmdbFilePath": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+    },
+    "dakota-johnson": {
+      "tmdbId": 118545,
+      "name": "Dakota Johnson",
+      "matchedName": "Dakota Johnson",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:14.575Z",
+      "path": "/images/people/dakota-johnson.jpg",
+      "tmdbFilePath": "/bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg"
+    },
+    "daniel-craig": {
+      "tmdbId": 8784,
+      "name": "Daniel Craig",
+      "matchedName": "Daniel Craig",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:14.805Z",
+      "path": "/images/people/daniel-craig.jpg",
+      "tmdbFilePath": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+    },
     "danielle-deadwyler": {
       "tmdbId": 1853909,
       "name": "Danielle Deadwyler",
@@ -243,6 +675,15 @@
       "path": "/images/people/danielle-deadwyler.jpg",
       "tmdbFilePath": "/9XIVrT3xzmEnovPiM5ZV7n89c2b.jpg"
     },
+    "david-fincher": {
+      "tmdbId": 7467,
+      "name": "David Fincher",
+      "matchedName": "David Fincher",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:15.026Z",
+      "path": "/images/people/david-fincher.jpg",
+      "tmdbFilePath": "/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
+    },
     "denis-villeneuve": {
       "tmdbId": 137427,
       "name": "Denis Villeneuve",
@@ -251,6 +692,15 @@
       "fetchedAt": "2026-12-08T22:53:03.604Z",
       "path": "/images/people/denis-villeneuve.jpg",
       "tmdbFilePath": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
+    },
+    "edward-norton": {
+      "tmdbId": 819,
+      "name": "Edward Norton",
+      "matchedName": "Edward Norton",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:15.240Z",
+      "path": "/images/people/edward-norton.jpg",
+      "tmdbFilePath": "/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
     },
     "emily-blunt": {
       "tmdbId": 5081,
@@ -270,6 +720,42 @@
       "path": "/images/people/florence-pugh.jpg",
       "tmdbFilePath": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
     },
+    "gemma-chan": {
+      "tmdbId": 97576,
+      "name": "Gemma Chan",
+      "matchedName": "Gemma Chan",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:15.467Z",
+      "path": "/images/people/gemma-chan.jpg",
+      "tmdbFilePath": "/stTKj4iNauhqlVmZ6XAsFsvcMCY.jpg"
+    },
+    "guitarricadelafuente": {
+      "tmdbId": 3153596,
+      "name": "Guitarricadelafuente",
+      "matchedName": "Guitarricadelafuente",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:15.691Z",
+      "path": "/images/people/guitarricadelafuente.jpg",
+      "tmdbFilePath": "/pawgiLDdntzzkbIua8kZVR7Styn.jpg"
+    },
+    "guy-pearce": {
+      "tmdbId": 529,
+      "name": "Guy Pearce",
+      "matchedName": "Guy Pearce",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:15.929Z",
+      "path": "/images/people/guy-pearce.jpg",
+      "tmdbFilePath": "/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+    },
+    "inde-navarrette": {
+      "tmdbId": 2638587,
+      "name": "Inde Navarrette",
+      "matchedName": "Inde Navarrette",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:16.149Z",
+      "path": "/images/people/inde-navarrette.jpg",
+      "tmdbFilePath": "/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg"
+    },
     "isabella-rossellini": {
       "tmdbId": 6588,
       "name": "Isabella Rossellini",
@@ -278,6 +764,66 @@
       "fetchedAt": "2026-12-08T22:53:04.188Z",
       "path": "/images/people/isabella-rossellini.jpg",
       "tmdbFilePath": "/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg"
+    },
+    "jaafar-jackson": {
+      "tmdbId": 3898497,
+      "name": "Jaafar Jackson",
+      "matchedName": "Jaafar Jackson",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:16.371Z",
+      "path": "/images/people/jaafar-jackson.jpg",
+      "tmdbFilePath": "/tVSzFjQxOrLOcvnzFto0772Q9Bw.jpg"
+    },
+    "james-ashcroft": {
+      "tmdbId": 33308,
+      "name": "James Ashcroft",
+      "matchedName": "James Ashcroft",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:16.588Z",
+      "path": "/images/people/james-ashcroft.jpg",
+      "tmdbFilePath": "/8L5zCGtinBJWAflYIThDcdbqBw0.jpg"
+    },
+    "james-ortiz": {
+      "tmdbId": 2096164,
+      "name": "James Ortiz",
+      "matchedName": "James Ortiz",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:16.810Z",
+      "path": "/images/people/james-ortiz.jpg",
+      "tmdbFilePath": "/unzBwVsoq8rAH8BAYlPR1zsWQ4E.jpg"
+    },
+    "javier-ambrossi": {
+      "tmdbId": 95606,
+      "name": "Javier Ambrossi",
+      "matchedName": "Javier Ambrossi",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:17.042Z",
+      "path": "/images/people/javier-ambrossi.jpg",
+      "tmdbFilePath": "/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg"
+    },
+    "javier-calvo": {
+      "tmdbId": 1443615,
+      "name": "Javier Calvo",
+      "matchedName": "Javier Calvo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:17.271Z",
+      "path": "/images/people/javier-calvo.jpg",
+      "tmdbFilePath": "/4XfEHAholH6DI1flBpQDHYGSC1l.jpg"
+    },
+    "javier-calvo-javier-ambrossi": {
+      "name": "Javier Calvo & Javier Ambrossi",
+      "status": "manual",
+      "fetchedAt": "2026-12-09T00:52:57.494Z",
+      "path": "/images/people/javier-calvo-javier-ambrossi.jpg"
+    },
+    "jeon-do-yeon": {
+      "tmdbId": 20737,
+      "name": "Jeon Do-yeon",
+      "matchedName": "Jeon Do-yeon",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:17.679Z",
+      "path": "/images/people/jeon-do-yeon.jpg",
+      "tmdbFilePath": "/ev2tT7ZbReE06rZy7SX0Mv8evZ7.jpg"
     },
     "jeremy-strong": {
       "tmdbId": 239271,
@@ -288,6 +834,15 @@
       "path": "/images/people/jeremy-strong.jpg",
       "tmdbFilePath": "/jcMhXWICSi4QjQttJVhFSiKVvpF.jpg"
     },
+    "jesse-eisenberg": {
+      "tmdbId": 44735,
+      "name": "Jesse Eisenberg",
+      "matchedName": "Jesse Eisenberg",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:17.923Z",
+      "path": "/images/people/jesse-eisenberg.jpg",
+      "tmdbFilePath": "/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
+    },
     "jesse-plemons": {
       "tmdbId": 88124,
       "name": "Jesse Plemons",
@@ -296,6 +851,15 @@
       "fetchedAt": "2026-12-08T22:53:04.583Z",
       "path": "/images/people/jesse-plemons.jpg",
       "tmdbFilePath": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+    },
+    "joan-collins": {
+      "tmdbId": 13637,
+      "name": "Joan Collins",
+      "matchedName": "Joan Collins",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:18.139Z",
+      "path": "/images/people/joan-collins.jpg",
+      "tmdbFilePath": "/jmXqOnp2xBDl2EMuU5Rj39uHzUQ.jpg"
     },
     "jodie-comer": {
       "tmdbId": 1388593,
@@ -306,6 +870,33 @@
       "path": "/images/people/jodie-comer.jpg",
       "tmdbFilePath": "/AfsBpnfw0E2h8NZK4zkFcOjYlEb.jpg"
     },
+    "joel-coen": {
+      "tmdbId": 1223,
+      "name": "Joel Coen",
+      "matchedName": "Joel Coen",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:18.356Z",
+      "path": "/images/people/joel-coen.jpg",
+      "tmdbFilePath": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg"
+    },
+    "john-goodman": {
+      "tmdbId": 1230,
+      "name": "John Goodman",
+      "matchedName": "John Goodman",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:18.580Z",
+      "path": "/images/people/john-goodman.jpg",
+      "tmdbFilePath": "/yyYqoyKHO7hE1zpgEV2XlqYWcNV.jpg"
+    },
+    "john-leguizamo": {
+      "tmdbId": 5723,
+      "name": "John Leguizamo",
+      "matchedName": "John Leguizamo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:18.867Z",
+      "path": "/images/people/john-leguizamo.jpg",
+      "tmdbFilePath": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+    },
     "john-malkovich": {
       "tmdbId": 6949,
       "name": "John Malkovich",
@@ -315,6 +906,42 @@
       "path": "/images/people/john-malkovich.jpg",
       "tmdbFilePath": "/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
     },
+    "john-turturro": {
+      "tmdbId": 1241,
+      "name": "John Turturro",
+      "matchedName": "John Turturro",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:19.086Z",
+      "path": "/images/people/john-turturro.jpg",
+      "tmdbFilePath": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+    },
+    "julianne-moore": {
+      "tmdbId": 1231,
+      "name": "Julianne Moore",
+      "matchedName": "Julianne Moore",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:19.304Z",
+      "path": "/images/people/julianne-moore.jpg",
+      "tmdbFilePath": "/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
+    },
+    "kate-oflynn": {
+      "tmdbId": 65446,
+      "name": "Kate O'Flynn",
+      "matchedName": "Kate O'Flynn",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:19.528Z",
+      "path": "/images/people/kate-oflynn.jpg",
+      "tmdbFilePath": "/xgQteVK9coyTuXc40WJIyx3TxfU.jpg"
+    },
+    "laura-linney": {
+      "tmdbId": 350,
+      "name": "Laura Linney",
+      "matchedName": "Laura Linney",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:19.755Z",
+      "path": "/images/people/laura-linney.jpg",
+      "tmdbFilePath": "/6I31xZxo9Hq6T0OhSwCUjHd8jkB.jpg"
+    },
     "lea-seydoux": {
       "tmdbId": 121529,
       "name": "Léa Seydoux",
@@ -323,6 +950,24 @@
       "fetchedAt": "2026-12-08T22:53:05.176Z",
       "path": "/images/people/lea-seydoux.jpg",
       "tmdbFilePath": "/4q6xqqWLLleQrFjeqeYYV8B0fwE.jpg"
+    },
+    "lee-chang-dong": {
+      "tmdbId": 96657,
+      "name": "Lee Chang-dong",
+      "matchedName": "Lee Chang-dong",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:19.986Z",
+      "path": "/images/people/lee-chang-dong.jpg",
+      "tmdbFilePath": "/shmg8UqN0hxGR84ZQuSwczkkhZE.jpg"
+    },
+    "lily-gladstone": {
+      "tmdbId": 1183917,
+      "name": "Lily Gladstone",
+      "matchedName": "Lily Gladstone",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:20.214Z",
+      "path": "/images/people/lily-gladstone.jpg",
+      "tmdbFilePath": "/zYAN84WqZv2sbVE2JDkcWoXGoF7.jpg"
     },
     "lily-rose-depp": {
       "tmdbId": 1459885,
@@ -342,6 +987,15 @@
       "path": "/images/people/lupita-nyongo.jpg",
       "tmdbFilePath": "/y40Wu1T742kynOqtwXASc5Qgm49.jpg"
     },
+    "mahershala-ali": {
+      "tmdbId": 932967,
+      "name": "Mahershala Ali",
+      "matchedName": "Mahershala Ali",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:20.449Z",
+      "path": "/images/people/mahershala-ali.jpg",
+      "tmdbFilePath": "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
+    },
     "margaret-qualley": {
       "tmdbId": 1392137,
       "name": "Margaret Qualley",
@@ -350,6 +1004,15 @@
       "fetchedAt": "2026-12-08T22:53:05.764Z",
       "path": "/images/people/margaret-qualley.jpg",
       "tmdbFilePath": "/r5WeMrU4YLJqRRE3joeOrBVicAH.jpg"
+    },
+    "mariana-di-girolamo": {
+      "tmdbId": 2064168,
+      "name": "Mariana di Girolamo",
+      "matchedName": "Mariana di Girolamo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:20.709Z",
+      "path": "/images/people/mariana-di-girolamo.jpg",
+      "tmdbFilePath": "/li0q6nr0SvaBlTKxVUWXoGs4I0P.jpg"
     },
     "martin-mcdonagh": {
       "tmdbId": 54472,
@@ -368,6 +1031,117 @@
       "fetchedAt": "2026-12-08T22:53:06.160Z",
       "path": "/images/people/matt-damon.jpg",
       "tmdbFilePath": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+    },
+    "merritt-wever": {
+      "tmdbId": 28044,
+      "name": "Merritt Wever",
+      "matchedName": "Merritt Wever",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:20.948Z",
+      "path": "/images/people/merritt-wever.jpg",
+      "tmdbFilePath": "/ldd1WntzQ72DVuNLoko8yMFHH7j.jpg"
+    },
+    "michael-fassbender": {
+      "tmdbId": 17288,
+      "name": "Michael Fassbender",
+      "matchedName": "Michael Fassbender",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:21.172Z",
+      "path": "/images/people/michael-fassbender.jpg",
+      "tmdbFilePath": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg"
+    },
+    "michelle-monaghan": {
+      "tmdbId": 11705,
+      "name": "Michelle Monaghan",
+      "matchedName": "Michelle Monaghan",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:21.389Z",
+      "path": "/images/people/michelle-monaghan.jpg",
+      "tmdbFilePath": "/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg"
+    },
+    "michelle-williams": {
+      "tmdbId": 1812,
+      "name": "Michelle Williams",
+      "matchedName": "Michelle Williams",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:21.621Z",
+      "path": "/images/people/michelle-williams.jpg",
+      "tmdbFilePath": "/jn3BVMVbIptz2gc6Fhxo1qwJVvW.jpg"
+    },
+    "mike-leigh": {
+      "tmdbId": 65452,
+      "name": "Mike Leigh",
+      "matchedName": "Mike Leigh",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:21.852Z",
+      "path": "/images/people/mike-leigh.jpg",
+      "tmdbFilePath": "/vicxsud2ejTWcG8u5bU3aiX0ief.jpg"
+    },
+    "mikey-madison": {
+      "tmdbId": 1640439,
+      "name": "Mikey Madison",
+      "matchedName": "Mikey Madison",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:22.072Z",
+      "path": "/images/people/mikey-madison.jpg",
+      "tmdbFilePath": "/nsWQNYBTBYE2TCzGpyXTpA0TTEz.jpg"
+    },
+    "miles-teller": {
+      "tmdbId": 996701,
+      "name": "Miles Teller",
+      "matchedName": "Miles Teller",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:22.290Z",
+      "path": "/images/people/miles-teller.jpg",
+      "tmdbFilePath": "/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+    },
+    "na-hong-jin": {
+      "tmdbId": 75915,
+      "name": "Na Hong-jin",
+      "matchedName": "Na Hong-jin",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:22.507Z",
+      "path": "/images/people/na-hong-jin.jpg",
+      "tmdbFilePath": "/hgOX3rbIDfE2JOFlWzrAMsNzWke.jpg"
+    },
+    "natalie-portman": {
+      "tmdbId": 524,
+      "name": "Natalie Portman",
+      "matchedName": "Natalie Portman",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:22.741Z",
+      "path": "/images/people/natalie-portman.jpg",
+      "tmdbFilePath": "/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+    },
+    "nathan-fielder": {
+      "tmdbId": 1212667,
+      "name": "Nathan Fielder",
+      "matchedName": "Nathan Fielder",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:22.990Z",
+      "path": "/images/people/nathan-fielder.jpg",
+      "tmdbFilePath": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
+    },
+    "nathan-fielder-and-lance-oppenheim": {
+      "name": "Nathan Fielder & Lance Oppenheim",
+      "status": "manual",
+      "fetchedAt": "2026-12-09T00:53:25.824Z",
+      "path": "/images/people/nathan-fielder-and-lance-oppenheim.jpg"
+    },
+    "nathan-fielder-lance-oppenheim": {
+      "name": "Nathan Fielder & Lance Oppenheim",
+      "status": "manual",
+      "fetchedAt": "2026-12-09T00:53:41.231Z",
+      "path": "/images/people/nathan-fielder-lance-oppenheim.jpg"
+    },
+    "olivia-colman": {
+      "tmdbId": 39187,
+      "name": "Olivia Colman",
+      "matchedName": "Olivia Colman",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:23.589Z",
+      "path": "/images/people/olivia-colman.jpg",
+      "tmdbFilePath": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
     },
     "olivia-wilde": {
       "tmdbId": 59315,
@@ -396,6 +1170,15 @@
       "path": "/images/people/paul-giamatti.jpg",
       "tmdbFilePath": "/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
     },
+    "pawe-pawlikowski": {
+      "tmdbId": 64194,
+      "name": "Paweł Pawlikowski",
+      "matchedName": "Paweł Pawlikowski",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:23.817Z",
+      "path": "/images/people/pawe-pawlikowski.jpg",
+      "tmdbFilePath": "/vzhGoaJpQrJV8arrz2px7J0yMCF.jpg"
+    },
     "pedro-almodovar": {
       "tmdbId": 309,
       "name": "Pedro Almodóvar",
@@ -404,6 +1187,15 @@
       "fetchedAt": "2026-12-08T22:53:07.101Z",
       "path": "/images/people/pedro-almodovar.jpg",
       "tmdbFilePath": "/dKlaXJk3NLcsC1CKMx6xmyW5BZD.jpg"
+    },
+    "pedro-pascal": {
+      "tmdbId": 1253360,
+      "name": "Pedro Pascal",
+      "matchedName": "Pedro Pascal",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:24.053Z",
+      "path": "/images/people/pedro-pascal.jpg",
+      "tmdbFilePath": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
     },
     "penelope-cruz": {
       "tmdbId": 955,
@@ -414,6 +1206,24 @@
       "path": "/images/people/penelope-cruz.jpg",
       "tmdbFilePath": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
     },
+    "peter-farrelly": {
+      "tmdbId": 7396,
+      "name": "Peter Farrelly",
+      "matchedName": "Peter Farrelly",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:24.271Z",
+      "path": "/images/people/peter-farrelly.jpg",
+      "tmdbFilePath": "/3PDYOFfk5NLmNcEz6SFZmdmqVZr.jpg"
+    },
+    "phil-lord": {
+      "tmdbId": 107446,
+      "name": "Phil Lord",
+      "matchedName": "Phil Lord",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:24.487Z",
+      "path": "/images/people/phil-lord.jpg",
+      "tmdbFilePath": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
+    },
     "renate-reinsve": {
       "tmdbId": 1576786,
       "name": "Renate Reinsve",
@@ -422,6 +1232,33 @@
       "fetchedAt": "2026-12-08T22:53:07.494Z",
       "path": "/images/people/renate-reinsve.jpg",
       "tmdbFilePath": "/q0ljTd4fyFSJKxPgmcrKtdg3HKo.jpg"
+    },
+    "riz-ahmed": {
+      "tmdbId": 53240,
+      "name": "Riz Ahmed",
+      "matchedName": "Riz Ahmed",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:24.710Z",
+      "path": "/images/people/riz-ahmed.jpg",
+      "tmdbFilePath": "/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg"
+    },
+    "robert-aramayo": {
+      "tmdbId": 1648346,
+      "name": "Robert Aramayo",
+      "matchedName": "Robert Aramayo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:24.925Z",
+      "path": "/images/people/robert-aramayo.jpg",
+      "tmdbFilePath": "/1wqSZVvB018H2mZbemMSn6gH4zq.jpg"
+    },
+    "robert-de-niro": {
+      "tmdbId": 380,
+      "name": "Robert De Niro",
+      "matchedName": "Robert De Niro",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:25.153Z",
+      "path": "/images/people/robert-de-niro.jpg",
+      "tmdbFilePath": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
     },
     "robert-eggers": {
       "tmdbId": 138781,
@@ -441,6 +1278,24 @@
       "path": "/images/people/robert-pattinson.jpg",
       "tmdbFilePath": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
     },
+    "rosalind-eleazar": {
+      "tmdbId": 1682679,
+      "name": "Rosalind Eleazar",
+      "matchedName": "Rosalind Eleazar",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:25.370Z",
+      "path": "/images/people/rosalind-eleazar.jpg",
+      "tmdbFilePath": "/9Tb1rLSnyCfnZXYixfjWJuQJig9.jpg"
+    },
+    "ruth-madeley": {
+      "tmdbId": 1491590,
+      "name": "Ruth Madeley",
+      "matchedName": "Ruth Madeley",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:25.597Z",
+      "path": "/images/people/ruth-madeley.jpg",
+      "tmdbFilePath": "/nTO7qTvUkgZ9s2Imejbi2DsrqEF.jpg"
+    },
     "ryan-gosling": {
       "tmdbId": 30614,
       "name": "Ryan Gosling",
@@ -450,6 +1305,15 @@
       "path": "/images/people/ryan-gosling.jpg",
       "tmdbFilePath": "/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
     },
+    "ryusuke-hamaguchi": {
+      "tmdbId": 1487492,
+      "name": "Ryusuke Hamaguchi",
+      "matchedName": "Ryusuke Hamaguchi",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:25.819Z",
+      "path": "/images/people/ryusuke-hamaguchi.jpg",
+      "tmdbFilePath": "/dwvo9EKhFlIXoe8d7u9LtF0XnNR.jpg"
+    },
     "sam-rockwell": {
       "tmdbId": 6807,
       "name": "Sam Rockwell",
@@ -458,6 +1322,15 @@
       "fetchedAt": "2026-12-08T22:53:08.276Z",
       "path": "/images/people/sam-rockwell.jpg",
       "tmdbFilePath": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+    },
+    "samantha-morton": {
+      "tmdbId": 2206,
+      "name": "Samantha Morton",
+      "matchedName": "Samantha Morton",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:26.050Z",
+      "path": "/images/people/samantha-morton.jpg",
+      "tmdbFilePath": "/kHSfnDFbfeKah823y0Gr14lbt31.jpg"
     },
     "sandra-bullock": {
       "tmdbId": 18277,
@@ -486,6 +1359,15 @@
       "path": "/images/people/scarlett-johansson.jpg",
       "tmdbFilePath": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
     },
+    "sebastian-stan": {
+      "tmdbId": 60898,
+      "name": "Sebastian Stan",
+      "matchedName": "Sebastian Stan",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:26.282Z",
+      "path": "/images/people/sebastian-stan.jpg",
+      "tmdbFilePath": "/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg"
+    },
     "seth-rogen": {
       "tmdbId": 19274,
       "name": "Seth Rogen",
@@ -494,6 +1376,33 @@
       "fetchedAt": "2026-12-08T22:53:09.072Z",
       "path": "/images/people/seth-rogen.jpg",
       "tmdbFilePath": "/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+    },
+    "skyler-gisondo": {
+      "tmdbId": 61263,
+      "name": "Skyler Gisondo",
+      "matchedName": "Skyler Gisondo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:26.499Z",
+      "path": "/images/people/skyler-gisondo.jpg",
+      "tmdbFilePath": "/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
+    },
+    "sophie-okonedo": {
+      "tmdbId": 2598,
+      "name": "Sophie Okonedo",
+      "matchedName": "Sophie Okonedo",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:26.725Z",
+      "path": "/images/people/sophie-okonedo.jpg",
+      "tmdbFilePath": "/oMZmk0q04ly3ztD8Us4f1yfPyF1.jpg"
+    },
+    "steve-buscemi": {
+      "tmdbId": 884,
+      "name": "Steve Buscemi",
+      "matchedName": "Steve Buscemi",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:26.961Z",
+      "path": "/images/people/steve-buscemi.jpg",
+      "tmdbFilePath": "/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
     },
     "steven-spielberg": {
       "tmdbId": 488,
@@ -504,6 +1413,15 @@
       "path": "/images/people/steven-spielberg.jpg",
       "tmdbFilePath": "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
     },
+    "tao-okamoto": {
+      "tmdbId": 1156024,
+      "name": "Tao Okamoto",
+      "matchedName": "Tao Okamoto",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:27.180Z",
+      "path": "/images/people/tao-okamoto.jpg",
+      "tmdbFilePath": "/ztnb6OVslOSaTILOvGVpUOCY88W.jpg"
+    },
     "timothee-chalamet": {
       "tmdbId": 1190668,
       "name": "Timothée Chalamet",
@@ -512,6 +1430,15 @@
       "fetchedAt": "2026-12-08T22:53:09.460Z",
       "path": "/images/people/timothee-chalamet.jpg",
       "tmdbFilePath": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+    },
+    "tom-courtenay": {
+      "tmdbId": 14011,
+      "name": "Tom Courtenay",
+      "matchedName": "Tom Courtenay",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:27.411Z",
+      "path": "/images/people/tom-courtenay.jpg",
+      "tmdbFilePath": "/1pEAcscA1GqqZ15ybXF3h9gMss1.jpg"
     },
     "tom-cruise": {
       "tmdbId": 500,
@@ -530,6 +1457,33 @@
       "fetchedAt": "2026-12-08T22:53:09.850Z",
       "path": "/images/people/tom-holland.jpg",
       "tmdbFilePath": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    "tony-gilroy": {
+      "tmdbId": 19242,
+      "name": "Tony Gilroy",
+      "matchedName": "Tony Gilroy",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:27.648Z",
+      "path": "/images/people/tony-gilroy.jpg",
+      "tmdbFilePath": "/p0F3AoDTO3cEU2vnMzL9J4YuXNA.jpg"
+    },
+    "virginie-efira": {
+      "tmdbId": 118178,
+      "name": "Virginie Efira",
+      "matchedName": "Virginie Efira",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:27.873Z",
+      "path": "/images/people/virginie-efira.jpg",
+      "tmdbFilePath": "/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
+    },
+    "yura-borisov": {
+      "tmdbId": 1266686,
+      "name": "Yura Borisov",
+      "matchedName": "Yura Borisov",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T00:26:28.093Z",
+      "path": "/images/people/yura-borisov.jpg",
+      "tmdbFilePath": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
     },
     "zendaya": {
       "tmdbId": 505710,

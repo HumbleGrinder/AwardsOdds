@@ -9,6 +9,7 @@ import { badge, hasAnyBooks } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
 import { renderHeroVisual, renderMiniAvatar } from "../lib/portrait.js";
 import { openChartModal } from "../modal/chart.js";
+import { registerRouteCleanup } from "../router.js";
 
 export function formatChgBadge(chg: number): { cls: string; text: string } {
   if (chg >= 0.05) {
@@ -164,13 +165,16 @@ function renderCategoryBlockInner(
       <div class="hero-scrim"></div>
       ${backLeaderHtml}
 
+      <div class="hero-top-left">
+        <h3 class="hero-name">${esc(active.name)}</h3>
+        ${active.sub ? `<p class="hero-sub">${esc(active.sub)}</p>` : ""}
+      </div>
+
       <div class="hero-bottom-left">
         <div class="hero-pct-row">
           <span class="hero-pct">${esc(formatPctSummary(active.pct))}</span>
           <span class="hero-chg ${chg.cls}">${esc(chg.text)}</span>
         </div>
-        <h3 class="hero-name">${esc(active.name)}</h3>
-        ${active.sub ? `<p class="hero-sub">${esc(active.sub)}</p>` : ""}
       </div>
 
       <button
@@ -218,9 +222,35 @@ function renderCategoryBlockInner(
   `;
 }
 
+function scrollActiveCellIntoStrip(sectionEl: HTMLElement, prevScrollLeft?: number): void {
+  const strip = sectionEl.querySelector<HTMLElement>(".contender-strip");
+  if (!strip) return;
+  if (typeof prevScrollLeft === "number") {
+    strip.scrollLeft = prevScrollLeft;
+  }
+  const activeCell = strip.querySelector<HTMLElement>(".scell.active");
+  if (!activeCell) return;
+
+  const cellLeft = activeCell.offsetLeft;
+  const cellRight = cellLeft + activeCell.offsetWidth;
+  const viewLeft = strip.scrollLeft;
+  const viewRight = viewLeft + strip.clientWidth;
+
+  if (cellLeft < viewLeft || cellRight > viewRight) {
+    const targetLeft = Math.max(0, cellLeft - Math.round((strip.clientWidth - activeCell.offsetWidth) / 2));
+    strip.scrollTo({ left: targetLeft, behavior: "smooth" });
+  }
+}
+
 export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): void {
   const selectedByCat = new Map<string, number>();
+  const hoveredCats = new Set<string>();
+  const pausedUntilByCat = new Map<string, number>();
   const booksExist = hasAnyBooks(board);
+
+  const AUTO_ADVANCE_MS = 20_000;
+  const MANUAL_PAUSE_MS = 60_000;
+  const MAX_CYCLE_DEPTH = 5;
 
   const moversHtml =
     board.movers.length > 0
@@ -276,8 +306,127 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     </div>
   `;
 
+  function selectCategoryContender(catSlug: string, idx: number, ensureVisible: boolean): void {
+    const catIdx = board.categories.findIndex((c) => c.slug === catSlug);
+    const cat = board.categories[catIdx];
+    const sectionEl = container.querySelector<HTMLElement>(`[data-cat-section="${catSlug}"]`);
+    if (!cat || !sectionEl) return;
+
+    const prevStrip = sectionEl.querySelector<HTMLElement>(".contender-strip");
+    const prevScrollLeft = prevStrip ? prevStrip.scrollLeft : 0;
+    selectedByCat.set(catSlug, idx);
+    sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, idx, booksExist);
+    if (ensureVisible) {
+      scrollActiveCellIntoStrip(sectionEl, prevScrollLeft);
+    } else {
+      const nextStrip = sectionEl.querySelector<HTMLElement>(".contender-strip");
+      if (nextStrip) nextStrip.scrollLeft = prevScrollLeft;
+    }
+  }
+
+  // Click-and-drag horizontal scrolling on every .contender-strip
+  let dragStrip: HTMLElement | null = null;
+  let dragStartX = 0;
+  let dragStartScrollLeft = 0;
+  let didDrag = false;
+  let suppressNextClickUntil = 0;
+
+  container.addEventListener("pointerdown", (ev) => {
+    if (ev.button !== 0) return;
+    const target = ev.target as HTMLElement | null;
+    const strip = target?.closest<HTMLElement>(".contender-strip");
+    if (!strip) return;
+    dragStrip = strip;
+    dragStartX = ev.clientX;
+    dragStartScrollLeft = strip.scrollLeft;
+    didDrag = false;
+  });
+
+  const onPointerMove = (ev: PointerEvent) => {
+    if (!dragStrip) return;
+    const dx = ev.clientX - dragStartX;
+    if (!didDrag && Math.abs(dx) > 5) {
+      didDrag = true;
+      dragStrip.classList.add("is-dragging");
+      const sectionEl = dragStrip.closest<HTMLElement>("[data-cat-section]");
+      const slug = sectionEl?.dataset.catSection;
+      if (slug) pausedUntilByCat.set(slug, Date.now() + MANUAL_PAUSE_MS);
+    }
+    if (didDrag) {
+      dragStrip.scrollLeft = dragStartScrollLeft - dx;
+    }
+  };
+
+  const onPointerUp = () => {
+    if (!dragStrip) return;
+    if (didDrag) {
+      dragStrip.classList.remove("is-dragging");
+      suppressNextClickUntil = Date.now() + 250;
+    }
+    dragStrip = null;
+    didDrag = false;
+  };
+
+  window.addEventListener("pointermove", onPointerMove);
+  window.addEventListener("pointerup", onPointerUp);
+  window.addEventListener("pointercancel", onPointerUp);
+
+  // Pause auto-advance while hovering a category tile
+  container.addEventListener("pointerover", (ev) => {
+    const sec = (ev.target as HTMLElement | null)?.closest<HTMLElement>("[data-cat-section]");
+    if (sec?.dataset.catSection) hoveredCats.add(sec.dataset.catSection);
+  });
+  container.addEventListener("pointerout", (ev) => {
+    const sec = (ev.target as HTMLElement | null)?.closest<HTMLElement>("[data-cat-section]");
+    const related = ev.relatedTarget as HTMLElement | null;
+    if (sec?.dataset.catSection && (!related || !sec.contains(related))) {
+      hoveredCats.delete(sec.dataset.catSection);
+    }
+  });
+
+  // Staggered 20-second auto-advance across top 5 contenders per tile
+  const timers: number[] = [];
+  board.categories.forEach((cat, catIdx) => {
+    const cycleCount = Math.min(MAX_CYCLE_DEPTH, cat.contenders.length);
+    if (cycleCount <= 1) return;
+
+    const staggerMs = AUTO_ADVANCE_MS + ((catIdx * 2300) % AUTO_ADVANCE_MS);
+    const startTimer = window.setTimeout(() => {
+      const tick = () => {
+        if (document.hidden) return;
+        if (hoveredCats.has(cat.slug)) return;
+        const pausedUntil = pausedUntilByCat.get(cat.slug) ?? 0;
+        if (Date.now() < pausedUntil) return;
+
+        const current = selectedByCat.get(cat.slug) ?? 0;
+        const nextIdx = (current + 1) % cycleCount;
+        selectCategoryContender(cat.slug, nextIdx, true);
+      };
+      tick();
+      const intervalId = window.setInterval(tick, AUTO_ADVANCE_MS);
+      timers.push(intervalId);
+    }, staggerMs);
+    timers.push(startTimer);
+  });
+
+  registerRouteCleanup(() => {
+    window.removeEventListener("pointermove", onPointerMove);
+    window.removeEventListener("pointerup", onPointerUp);
+    window.removeEventListener("pointercancel", onPointerUp);
+    for (const id of timers) {
+      window.clearTimeout(id);
+      window.clearInterval(id);
+    }
+  });
+
   // Event delegation inside Cinema container so swapping hero contenders stays crisp and fast
   container.addEventListener("click", (ev) => {
+    if (Date.now() < suppressNextClickUntil) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      return;
+    }
+
     const target = ev.target as HTMLElement | null;
     if (!target) return;
 
@@ -285,26 +434,16 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     if (selectBtn) {
       const catSlug = selectBtn.dataset.selectCat!;
       const idx = Number(selectBtn.dataset.selectIdx ?? "0");
-      selectedByCat.set(catSlug, idx);
-      const catIdx = board.categories.findIndex((c) => c.slug === catSlug);
-      const cat = board.categories[catIdx];
-      const sectionEl = container.querySelector<HTMLElement>(`[data-cat-section="${catSlug}"]`);
-      if (cat && sectionEl) {
-        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, idx, booksExist);
-      }
+      pausedUntilByCat.set(catSlug, Date.now() + MANUAL_PAUSE_MS);
+      selectCategoryContender(catSlug, idx, false);
       return;
     }
 
     const resetBtn = target.closest<HTMLButtonElement>("button[data-reset-leader]");
     if (resetBtn) {
       const catSlug = resetBtn.dataset.resetLeader!;
-      selectedByCat.set(catSlug, 0);
-      const catIdx = board.categories.findIndex((c) => c.slug === catSlug);
-      const cat = board.categories[catIdx];
-      const sectionEl = container.querySelector<HTMLElement>(`[data-cat-section="${catSlug}"]`);
-      if (cat && sectionEl) {
-        sectionEl.innerHTML = renderCategoryBlockInner(cat, catIdx, 0, booksExist);
-      }
+      pausedUntilByCat.delete(catSlug);
+      selectCategoryContender(catSlug, 0, true);
       return;
     }
 

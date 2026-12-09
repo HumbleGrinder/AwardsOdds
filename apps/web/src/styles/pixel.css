@@ -892,16 +892,16 @@ h2.cat {
 
 .back-leader-btn {
   position: absolute;
-  top: 14px;
-  left: 16px;
-  z-index: 6;
-  background: #1b060f;
+  top: 10px;
+  right: 10px;
+  z-index: 7;
+  background: rgba(27, 6, 15, 0.92);
   color: var(--gold);
   border: 2px solid var(--gold);
   box-shadow: 3px 3px 0 #000;
   font-family: "Silkscreen", "Press Start 2P", monospace;
   font-size: 11px;
-  padding: 5px 10px;
+  padding: 4px 8px;
   cursor: pointer;
 }
 
@@ -910,11 +910,20 @@ h2.cat {
   color: #081c15;
 }
 
+.hero-top-left {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  right: 165px;
+  z-index: 5;
+  pointer-events: none;
+}
+
 .hero-bottom-left {
   position: absolute;
-  left: 20px;
-  bottom: 18px;
-  right: 240px;
+  left: 18px;
+  bottom: 16px;
+  right: 220px;
   z-index: 5;
 }
 
@@ -948,17 +957,23 @@ h2.cat {
 }
 
 .hero-name {
-  margin: 6px 0 2px;
+  margin: 0 0 3px;
   font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: clamp(16px, 2.2vw, 22px);
-  color: var(--txt);
-  text-shadow: 2px 2px 0 #000;
+  font-size: clamp(19px, 2.5vw, 26px);
+  line-height: 1.18;
+  color: #fff6fa;
+  text-shadow: 3px 3px 0 #000;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .hero-sub {
   margin: 0;
   color: var(--mut);
-  font-size: 19px;
+  font-size: 18px;
+  text-shadow: 2px 2px 0 #000;
 }
 
 .bookpill {
@@ -1006,6 +1021,17 @@ h2.cat {
   gap: 10px;
   overflow-x: auto;
   padding-bottom: 8px;
+  cursor: grab;
+  -webkit-overflow-scrolling: touch;
+}
+
+.contender-strip.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.contender-strip.is-dragging .scell {
+  pointer-events: none;
 }
 
 .scell {
@@ -1134,12 +1160,19 @@ h2.cat {
 
   .cinema-grid h2.cat {
     font-size: clamp(16px, 1.5vw, 19px);
+    line-height: 1.2;
+    min-height: 2.55em;
+    display: flex;
+    align-items: flex-end;
     padding-bottom: 5px;
   }
 
   .cinema-grid .cat-sub {
     margin: 4px 0 8px;
     font-size: 17px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .cinema-grid .hero-stage {
@@ -1148,6 +1181,12 @@ h2.cat {
     min-height: 210px;
     max-height: 230px;
     margin-bottom: 10px;
+  }
+
+  .cinema-grid .hero-top-left {
+    top: 14px;
+    left: 16px;
+    right: 150px;
   }
 
   .cinema-grid .hero-bottom-left {
@@ -1161,8 +1200,8 @@ h2.cat {
   }
 
   .cinema-grid .hero-name {
-    font-size: clamp(15px, 1.45vw, 18px);
-    margin: 4px 0 1px;
+    font-size: clamp(18px, 1.8vw, 22px);
+    margin: 0 0 2px;
   }
 
   .cinema-grid .hero-sub {
@@ -1201,6 +1240,8 @@ h2.cat {
 
   .cinema-grid h2.cat {
     font-size: clamp(14px, 1.15vw, 17px);
+    line-height: 1.22;
+    min-height: 2.55em;
   }
 
   .cinema-grid .cat-sub {
@@ -1208,15 +1249,21 @@ h2.cat {
   }
 
   .cinema-grid .hero-stage {
-    height: 206px;
-    min-height: 200px;
-    max-height: 214px;
+    height: 210px;
+    min-height: 204px;
+    max-height: 218px;
   }
 
   .cinema-grid .hero-portrait-box.is-photo,
   .cinema-grid .hero-poster-box {
     height: 84%;
     margin-right: 3.5%;
+  }
+
+  .cinema-grid .hero-top-left {
+    top: 12px;
+    left: 12px;
+    right: 136px;
   }
 
   .cinema-grid .hero-bottom-left {
@@ -1235,8 +1282,8 @@ h2.cat {
   }
 
   .cinema-grid .hero-name {
-    font-size: 14px;
-    line-height: 1.25;
+    font-size: clamp(16px, 1.35vw, 20px);
+    line-height: 1.18;
   }
 
   .cinema-grid .hero-sub {

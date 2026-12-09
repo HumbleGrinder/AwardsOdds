@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
 # =============================================================================
-# awardsodds.com v5.2 — One-Command Pi Update Script (`ao-update`)
+# awardsodds.com v5.2 — One-Command Pi Update, Sync & Rebuild Script (`ao-update`)
 # =============================================================================
-# Safely fast-forward pulls the current branch (e.g. `2027`) from origin, then
-# ONLY runs the follow-up steps whose files actually changed:
-#   - package.json / pnpm-workspace.yaml -> pnpm install (384 MB RAM cap)
-#   - supabase/migrations/*              -> pnpm db:migrate
-#   - deploy/pi/99-awardsodds-pi3.conf   -> reinstall conf.d + restart Postgres
-#
-# Installed as `/usr/local/bin/ao-update` by deploy/pi/setup-pi.sh so you can
-# run `ao-update` from any directory on the Pi.
+# Smoothly keeps the Pi in sync with GitHub without dirty-tree pull errors:
+#   1. Discards locally regenerated `apps/web/public/data/*` snapshots (Postgres
+#      is source of truth and `publish:data` regenerates them cleanly).
+#   2. Auto-commits any curated Pi edits (`apps/web/public/images/`,
+#      `publisher/media-manifest.json`, `collectors/markets.json`) so they are
+#      never lost or blocking pulls.
+#   3. Pulls with `--rebase origin/<branch>` and pushes any curated Pi commit.
+#   4. Runs only the follow-up steps whose files changed (`pnpm install`,
+#      `pnpm db:migrate`, `images:sync --db-only`, Python venv, Postgres conf).
+#   5. Optional `--publish`, `--build`, or `--serve` (publish + build + preview
+#      on `0.0.0.0:4173`).
 # =============================================================================
 set -euo pipefail
 
@@ -25,17 +28,25 @@ REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 CHECK_ONLY=0
 FORCE_STEPS=0
+DO_PUBLISH=0
+DO_BUILD=0
+DO_SERVE=0
+SERVE_PORT="${AWARDSODDS_PREVIEW_PORT:-4173}"
 
 usage() {
   cat <<'EOF'
 Usage: ao-update [options]
 
-Pulls the latest commits for the active branch (e.g. 2027) and runs any needed
-dependency, migration, or Postgres config updates automatically.
+Pulls the latest commits for the active branch (e.g. 2027), cleanly handles
+Pi-generated snapshots & curated Admin UI edits, and runs any needed
+dependency, migration, or manifest updates automatically.
 
 Options:
   --check     Fetch and show incoming commits without modifying local files
-  --force     Re-run pnpm install and db:migrate even if already up to date
+  --force     Re-run pnpm install, db:migrate, and media manifest sync
+  --publish   Run `pnpm publish:data` after updating
+  --build     Run `pnpm build` after updating
+  --serve     Run publish + build + launch preview server on 0.0.0.0:4173
   -h, --help  Show this help text
 EOF
 }
@@ -46,6 +57,12 @@ while [[ $# -gt 0 ]]; do
       CHECK_ONLY=1; shift ;;
     --force)
       FORCE_STEPS=1; shift ;;
+    --publish)
+      DO_PUBLISH=1; shift ;;
+    --build)
+      DO_BUILD=1; shift ;;
+    --serve)
+      DO_PUBLISH=1; DO_BUILD=1; DO_SERVE=1; shift ;;
     -h|--help)
       usage; exit 0 ;;
     *)
@@ -82,22 +99,46 @@ if [[ "${CHECK_ONLY}" -eq 1 ]]; then
   exit 0
 fi
 
+# 0a. Discard generated static JSON snapshots (Postgres + publish:data owns these)
+if [[ -n "$(git status --porcelain apps/web/public/data)" ]]; then
+  echo "[ao-update] Resetting locally regenerated apps/web/public/data/* snapshots..."
+  git checkout -- apps/web/public/data/ 2>/dev/null || true
+  git clean -fd apps/web/public/data/ >/dev/null 2>&1 || true
+fi
+
+# 0b. Auto-commit curated Pi edits (Admin UI images, media-manifest.json, markets.json)
+CURATED_COMMITTED=0
+if [[ -n "$(git status --porcelain apps/web/public/images publisher/media-manifest.json collectors/markets.json 2>/dev/null)" ]]; then
+  echo "[ao-update] Auto-committing curated Pi media/alias edits..."
+  git add apps/web/public/images publisher/media-manifest.json collectors/markets.json 2>/dev/null || true
+  if ! git diff --cached --quiet; then
+    git commit -m "chore(pi): save curated images and manifest edits"
+    CURATED_COMMITTED=1
+  fi
+fi
+
+# 0c. Refuse only if unexpected code files have uncommitted edits
 if [[ -n "$(git status --porcelain)" ]]; then
-  echo "[ao-update] Refusing to pull: working tree has local uncommitted changes:" >&2
+  echo "[ao-update] Refusing to pull: unexpected local uncommitted changes:" >&2
   git status -s >&2
-  echo "[ao-update] Commit, stash, or discard local changes first." >&2
+  echo "[ao-update] Commit, stash, or discard these changes first." >&2
   exit 1
 fi
 
 CHANGED_FILES=""
-if [[ "${OLD_HEAD}" == "${REMOTE_HEAD}" ]]; then
+CURRENT_HEAD="$(git rev-parse HEAD)"
+if [[ "${CURRENT_HEAD}" == "${REMOTE_HEAD}" ]]; then
   echo "[ao-update] Already up to date ($(git rev-parse --short HEAD))."
 else
-  echo "[ao-update] Pulling updates:"
-  git log --oneline "${OLD_HEAD}..${REMOTE_HEAD}"
-  git pull --ff-only origin "${BRANCH}"
+  echo "[ao-update] Rebasing onto origin/${BRANCH}..."
+  git pull --rebase origin "${BRANCH}"
   NEW_HEAD="$(git rev-parse HEAD)"
   CHANGED_FILES="$(git diff --name-only "${OLD_HEAD}" "${NEW_HEAD}")"
+fi
+
+if [[ "${CURATED_COMMITTED}" -eq 1 ]]; then
+  echo "[ao-update] Pushing curated Pi edits to origin/${BRANCH}..."
+  git push origin "${BRANCH}"
 fi
 
 # 1. Reinstall Node deps only if package manifests changed (or --force)
@@ -149,4 +190,20 @@ if [[ -f "${REPO_ROOT}/.env" ]] && command -v pg_isready >/dev/null 2>&1; then
   "${SCRIPT_DIR}/healthcheck.sh" --quiet && echo "[ao-update] Healthcheck OK (all 9 tables healthy)."
 fi
 
+# 6. Optional publish / build / preview server
+if [[ "${DO_PUBLISH}" -eq 1 ]]; then
+  echo "[ao-update] Publishing fresh static snapshots from Postgres..."
+  pnpm publish:data
+fi
+
+if [[ "${DO_BUILD}" -eq 1 ]]; then
+  echo "[ao-update] Building web app (NODE_OPTIONS='${NODE_OPTIONS}')..."
+  pnpm build
+fi
+
 echo "[ao-update] Done. Now at $(git rev-parse --short HEAD) on branch '${BRANCH}'."
+
+if [[ "${DO_SERVE}" -eq 1 ]]; then
+  echo "[ao-update] Launching preview server on http://0.0.0.0:${SERVE_PORT} (Ctrl+C to stop)..."
+  exec pnpm --filter web preview -- --host 0.0.0.0 --port "${SERVE_PORT}"
+fi

@@ -257,8 +257,9 @@
     },
     "fatherland-2026-film": {
       "name": "Fatherland (2026 Film)",
-      "status": "not_found",
-      "fetchedAt": "2026-12-09T02:19:43.897Z"
+      "status": "manual",
+      "fetchedAt": "2026-12-09T03:37:27.449Z",
+      "path": "/images/movies/fatherland-2026-film.jpg"
     },
     "fjord": {
       "tmdbId": 1401459,

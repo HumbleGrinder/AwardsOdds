@@ -1,6 +1,36 @@
 {
   "version": 1,
   "movies": {
+    "14th": {
+      "tmdbId": 1732479,
+      "name": "14th",
+      "matchedName": "14TH",
+      "releaseDate": "2026-11-27",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:36.510Z",
+      "path": "/images/movies/14th.jpg",
+      "tmdbFilePath": "/h8X0aPUFVRFyBQjjxdAKnrt5fcw.jpg"
+    },
+    "1949-fatherland": {
+      "tmdbId": 1437696,
+      "name": "1949 / Fatherland",
+      "matchedName": "Fatherland",
+      "releaseDate": "2026-06-19",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:37.902Z",
+      "path": "/images/movies/1949-fatherland.jpg",
+      "tmdbFilePath": "/nvTclCxmG4wGCAAxKUxW9ytQrzc.jpg"
+    },
+    "28-years-later-the-bone-temple": {
+      "tmdbId": 1272837,
+      "name": "28 Years Later: The Bone Temple",
+      "matchedName": "28 Years Later: The Bone Temple",
+      "releaseDate": "2026-01-14",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:38.391Z",
+      "path": "/images/movies/28-years-later-the-bone-temple.jpg",
+      "tmdbFilePath": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg"
+    },
     "all-of-a-sudden": {
       "tmdbId": 1476614,
       "name": "All of a Sudden",
@@ -10,6 +40,26 @@
       "fetchedAt": "2026-12-09T00:25:56.745Z",
       "path": "/images/movies/all-of-a-sudden.jpg",
       "tmdbFilePath": "/kFD1vl6FPt8heIIgFiAyIbZqrYh.jpg"
+    },
+    "american-doctor": {
+      "tmdbId": 1596332,
+      "name": "American Doctor",
+      "matchedName": "American Doctor",
+      "releaseDate": "2026-08-14",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:38.891Z",
+      "path": "/images/movies/american-doctor.jpg",
+      "tmdbFilePath": "/5yRLsslzgs8FjhZO6UsyTPYqavz.jpg"
+    },
+    "angh": {
+      "tmdbId": 1460933,
+      "name": "Angh",
+      "matchedName": "Angh",
+      "releaseDate": "2026-09-13",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:39.363Z",
+      "path": "/images/movies/angh.jpg",
+      "tmdbFilePath": "/jkmdnLSOV5Bdc9VtCezvZp4Uexz.jpg"
     },
     "artificial": {
       "tmdbId": 1492198,
@@ -31,6 +81,16 @@
       "path": "/images/movies/avengers-doomsday.jpg",
       "tmdbFilePath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
     },
+    "backrooms": {
+      "tmdbId": 1083381,
+      "name": "Backrooms",
+      "matchedName": "Backrooms",
+      "releaseDate": "2026-05-27",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:39.809Z",
+      "path": "/images/movies/backrooms.jpg",
+      "tmdbFilePath": "/sXrAzKMrExpggcwoEwcpn8NDm4k.jpg"
+    },
     "behemoth": {
       "tmdbId": 1452168,
       "name": "Behemoth!",
@@ -40,6 +100,41 @@
       "fetchedAt": "2026-12-09T00:25:58.997Z",
       "path": "/images/movies/behemoth.jpg",
       "tmdbFilePath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+    },
+    "being-heumann": {
+      "tmdbId": 1050981,
+      "name": "Being Heumann",
+      "matchedName": "Being Heumann",
+      "releaseDate": "2026-11-06",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:40.249Z",
+      "path": "/images/movies/being-heumann.jpg",
+      "tmdbFilePath": "/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg"
+    },
+    "bitter-christmas": {
+      "tmdbId": 1088548,
+      "name": "Bitter Christmas",
+      "matchedName": "Bitter Christmas",
+      "releaseDate": "2026-03-20",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:40.818Z",
+      "path": "/images/movies/bitter-christmas.jpg",
+      "tmdbFilePath": "/kiPGcHX0YT49nrab76G0bqw3gHW.jpg"
+    },
+    "by-any-means-by-any-means": {
+      "tmdbId": 1380417,
+      "name": "By Any Means - By Any Means",
+      "matchedName": "By Any Means",
+      "releaseDate": "2026-09-02",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:41.270Z",
+      "path": "/images/movies/by-any-means-by-any-means.jpg",
+      "tmdbFilePath": "/hxTjCfEmZJFAPW8h5S3tDQNaBi8.jpg"
+    },
+    "chains-of-love-wuthering-heights": {
+      "name": "Chains of Love - Wuthering Heights",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:41.726Z"
     },
     "clarissa": {
       "tmdbId": 1630464,
@@ -51,6 +146,16 @@
       "path": "/images/movies/clarissa.jpg",
       "tmdbFilePath": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg"
     },
+    "clayface": {
+      "tmdbId": 1400940,
+      "name": "Clayface",
+      "matchedName": "Clayface",
+      "releaseDate": "2026-10-19",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:41.934Z",
+      "path": "/images/movies/clayface.jpg",
+      "tmdbFilePath": "/mP4XfTSMBcJgUS9wJLL9xOg1Knv.jpg"
+    },
     "club-kid": {
       "tmdbId": 1585239,
       "name": "Club Kid",
@@ -60,6 +165,26 @@
       "fetchedAt": "2026-12-09T00:25:59.911Z",
       "path": "/images/movies/club-kid.jpg",
       "tmdbFilePath": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+    },
+    "coward": {
+      "tmdbId": 1437981,
+      "name": "Coward",
+      "matchedName": "Coward",
+      "releaseDate": "2026-10-21",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:42.386Z",
+      "path": "/images/movies/coward.jpg",
+      "tmdbFilePath": "/zygWvA3i0ji1tOfjT2va8mRP6rN.jpg"
+    },
+    "coyote-vs-acme": {
+      "tmdbId": 1204680,
+      "name": "Coyote vs. Acme",
+      "matchedName": "Coyote vs. Acme",
+      "releaseDate": "2026-08-20",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:42.932Z",
+      "path": "/images/movies/coyote-vs-acme.jpg",
+      "tmdbFilePath": "/7zNmJP6z6mDAp4LouacYkGSBUQv.jpg"
     },
     "cry-to-heaven": {
       "tmdbId": 1413113,
@@ -110,6 +235,16 @@
       "path": "/images/movies/elsinore.jpg",
       "tmdbFilePath": "/tWhfBy9ErHWao8t1FFZpinXWUzg.jpg"
     },
+    "everest-the-other-side": {
+      "tmdbId": 1603262,
+      "name": "Everest: The Other Side",
+      "matchedName": "Everest: The Other Side",
+      "releaseDate": "2026-10-29",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:43.360Z",
+      "path": "/images/movies/everest-the-other-side.jpg",
+      "tmdbFilePath": "/yE86EFh0niJM9W84NWbR7s9VoT3.jpg"
+    },
     "fatherland": {
       "tmdbId": 1437696,
       "name": "Fatherland",
@@ -119,6 +254,11 @@
       "fetchedAt": "2026-12-09T00:26:01.378Z",
       "path": "/images/movies/fatherland.jpg",
       "tmdbFilePath": "/nvTclCxmG4wGCAAxKUxW9ytQrzc.jpg"
+    },
+    "fatherland-2026-film": {
+      "name": "Fatherland (2026 Film)",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:43.897Z"
     },
     "fjord": {
       "tmdbId": 1401459,
@@ -140,6 +280,76 @@
       "path": "/images/movies/fjording.jpg",
       "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg"
     },
+    "forgotten-island": {
+      "tmdbId": 1465063,
+      "name": "Forgotten Island",
+      "matchedName": "Forgotten Island",
+      "releaseDate": "2026-09-10",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:44.105Z",
+      "path": "/images/movies/forgotten-island.jpg",
+      "tmdbFilePath": "/2Y4rWX8eBXWqpa1Ty2n4t9oACHz.jpg"
+    },
+    "godzilla-minus-zero": {
+      "tmdbId": 1381071,
+      "name": "Godzilla Minus Zero",
+      "matchedName": "Godzilla Minus Zero",
+      "releaseDate": "2026-11-03",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:44.579Z",
+      "path": "/images/movies/godzilla-minus-zero.jpg",
+      "tmdbFilePath": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg"
+    },
+    "growth-of-the-soil": {
+      "tmdbId": 1729732,
+      "name": "Growth of the Soil",
+      "matchedName": "Growth of the Soil",
+      "releaseDate": "2026-10-27",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:45.048Z",
+      "path": "/images/movies/growth-of-the-soil.jpg",
+      "tmdbFilePath": "/5Gcdlpf1a3KMe0ANL1ZT8mKDOqj.jpg"
+    },
+    "hoppers": {
+      "tmdbId": 1327819,
+      "name": "Hoppers",
+      "matchedName": "Hoppers",
+      "releaseDate": "2026-03-04",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:45.514Z",
+      "path": "/images/movies/hoppers.jpg",
+      "tmdbFilePath": "/6M170ISCzxx5CYUMjIRyzIEv8CO.jpg"
+    },
+    "how-to-write-a-song-about-you-power-ballad": {
+      "name": "How to Write a Song About You - Power Ballad",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:46.152Z"
+    },
+    "i-knew-it-i-knew-you": {
+      "tmdbId": 45485,
+      "name": "I Knew It, I Knew You",
+      "matchedName": "I Knew It Was You: Rediscovering John Cazale",
+      "releaseDate": "2009-01-16",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:46.387Z",
+      "path": "/images/movies/i-knew-it-i-knew-you.jpg",
+      "tmdbFilePath": "/a3FMRKYasJQxc3Q5RCLSJjA1rf7.jpg"
+    },
+    "i-knew-it-i-knew-you-toy-story-5": {
+      "name": "I Knew It, I Knew You - Toy Story 5",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:47.256Z"
+    },
+    "i-love-boosters": {
+      "tmdbId": 1227877,
+      "name": "I Love Boosters",
+      "matchedName": "I Love Boosters",
+      "releaseDate": "2026-05-21",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:47.473Z",
+      "path": "/images/movies/i-love-boosters.jpg",
+      "tmdbFilePath": "/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg"
+    },
     "i-play-rocky": {
       "tmdbId": 1286656,
       "name": "I Play Rocky",
@@ -159,6 +369,16 @@
       "fetchedAt": "2026-12-09T00:26:02.262Z",
       "path": "/images/movies/ink.jpg",
       "tmdbFilePath": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg"
+    },
+    "iron-boy": {
+      "tmdbId": 947493,
+      "name": "Iron Boy",
+      "matchedName": "Iron Boy",
+      "releaseDate": "2026-10-14",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:47.944Z",
+      "path": "/images/movies/iron-boy.jpg",
+      "tmdbFilePath": "/aXNm7mgW22mxCSwSV7i7GHjy6Ga.jpg"
     },
     "josephine": {
       "tmdbId": 1299329,
@@ -180,6 +400,38 @@
       "path": "/images/movies/la-bola-negra.jpg",
       "tmdbFilePath": "/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg"
     },
+    "la-nieve": {
+      "tmdbId": 1598660,
+      "name": "La Nieve",
+      "matchedName": "La Nieve",
+      "status": "missing_image",
+      "fetchedAt": "2026-12-09T02:19:48.391Z"
+    },
+    "la-nieve-la-bola-negra": {
+      "name": "La Nieve - La Bola Negra",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:48.800Z"
+    },
+    "la-nieve-the-black-ball": {
+      "name": "La Nieve - The Black Ball",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:49.013Z"
+    },
+    "let-me-sell-you-a-dream-musk": {
+      "name": "Let Me Sell You a Dream - Musk",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:49.235Z"
+    },
+    "madden": {
+      "tmdbId": 1131943,
+      "name": "Madden",
+      "matchedName": "Madden",
+      "releaseDate": "2026-11-18",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:49.462Z",
+      "path": "/images/movies/madden.jpg",
+      "tmdbFilePath": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg"
+    },
     "michael": {
       "tmdbId": 936075,
       "name": "Michael",
@@ -189,6 +441,36 @@
       "fetchedAt": "2026-12-09T00:26:03.257Z",
       "path": "/images/movies/michael.jpg",
       "tmdbFilePath": "/3Qud19bBUrrJAzy0Ilm8gRJlJXP.jpg"
+    },
+    "midday-meal": {
+      "tmdbId": 1759177,
+      "name": "Midday Meal",
+      "matchedName": "Midday Meal",
+      "releaseDate": "2026-10-09",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:50.054Z",
+      "path": "/images/movies/midday-meal.jpg",
+      "tmdbFilePath": "/lBbCi71qH8vsozzuozCoxH9K19B.jpg"
+    },
+    "minions-monsters": {
+      "tmdbId": 1315772,
+      "name": "Minions & Monsters",
+      "matchedName": "Minions & Monsters",
+      "releaseDate": "2026-06-24",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:50.503Z",
+      "path": "/images/movies/minions-monsters.jpg",
+      "tmdbFilePath": "/sO3O1szSYuXLwtkobU5TExQ6Wfa.jpg"
+    },
+    "minotaur": {
+      "tmdbId": 848700,
+      "name": "Minotaur",
+      "matchedName": "Minotaur",
+      "releaseDate": "2026-10-14",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:51.059Z",
+      "path": "/images/movies/minotaur.jpg",
+      "tmdbFilePath": "/obFk0qDpxsYNOUaHXnyYTPTLido.jpg"
     },
     "misty-green": {
       "tmdbId": 1381221,
@@ -200,6 +482,36 @@
       "path": "/images/movies/misty-green.jpg",
       "tmdbFilePath": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg"
     },
+    "musk": {
+      "tmdbId": 1096228,
+      "name": "Musk",
+      "matchedName": "Musk",
+      "releaseDate": "2026-10-09",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:51.909Z",
+      "path": "/images/movies/musk.jpg",
+      "tmdbFilePath": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg"
+    },
+    "naza": {
+      "tmdbId": 1755291,
+      "name": "NAZA",
+      "matchedName": "NAZA",
+      "releaseDate": "2026-09-25",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:52.450Z",
+      "path": "/images/movies/naza.jpg",
+      "tmdbFilePath": "/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg"
+    },
+    "nuisance-bear": {
+      "tmdbId": 1595210,
+      "name": "Nuisance Bear",
+      "matchedName": "Nuisance Bear",
+      "releaseDate": "2026-11-06",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:52.917Z",
+      "path": "/images/movies/nuisance-bear.jpg",
+      "tmdbFilePath": "/fSV9UNoa0zS3UAKwSWBJuG0YHMw.jpg"
+    },
     "obsession": {
       "tmdbId": 1339713,
       "name": "Obsession",
@@ -209,6 +521,31 @@
       "fetchedAt": "2026-12-09T00:26:03.710Z",
       "path": "/images/movies/obsession.jpg",
       "tmdbFilePath": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
+    },
+    "once-upon-a-time-in-harlem": {
+      "tmdbId": 1596300,
+      "name": "Once Upon a Time in Harlem",
+      "matchedName": "Once Upon a Time in Harlem",
+      "releaseDate": "2026-10-16",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:53.435Z",
+      "path": "/images/movies/once-upon-a-time-in-harlem.jpg",
+      "tmdbFilePath": "/qHYA58sAbkHCGAztm5EZgSozQSZ.jpg"
+    },
+    "one-in-a-million": {
+      "tmdbId": 1596295,
+      "name": "One in a Million",
+      "matchedName": "One in a Million",
+      "releaseDate": "2026-10-21",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:53.914Z",
+      "path": "/images/movies/one-in-a-million.jpg",
+      "tmdbFilePath": "/qWo7cco1odg9IKob0x1aVtuOCLW.jpg"
+    },
+    "one-right-here-maserati-the-brothers": {
+      "name": "One Right Here - Maserati: The Brothers",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:54.415Z"
     },
     "paper-tiger": {
       "tmdbId": 1381273,
@@ -250,6 +587,26 @@
       "path": "/images/movies/project-hail-mary.jpg",
       "tmdbFilePath": "/yihdXomYb5kTeSivtFndMy5iDmf.jpg"
     },
+    "ray-gunn": {
+      "tmdbId": 940009,
+      "name": "Ray Gunn",
+      "matchedName": "Ray Gunn",
+      "releaseDate": "2026-12-02",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:54.650Z",
+      "path": "/images/movies/ray-gunn.jpg",
+      "tmdbFilePath": "/qXexEAo999wlEp5rMsFnVSRaTSM.jpg"
+    },
+    "rehearsals-for-a-revolution": {
+      "tmdbId": 1666864,
+      "name": "Rehearsals for a Revolution",
+      "matchedName": "Rehearsals for a Revolution",
+      "releaseDate": "2026-12-09",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:55.311Z",
+      "path": "/images/movies/rehearsals-for-a-revolution.jpg",
+      "tmdbFilePath": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg"
+    },
     "rose": {
       "tmdbId": 1176962,
       "name": "Rose",
@@ -259,6 +616,11 @@
       "fetchedAt": "2026-12-09T00:26:05.473Z",
       "path": "/images/movies/rose.jpg",
       "tmdbFilePath": "/sNie7BSBbckJiJWDXr0GN4QenBs.jpg"
+    },
+    "runway-the-devil-wears-prada-2": {
+      "name": "Runway - The Devil Wears Prada 2",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:55.872Z"
     },
     "saturn-return": {
       "tmdbId": 977548,
@@ -280,6 +642,56 @@
       "path": "/images/movies/sense-and-sensibility.jpg",
       "tmdbFilePath": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg"
     },
+    "shame-and-money": {
+      "tmdbId": 1553591,
+      "name": "Shame and Money",
+      "matchedName": "Shame and Money",
+      "releaseDate": "2026-09-24",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:56.087Z",
+      "path": "/images/movies/shame-and-money.jpg",
+      "tmdbFilePath": "/y8JaObMxwWcvvTKOqD65k0ktmdG.jpg"
+    },
+    "shaun-the-sheep-the-beast-of-mossy-bottom": {
+      "tmdbId": 1477104,
+      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "matchedName": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "releaseDate": "2026-09-17",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:56.689Z",
+      "path": "/images/movies/shaun-the-sheep-the-beast-of-mossy-bottom.jpg",
+      "tmdbFilePath": "/6ReTG7UXUOdnjkuXwuqgqUDE4YS.jpg"
+    },
+    "sheep-in-the-box": {
+      "tmdbId": 1553969,
+      "name": "Sheep in the Box",
+      "matchedName": "Sheep in the Box",
+      "releaseDate": "2026-05-29",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:57.246Z",
+      "path": "/images/movies/sheep-in-the-box.jpg",
+      "tmdbFilePath": "/9rOCIYYT8Q76FHgl3Nm5ofuc6TQ.jpg"
+    },
+    "spider-man-brand-new-day": {
+      "tmdbId": 969681,
+      "name": "Spider-Man: Brand New Day",
+      "matchedName": "Spider-Man: Brand New Day",
+      "releaseDate": "2026-07-29",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:57.831Z",
+      "path": "/images/movies/spider-man-brand-new-day.jpg",
+      "tmdbFilePath": "/ghF1JYv7P5BgWHYfq9dqhqqNfz8.jpg"
+    },
+    "tangles": {
+      "tmdbId": 1316999,
+      "name": "Tangles",
+      "matchedName": "Tangles",
+      "releaseDate": "2026-11-27",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:58.391Z",
+      "path": "/images/movies/tangles.jpg",
+      "tmdbFilePath": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg"
+    },
     "teenage-sex-and-death-at-camp-miasma": {
       "tmdbId": 1240889,
       "name": "Teenage Sex and Death at Camp Miasma",
@@ -300,6 +712,26 @@
       "path": "/images/movies/the-adventures-of-cliff-booth.jpg",
       "tmdbFilePath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
+    "the-better-part-of-bravery": {
+      "name": "The Better Part of Bravery",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:58.903Z"
+    },
+    "the-better-part-of-bravery-wildwood": {
+      "name": "The Better Part of Bravery - Wildwood",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:19:59.118Z"
+    },
+    "the-black-ball-la-bola-negra": {
+      "tmdbId": 1422041,
+      "name": "The Black Ball / La Bola Negra",
+      "matchedName": "LA BOLA NEGRA",
+      "releaseDate": "2026-09-25",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:59.364Z",
+      "path": "/images/movies/the-black-ball-la-bola-negra.jpg",
+      "tmdbFilePath": "/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg"
+    },
     "the-debut": {
       "tmdbId": 1391239,
       "name": "The Debut",
@@ -309,6 +741,16 @@
       "fetchedAt": "2026-12-09T00:26:07.493Z",
       "path": "/images/movies/the-debut.jpg",
       "tmdbFilePath": "/5CZdxLiBpYMBXwo0rur6YzZTVP4.jpg"
+    },
+    "the-devil-wears-prada-2": {
+      "tmdbId": 1314481,
+      "name": "The Devil Wears Prada 2",
+      "matchedName": "The Devil Wears Prada 2",
+      "releaseDate": "2026-04-29",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:19:59.880Z",
+      "path": "/images/movies/the-devil-wears-prada-2.jpg",
+      "tmdbFilePath": "/xTI42pmsP5EDnvsNJPEDubwWBQO.jpg"
     },
     "the-drama": {
       "tmdbId": 1325734,
@@ -320,6 +762,26 @@
       "path": "/images/movies/the-drama.jpg",
       "tmdbFilePath": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg"
     },
+    "the-dreamed-adventure": {
+      "tmdbId": 1013822,
+      "name": "The Dreamed Adventure",
+      "matchedName": "The Dreamed Adventure",
+      "releaseDate": "2026-07-15",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:00.499Z",
+      "path": "/images/movies/the-dreamed-adventure.jpg",
+      "tmdbFilePath": "/aBMXdeDWHIPbgurrFMU6zfqgTgW.jpg"
+    },
+    "the-end-of-oak-street": {
+      "tmdbId": 1101383,
+      "name": "The End of Oak Street",
+      "matchedName": "The End of Oak Street",
+      "releaseDate": "2026-08-12",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:01.057Z",
+      "path": "/images/movies/the-end-of-oak-street.jpg",
+      "tmdbFilePath": "/3SifFCwwFzXdU1Ew0nA4Z92Bs15.jpg"
+    },
     "the-invite": {
       "tmdbId": 950028,
       "name": "The Invite",
@@ -330,6 +792,36 @@
       "path": "/images/movies/the-invite.jpg",
       "tmdbFilePath": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
     },
+    "the-man-i-love": {
+      "tmdbId": 1783208,
+      "name": "The Man I Love",
+      "matchedName": "The Man I Love",
+      "releaseDate": "2026-10-15",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:01.533Z",
+      "path": "/images/movies/the-man-i-love.jpg",
+      "tmdbFilePath": "/eXLsY7DjFeTnIJUdfvevARnaWL5.jpg"
+    },
+    "the-mandalorian-and-grogu": {
+      "tmdbId": 1228710,
+      "name": "The Mandalorian and Grogu",
+      "matchedName": "The Mandalorian and Grogu",
+      "releaseDate": "2026-05-20",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:02.009Z",
+      "path": "/images/movies/the-mandalorian-and-grogu.jpg",
+      "tmdbFilePath": "/fsSMj6TJ6qtMnpg6UIw8TzUeEyE.jpg"
+    },
+    "the-mosquito-bowl": {
+      "tmdbId": 1458300,
+      "name": "The Mosquito Bowl",
+      "matchedName": "The Mosquito Bowl",
+      "releaseDate": "2026-10-29",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:02.529Z",
+      "path": "/images/movies/the-mosquito-bowl.jpg",
+      "tmdbFilePath": "/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg"
+    },
     "the-odyssey": {
       "tmdbId": 1368337,
       "name": "The Odyssey",
@@ -339,6 +831,21 @@
       "fetchedAt": "2026-12-08T22:52:59.663Z",
       "path": "/images/movies/the-odyssey.jpg",
       "tmdbFilePath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    "the-saddest-song-artificial": {
+      "name": "The Saddest Song - Artificial",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:02.976Z"
+    },
+    "the-sheep-detectives": {
+      "tmdbId": 1301421,
+      "name": "The Sheep Detectives",
+      "matchedName": "The Sheep Detectives",
+      "releaseDate": "2026-04-30",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:03.182Z",
+      "path": "/images/movies/the-sheep-detectives.jpg",
+      "tmdbFilePath": "/6QtL9rl3Zb4d8qW6EJ4qO5hSSfU.jpg"
     },
     "the-social-reckoning": {
       "tmdbId": 1281331,
@@ -360,6 +867,26 @@
       "path": "/images/movies/the-whisper-man.jpg",
       "tmdbFilePath": "/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg"
     },
+    "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out": {
+      "name": "This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:03.640Z"
+    },
+    "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out-the-debut": {
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - The Debut",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:03.845Z"
+    },
+    "to-hold-a-mountain": {
+      "tmdbId": 1596276,
+      "name": "To Hold a Mountain",
+      "matchedName": "To Hold a Mountain",
+      "releaseDate": "2026-11-20",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:04.041Z",
+      "path": "/images/movies/to-hold-a-mountain.jpg",
+      "tmdbFilePath": "/aQZIVIjqmxUe4nYP0BVEjlcfNXt.jpg"
+    },
     "tony": {
       "tmdbId": 1329016,
       "name": "Tony",
@@ -369,6 +896,11 @@
       "fetchedAt": "2026-12-09T00:26:08.387Z",
       "path": "/images/movies/tony.jpg",
       "tmdbFilePath": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg"
+    },
+    "too-much-to-ask-ray-gunn": {
+      "name": "Too Much to Ask - Ray Gunn",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:04.564Z"
     },
     "toy-story-5": {
       "tmdbId": 1084244,
@@ -380,6 +912,16 @@
       "path": "/images/movies/toy-story-5.jpg",
       "tmdbFilePath": "/pxG26JdyuiDvJbSoucknaFiLeZD.jpg"
     },
+    "unabomber": {
+      "tmdbId": 1492640,
+      "name": "UNABOMBER",
+      "matchedName": "UNABOMBER",
+      "releaseDate": "2026-09-25",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:04.769Z",
+      "path": "/images/movies/unabomber.jpg",
+      "tmdbFilePath": "/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg"
+    },
     "werwulf": {
       "tmdbId": 1421903,
       "name": "Werwulf",
@@ -389,6 +931,41 @@
       "fetchedAt": "2026-12-08T22:53:00.495Z",
       "path": "/images/movies/werwulf.jpg",
       "tmdbFilePath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
+    },
+    "whalefall": {
+      "tmdbId": 1255833,
+      "name": "Whalefall",
+      "matchedName": "Whalefall",
+      "releaseDate": "2026-10-14",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:05.250Z",
+      "path": "/images/movies/whalefall.jpg",
+      "tmdbFilePath": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+    },
+    "when-im-home": {
+      "tmdbId": 1576747,
+      "name": "When I’m Home",
+      "matchedName": "Ask Me When I’m Coming Home",
+      "releaseDate": "2025-11-02",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:05.672Z",
+      "path": "/images/movies/when-im-home.jpg",
+      "tmdbFilePath": "/8eFRWsupWbWPHgslt4NtkUza1XM.jpg"
+    },
+    "when-im-home-the-odyssey": {
+      "name": "When I'm Home - The Odyssey",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:06.103Z"
+    },
+    "wicker": {
+      "tmdbId": 1195803,
+      "name": "Wicker",
+      "matchedName": "Wicker",
+      "releaseDate": "2026-01-21",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:06.310Z",
+      "path": "/images/movies/wicker.jpg",
+      "tmdbFilePath": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg"
     },
     "wild-horse-nine": {
       "tmdbId": 891621,
@@ -410,6 +987,26 @@
       "path": "/images/movies/wildwood.jpg",
       "tmdbFilePath": "/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg"
     },
+    "woman-unknown": {
+      "tmdbId": 1511780,
+      "name": "Woman Unknown",
+      "matchedName": "Woman Unknown",
+      "releaseDate": "2027-02-04",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:06.750Z",
+      "path": "/images/movies/woman-unknown.jpg",
+      "tmdbFilePath": "/gDiRHOPdiqAd5Otjm9Y1XKYIRsH.jpg"
+    },
+    "wuthering-heights": {
+      "tmdbId": 1316092,
+      "name": "Wuthering Heights",
+      "matchedName": "“Wuthering Heights”",
+      "releaseDate": "2026-02-11",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:07.321Z",
+      "path": "/images/movies/wuthering-heights.jpg",
+      "tmdbFilePath": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg"
+    },
     "you-can-see-everything": {
       "tmdbId": 1765072,
       "name": "You Can See Everything",
@@ -419,6 +1016,16 @@
       "fetchedAt": "2026-12-09T00:26:09.792Z",
       "path": "/images/movies/you-can-see-everything.jpg",
       "tmdbFilePath": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
+    },
+    "your-god-is-sleeping": {
+      "name": "Your God is Sleeping",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:07.764Z"
+    },
+    "your-god-is-sleeping-behemoth": {
+      "name": "Your God is Sleeping - Behemoth!",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:07.973Z"
     },
     "your-mother-your-mother-your-mother": {
       "tmdbId": 1437396,
@@ -747,6 +1354,15 @@
       "path": "/images/people/guy-pearce.jpg",
       "tmdbFilePath": "/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
     },
+    "hannah-einbinder": {
+      "tmdbId": 2559506,
+      "name": "Hannah Einbinder",
+      "matchedName": "Hannah Einbinder",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T02:20:08.198Z",
+      "path": "/images/people/hannah-einbinder.jpg",
+      "tmdbFilePath": "/iWMeyJAghUYP3zxmOxzcYLU5G8Z.jpg"
+    },
     "inde-navarrette": {
       "tmdbId": 2638587,
       "name": "Inde Navarrette",
@@ -810,11 +1426,15 @@
       "path": "/images/people/javier-calvo.jpg",
       "tmdbFilePath": "/4XfEHAholH6DI1flBpQDHYGSC1l.jpg"
     },
+    "javier-calvo-and-javier-ambrossi": {
+      "name": "Javier Calvo & Javier Ambrossi",
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:08.459Z"
+    },
     "javier-calvo-javier-ambrossi": {
       "name": "Javier Calvo & Javier Ambrossi",
-      "status": "manual",
-      "fetchedAt": "2026-12-09T00:52:57.494Z",
-      "path": "/images/people/javier-calvo-javier-ambrossi.jpg"
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:08.693Z"
     },
     "jeon-do-yeon": {
       "tmdbId": 20737,
@@ -1124,15 +1744,13 @@
     },
     "nathan-fielder-and-lance-oppenheim": {
       "name": "Nathan Fielder & Lance Oppenheim",
-      "status": "manual",
-      "fetchedAt": "2026-12-09T00:53:25.824Z",
-      "path": "/images/people/nathan-fielder-and-lance-oppenheim.jpg"
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:08.898Z"
     },
     "nathan-fielder-lance-oppenheim": {
       "name": "Nathan Fielder & Lance Oppenheim",
-      "status": "manual",
-      "fetchedAt": "2026-12-09T00:53:41.231Z",
-      "path": "/images/people/nathan-fielder-lance-oppenheim.jpg"
+      "status": "not_found",
+      "fetchedAt": "2026-12-09T02:20:09.079Z"
     },
     "olivia-colman": {
       "tmdbId": 39187,

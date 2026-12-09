@@ -31,7 +31,9 @@ FORCE_STEPS=0
 DO_PUBLISH=0
 DO_BUILD=0
 DO_SERVE=0
+DO_ADMIN=0
 SERVE_PORT="${AWARDSODDS_PREVIEW_PORT:-4173}"
+ADMIN_PORT="${AWARDSODDS_ADMIN_PORT:-4180}"
 
 usage() {
   cat <<'EOF'
@@ -47,6 +49,7 @@ Options:
   --publish   Run `pnpm publish:data` after updating
   --build     Run `pnpm build` after updating
   --serve     Run publish + build + launch preview server on 0.0.0.0:4173
+  --admin     Sync/update and launch the Admin UI on 0.0.0.0:4180
   -h, --help  Show this help text
 EOF
 }
@@ -63,6 +66,8 @@ while [[ $# -gt 0 ]]; do
       DO_BUILD=1; shift ;;
     --serve)
       DO_PUBLISH=1; DO_BUILD=1; DO_SERVE=1; shift ;;
+    --admin)
+      DO_ADMIN=1; shift ;;
     -h|--help)
       usage; exit 0 ;;
     *)
@@ -202,6 +207,11 @@ if [[ "${DO_BUILD}" -eq 1 ]]; then
 fi
 
 echo "[ao-update] Done. Now at $(git rev-parse --short HEAD) on branch '${BRANCH}'."
+
+if [[ "${DO_ADMIN}" -eq 1 && "${DO_SERVE}" -eq 0 ]]; then
+  echo "[ao-update] Launching Admin UI on http://0.0.0.0:${ADMIN_PORT} (Ctrl+C to stop)..."
+  exec pnpm admin -- --host=0.0.0.0 --port="${ADMIN_PORT}"
+fi
 
 if [[ "${DO_SERVE}" -eq 1 ]]; then
   echo "[ao-update] Launching preview server on http://0.0.0.0:${SERVE_PORT} (Ctrl+C to stop)..."

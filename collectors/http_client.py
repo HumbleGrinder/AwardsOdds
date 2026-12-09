@@ -42,8 +42,8 @@ class HttpClient:
         self,
         connect_timeout: float = 5.0,
         read_timeout: float = 15.0,
-        max_retries: int = 2,
-        backoff_base: float = 0.6,
+        max_retries: int = 4,
+        backoff_base: float = 1.0,
         user_agent: str = "awardsodds-collector/5.2 (+https://awardsodds.com)",
     ) -> None:
         self.connect_timeout = connect_timeout

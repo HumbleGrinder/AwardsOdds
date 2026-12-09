@@ -406,6 +406,68 @@ svg.pixel-svg {
   border-color: var(--gold);
 }
 
+/* Supersized full-width Oscars marquee card on Hub landing page */
+.show-card.is-marquee {
+  grid-column: 1 / -1;
+  padding: 28px 28px 26px;
+  gap: 18px;
+  border-color: var(--gold);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(255, 209, 102, 0.16) 0%, transparent 48%),
+    linear-gradient(135deg, #2d140a 0%, #240915 55%, #16050c 100%);
+  box-shadow: 8px 8px 0 #000, 0 0 28px rgba(255, 209, 102, 0.14);
+}
+
+.show-card.is-marquee .vf-corner {
+  opacity: 0.85;
+  border-color: var(--gold);
+}
+
+.marquee-eyebrow {
+  font-family: "Silkscreen", "Press Start 2P", monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.show-card.is-marquee .show-card-title {
+  font-size: clamp(22px, 3vw, 30px);
+  color: var(--gold);
+}
+
+.show-card.is-marquee .countdown-val {
+  font-size: clamp(28px, 3.6vw, 40px);
+}
+
+.show-card.is-marquee .hub-card-actions {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 12px;
+}
+
+.show-card.is-marquee .enter-btn.marquee-btn {
+  padding: 15px 18px;
+  font-size: 15px;
+  border-color: var(--gold);
+  background: linear-gradient(180deg, #5c3f08 0%, #3d2805 100%);
+  color: #fff6d6;
+}
+
+.show-card.is-marquee .enter-btn.marquee-btn:hover {
+  background: linear-gradient(180deg, #75510c 0%, #4e3407 100%);
+}
+
+@media (max-width: 720px) {
+  .show-card.is-marquee {
+    padding: 20px 16px;
+  }
+  .show-card.is-marquee .hub-card-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
 .show-card-head {
   display: flex;
   align-items: flex-start;

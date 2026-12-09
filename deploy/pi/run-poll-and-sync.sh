@@ -75,25 +75,38 @@ else
   PYTHON_BIN="python3"
 fi
 
-POLL_CMD=("${PYTHON_BIN}" "${REPO_ROOT}/collectors/poll.py")
+INTER_SHOW_DELAY="${AWARDSODDS_SHOW_DELAY:-4}"
 if [[ "${#SHOW_ARGS[@]}" -gt 0 ]]; then
-  POLL_CMD+=("${SHOW_ARGS[@]}")
-fi
-if [[ -n "${SOURCE_VAL}" ]]; then
-  POLL_CMD+=("--source" "${SOURCE_VAL}")
-fi
-if [[ "${DRY_RUN}" -eq 1 ]]; then
-  POLL_CMD+=("--dry-run")
-fi
-if [[ "${FORCE_WRITE}" -eq 1 ]]; then
-  POLL_CMD+=("--force-write")
-fi
-if [[ "${VERBOSE}" -eq 1 ]]; then
-  POLL_CMD+=("--verbose")
-fi
+  POLL_CMD=("${PYTHON_BIN}" "${REPO_ROOT}/collectors/poll.py" "${SHOW_ARGS[@]}")
+  [[ -n "${SOURCE_VAL}" ]] && POLL_CMD+=("--source" "${SOURCE_VAL}")
+  [[ "${DRY_RUN}" -eq 1 ]] && POLL_CMD+=("--dry-run")
+  [[ "${FORCE_WRITE}" -eq 1 ]] && POLL_CMD+=("--force-write")
+  [[ "${VERBOSE}" -eq 1 ]] && POLL_CMD+=("--verbose")
+  echo "[run-poll-and-sync] Step 1/2: Running collector (${PYTHON_BIN})..."
+  "${POLL_CMD[@]}"
+else
+  # Sequential per-show polling keeps Pi 3B+ RAM flat and avoids Kalshi burst 429s
+  ENABLED_SHOWS=()
+  while IFS= read -r show_line; do
+    [[ -n "${show_line}" ]] && ENABLED_SHOWS+=("${show_line}")
+  done < <("${PYTHON_BIN}" -c "import json; d=json.load(open('${REPO_ROOT}/collectors/markets.json')); print('\n'.join(k for k,v in d['shows'].items() if v.get('enabled', True)))")
 
-echo "[run-poll-and-sync] Step 1/2: Running collector (${PYTHON_BIN})..."
-"${POLL_CMD[@]}"
+  echo "[run-poll-and-sync] Step 1/2: Polling ${#ENABLED_SHOWS[@]} shows sequentially (${PYTHON_BIN})..."
+  SHOW_IDX=0
+  for show_slug in "${ENABLED_SHOWS[@]}"; do
+    SHOW_IDX=$((SHOW_IDX + 1))
+    echo "[run-poll-and-sync]   (${SHOW_IDX}/${#ENABLED_SHOWS[@]}) Polling show '${show_slug}'..."
+    POLL_CMD=("${PYTHON_BIN}" "${REPO_ROOT}/collectors/poll.py" "--show" "${show_slug}")
+    [[ -n "${SOURCE_VAL}" ]] && POLL_CMD+=("--source" "${SOURCE_VAL}")
+    [[ "${DRY_RUN}" -eq 1 ]] && POLL_CMD+=("--dry-run")
+    [[ "${FORCE_WRITE}" -eq 1 ]] && POLL_CMD+=("--force-write")
+    [[ "${VERBOSE}" -eq 1 ]] && POLL_CMD+=("--verbose")
+    "${POLL_CMD[@]}" || echo "[run-poll-and-sync]   Warning: poll failed for '${show_slug}', continuing..." >&2
+    if [[ "${SHOW_IDX}" -lt "${#ENABLED_SHOWS[@]}" && "${INTER_SHOW_DELAY}" -gt 0 ]]; then
+      sleep "${INTER_SHOW_DELAY}"
+    fi
+  done
+fi
 
 if [[ "${DRY_RUN}" -eq 1 || "${NO_SYNC}" -eq 1 ]]; then
   echo "[run-poll-and-sync] Skipping pi:sync (dry-run or --no-sync)."

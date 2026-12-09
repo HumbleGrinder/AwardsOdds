@@ -28,7 +28,7 @@ function githubPagesCleanRoutesPlugin(): Plugin {
       const baseHtml = fs.readFileSync(indexHtmlPath, "utf8");
       const dataDir = path.resolve(__dirname, "public/data");
 
-      const slugs = new Set<string>(["critics-choice", "oscars"]);
+      const slugs = new Set<string>(["critics-choice", "golden-globes", "oscars"]);
       const summaryBySlug = new Map<string, ShowSummary>();
 
       const showsJsonPath = path.join(dataDir, "shows.json");

@@ -153,6 +153,10 @@ def main(argv: list[str] | None = None) -> int:
     heartbeat_hours = float(defaults.get("heartbeat_hours", 4.0))
     max_spread_pct = float(defaults.get("max_spread_pct", 10.0))
     request_delay_sec = float(defaults.get("request_delay_sec", 0.25))
+    source_delays = {
+        "polymarket": float(defaults.get("polymarket_delay_sec", request_delay_sec)),
+        "kalshi": float(defaults.get("kalshi_delay_sec", max(request_delay_sec, 0.5))),
+    }
     polymarket_base = os.environ.get("POLYMARKET_API_BASE") or str(
         defaults.get("polymarket_api_base") or GAMMA_API_BASE
     )
@@ -228,9 +232,10 @@ def main(argv: list[str] | None = None) -> int:
                 all_quotes: list[MarketQuote] = []
                 errors: list[str] = []
 
+                src_delay = source_delays.get(source, request_delay_sec)
                 for cat_slug, src_cfg in configured_cats:
-                    if made_http_call and request_delay_sec > 0:
-                        time.sleep(request_delay_sec)
+                    if made_http_call and src_delay > 0:
+                        time.sleep(src_delay)
                     made_http_call = True
                     try:
                         cat_quotes = _fetch_category_quotes(

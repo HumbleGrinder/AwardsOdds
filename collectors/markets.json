@@ -5,9 +5,314 @@
     "heartbeat_hours": 4.0,
     "max_spread_pct": 10.0,
     "request_delay_sec": 0.25,
+    "polymarket_delay_sec": 0.25,
+    "kalshi_delay_sec": 0.55,
     "kalshi_api_base": "https://api.elections.kalshi.com/trade-api/v2"
   },
   "shows": {
+    "golden-globes": {
+      "enabled": true,
+      "phase": "locked",
+      "auto_add_min_prob_pct": null,
+      "quarantine_min_prob_pct": 0.0,
+      "ignore_labels": [
+        "Other",
+        "Field",
+        "Tie",
+        "Any Other",
+        "Any Other Film",
+        "Any Other Person",
+        "None of the above",
+        "No Winner"
+      ],
+      "aliases": {
+        "the-black-ball": {
+          "canonical_slug": "la-bola-negra",
+          "canonical_name": "La Bola Negra"
+        },
+        "lance-oppenheim": {
+          "canonical_slug": "nathan-fielder-and-lance-oppenheim",
+          "canonical_name": "Nathan Fielder & Lance Oppenheim"
+        },
+        "the-further-mis-adventures-of-cliff-booth": {
+          "canonical_slug": "the-adventures-of-cliff-booth",
+          "canonical_name": "The Adventures of Cliff Booth"
+        },
+        "javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi-and-javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        }
+      },
+      "categories": {
+        "best-motion-picture-drama": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-motion-picture-drama-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-DRA27"
+          }
+        },
+        "best-motion-picture-musical-or-comedy": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-motion-picture-musical-or-comedy-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-COM27"
+          }
+        },
+        "best-director": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-director-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-DIR27"
+          }
+        },
+        "best-actor-drama": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-actor-drama-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-DACTO27"
+          }
+        },
+        "best-actress-drama": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-actress-drama-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-DACTR27"
+          }
+        },
+        "best-actor-musical-or-comedy": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-actor-musical-or-comedy-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-CACTO27"
+          }
+        },
+        "best-actress-musical-or-comedy": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-actress-musical-or-comedy-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-CACTR27"
+          }
+        },
+        "best-supporting-actor": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-supporting-actor-motion-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-SACTO27"
+          }
+        },
+        "best-supporting-actress": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-supporting-actress-motion-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-SACTR27"
+          }
+        },
+        "best-screenplay": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-screenplay-motion-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-SCR27"
+          }
+        },
+        "best-animated-feature": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-motion-picture-animated-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-ANI27"
+          }
+        },
+        "best-non-english-film": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-motion-picture-non-english-language-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-NEL27"
+          }
+        },
+        "best-original-score": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-original-score-motion-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-SCORE27"
+          }
+        },
+        "best-original-song": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-best-original-song-motion-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-SONG27"
+          }
+        },
+        "cinematic-and-box-office-achievement": {
+          "polymarket": {
+            "event_slug": "golden-globes-2027-cinematic-and-box-office-achievement-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXGGWINNER-BOX27"
+          }
+        }
+      }
+    },
+    "critics-choice": {
+      "enabled": true,
+      "phase": "locked",
+      "auto_add_min_prob_pct": null,
+      "quarantine_min_prob_pct": 0.0,
+      "ignore_labels": [
+        "Other",
+        "Field",
+        "Tie"
+      ],
+      "aliases": {
+        "the-black-ball": {
+          "canonical_slug": "la-bola-negra",
+          "canonical_name": "La Bola Negra"
+        }
+      },
+      "categories": {
+        "best-picture": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-picture-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSPIC-27"
+          }
+        },
+        "best-director": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-director-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSDIR-27"
+          }
+        },
+        "best-actor": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-actor-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSACTO-27"
+          }
+        },
+        "best-actress": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-actress-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSACTR-27"
+          }
+        },
+        "best-supporting-actor": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-supporting-actor-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSSUPACTO-27"
+          }
+        },
+        "best-supporting-actress": {
+          "polymarket": {
+            "event_slug": "critics-choice-awards-2027-best-supporting-actress-winner"
+          },
+          "kalshi": {
+            "event_ticker": "KXCRITICSSUPACTR-27"
+          }
+        },
+        "best-original-screenplay": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSOSPLAY-27"
+          }
+        },
+        "best-adapted-screenplay": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSASPLAY-27"
+          }
+        },
+        "best-comedy": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSCOM-27"
+          }
+        },
+        "best-animated-feature": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSANIM-27"
+          }
+        },
+        "best-foreign-language-film": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSFOREIGN-27"
+          }
+        },
+        "best-cinematography": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSCINE-27"
+          }
+        },
+        "best-costume-design": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSCOST-27"
+          }
+        },
+        "best-editing": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSEDIT-27"
+          }
+        },
+        "best-hair-and-makeup": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSHAIR-27"
+          }
+        },
+        "best-production-design": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSPROD-27"
+          }
+        },
+        "best-score": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSSCORE-27"
+          }
+        },
+        "best-visual-effects": {
+          "polymarket": null,
+          "kalshi": {
+            "event_ticker": "KXCRITICSVIS-27"
+          }
+        }
+      }
+    },
     "oscars": {
       "enabled": true,
       "phase": "open",
@@ -114,6 +419,96 @@
           "kalshi": {
             "event_ticker": "KXOSCARASPLAY-27"
           }
+        },
+        "best-animated-feature": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-animated-feature-film-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARANIMATED-27"
+          }
+        },
+        "best-international-feature": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-international-feature-film-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARINTLFILM-27"
+          }
+        },
+        "best-documentary-feature": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-documentary-feature-film-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARDOCU-27"
+          }
+        },
+        "best-casting": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-casting-winner-1754500000000"
+          },
+          "kalshi": null
+        },
+        "best-cinematography": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-cinematography-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARCINE-27"
+          }
+        },
+        "best-costume-design": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-costume-design-winner-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-film-editing": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-film-editing-winner-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-makeup-and-hairstyling": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-makeup-and-hairstyling-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARMAH-27"
+          }
+        },
+        "best-original-score": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-score-winner-1754500000000"
+          },
+          "kalshi": {
+            "event_ticker": "KXOSCARSCORE-27"
+          }
+        },
+        "best-original-song": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-song-winner-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-production-design": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-production-design-winner-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-sound": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-sound-winner-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-visual-effects": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-visual-effects-winner-1754500000000"
+          },
+          "kalshi": null
         }
       }
     },
@@ -222,84 +617,99 @@
           "kalshi": {
             "event_ticker": "KXOSCARNOMASPLAY-27"
           }
-        }
-      }
-    },
-    "critics-choice": {
-      "enabled": true,
-      "phase": "locked",
-      "auto_add_min_prob_pct": null,
-      "quarantine_min_prob_pct": 0.0,
-      "ignore_labels": [
-        "Other",
-        "Field",
-        "Tie"
-      ],
-      "aliases": {
-        "the-black-ball": {
-          "canonical_slug": "la-bola-negra",
-          "canonical_name": "La Bola Negra"
-        }
-      },
-      "categories": {
-        "best-picture": {
+        },
+        "best-animated-feature": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-picture-winner"
+            "event_slug": "oscars-2027-best-animated-feature-film-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSPIC-27"
+            "event_ticker": "KXOSCARNOMSBANIMATEDF-27"
           }
         },
-        "best-director": {
+        "best-international-feature": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-director-winner"
+            "event_slug": "oscars-2027-best-international-feature-film-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSDIR-27"
+            "event_ticker": "KXOSCARNOMINTERFILM-27"
           }
         },
-        "best-actor": {
+        "best-documentary-feature": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-actor-winner"
+            "event_slug": "oscars-2027-best-documentary-feature-film-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSACTO-27"
+            "event_ticker": "KXOSCARNOMDOCU-27"
           }
         },
-        "best-actress": {
+        "best-casting": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-actress-winner"
+            "event_slug": "oscars-2027-best-casting-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSACTR-27"
+            "event_ticker": "KXOSCARNOMBCASTING-27"
           }
         },
-        "best-supporting-actor": {
+        "best-cinematography": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-supporting-actor-winner"
+            "event_slug": "oscars-2027-best-cinematography-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSSUPACTO-27"
+            "event_ticker": "KXOSCARNOMCIN-27"
           }
         },
-        "best-supporting-actress": {
+        "best-costume-design": {
           "polymarket": {
-            "event_slug": "critics-choice-awards-2027-best-supporting-actress-winner"
+            "event_slug": "oscars-2027-best-costume-design-nominations-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-film-editing": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-film-editing-nominations-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-makeup-and-hairstyling": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-makeup-and-hairstyling-nominations-20261013180153422"
           },
           "kalshi": {
-            "event_ticker": "KXCRITICSSUPACTR-27"
+            "event_ticker": "KXOSCARNOMMAKEUP-27"
           }
         },
-        "best-original-screenplay": {
-          "polymarket": null,
+        "best-original-score": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-score-nominations-20261013180153422"
+          },
           "kalshi": {
-            "event_ticker": "KXCRITICSOSPLAY-27"
+            "event_ticker": "KXOSCARNOMSCORE-27"
           }
         },
-        "best-adapted-screenplay": {
-          "polymarket": null,
+        "best-original-song": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-original-song-nominations-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-production-design": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-production-design-nominations-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-sound": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-sound-nominations-20261013180153422"
+          },
+          "kalshi": null
+        },
+        "best-visual-effects": {
+          "polymarket": {
+            "event_slug": "oscars-2027-best-visual-effects-nominations-20261013180153422"
+          },
           "kalshi": {
-            "event_ticker": "KXCRITICSASPLAY-27"
+            "event_ticker": "KXOSCARNOMVISUAL-27"
           }
         }
       }

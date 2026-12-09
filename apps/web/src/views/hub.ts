@@ -51,21 +51,28 @@ function renderShowCard(show: ShowSummary, now: Date): string {
     `;
   }
 
+  const isOscars = show.slug === "oscars";
   const nomBtnHtml =
-    isEnterable && (show.hasNominations || show.slug === "oscars")
+    isEnterable && (show.hasNominations || isOscars)
       ? `<a class="enter-btn secondary" href="/${esc(show.slug)}/nominations" data-nav id="enter-${esc(show.slug)}-noms">★ NOMINATIONS &amp; SLATE BUILDER →</a>`
       : "";
 
   const actionHtml = isEnterable
-    ? `<div class="hub-card-actions"><a class="enter-btn" href="/${esc(show.slug)}" data-nav id="enter-${esc(show.slug)}">▶ ENTER BOARD</a>${nomBtnHtml}</div>`
+    ? `<div class="hub-card-actions"><a class="enter-btn ${isOscars ? "marquee-btn" : ""}" href="/${esc(show.slug)}" data-nav id="enter-${esc(show.slug)}">▶ ${isOscars ? "ENTER OSCARS BOARD" : "ENTER BOARD"}</a>${nomBtnHtml}</div>`
     : `<button type="button" class="enter-btn locked" disabled>LOCKED · OPENING SOON</button>`;
 
+  const marqueeEyebrow = isOscars
+    ? `<div class="marquee-eyebrow">★ THE MAIN EVENT · 99TH ACADEMY AWARDS</div>`
+    : "";
+
   return `
-    <article class="show-card ${show.status === "live" ? "is-live" : ""}" data-show-card="${esc(show.slug)}">
+    <article class="show-card ${show.status === "live" ? "is-live" : ""} ${isOscars ? "is-marquee" : ""}" data-show-card="${esc(show.slug)}">
       <span class="vf-corner c-tl"></span>
       <span class="vf-corner c-tr"></span>
       <span class="vf-corner c-bl"></span>
       <span class="vf-corner c-br"></span>
+
+      ${marqueeEyebrow}
 
       <div class="show-card-head">
         <div>
@@ -94,6 +101,13 @@ export function renderHubView(container: HTMLElement, showsIndex: ShowsIndex): v
     .filter((s) => s.status === "live")
     .sort((a, b) => a.ceremonyDate.localeCompare(b.ceremonyDate))[0];
 
+  // Place precursor shows (Critics Choice, Golden Globes) in the top 2-col row,
+  // and feature the Oscars as a supersized full-width marquee card at the bottom.
+  const orderedHubShows = [
+    ...showsIndex.shows.filter((s) => s.slug !== "oscars"),
+    ...showsIndex.shows.filter((s) => s.slug === "oscars"),
+  ];
+
   const quickJumpHtml = soonestLive
     ? `<a class="goldbtn" href="/${esc(soonestLive.slug)}" data-nav id="hubQuickJumpBtn">▶ ${esc(soonestLive.shortName.toLowerCase())} →</a>`
     : "";
@@ -119,12 +133,12 @@ export function renderHubView(container: HTMLElement, showsIndex: ShowsIndex): v
         </section>
 
         <section class="hub-grid" aria-label="Award shows">
-          ${showsIndex.shows.map((s) => renderShowCard(s, now)).join("")}
+          ${orderedHubShows.map((s) => renderShowCard(s, now)).join("")}
         </section>
       </main>
 
       <footer class="site-footer">
-        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though.
+        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though. · imagery via TMDB
       </footer>
     </div>
   `;

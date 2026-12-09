@@ -146,8 +146,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/the-odyssey.jpg",
-          "backdrop": "/images/backdrops/the-odyssey.jpg"
+          "img": "/images/movies/the-odyssey.jpg"
         },
         {
           "id": 2,
@@ -203,8 +202,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/wild-horse-nine.jpg",
-          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
+          "img": "/images/movies/wild-horse-nine.jpg"
         },
         {
           "id": 3,
@@ -253,8 +251,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/dune-part-three.jpg",
-          "backdrop": "/images/backdrops/dune-part-three.jpg"
+          "img": "/images/movies/dune-part-three.jpg"
         },
         {
           "id": 4,
@@ -303,8 +300,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/disclosure-day.jpg",
-          "backdrop": "/images/backdrops/disclosure-day.jpg"
+          "img": "/images/movies/disclosure-day.jpg"
         },
         {
           "id": 5,
@@ -346,8 +342,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/digger.jpg",
-          "backdrop": "/images/backdrops/digger.jpg"
+          "img": "/images/movies/digger.jpg"
         },
         {
           "id": 6,
@@ -389,8 +384,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/project-hail-mary.jpg",
-          "backdrop": "/images/backdrops/project-hail-mary.jpg"
+          "img": "/images/movies/project-hail-mary.jpg"
         }
       ]
     },
@@ -1567,8 +1561,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/wild-horse-nine.jpg",
-          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
+          "img": "/images/movies/wild-horse-nine.jpg"
         },
         {
           "id": 33,
@@ -1610,8 +1603,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/the-drama.jpg",
-          "backdrop": "/images/backdrops/the-drama.jpg"
+          "img": "/images/movies/the-drama.jpg"
         },
         {
           "id": 34,
@@ -1640,8 +1632,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/disclosure-day.jpg",
-          "backdrop": "/images/backdrops/disclosure-day.jpg"
+          "img": "/images/movies/disclosure-day.jpg"
         },
         {
           "id": 35,
@@ -1670,8 +1661,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/fjord.jpg",
-          "backdrop": "/images/backdrops/fjord.jpg"
+          "img": "/images/movies/fjord.jpg"
         },
         {
           "id": 36,
@@ -1686,8 +1676,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/digger.jpg",
-          "backdrop": "/images/backdrops/digger.jpg"
+          "img": "/images/movies/digger.jpg"
         }
       ]
     },
@@ -1737,8 +1726,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/the-odyssey.jpg",
-          "backdrop": "/images/backdrops/the-odyssey.jpg"
+          "img": "/images/movies/the-odyssey.jpg"
         },
         {
           "id": 38,
@@ -1780,8 +1768,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/the-social-reckoning.jpg",
-          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
+          "img": "/images/movies/the-social-reckoning.jpg"
         },
         {
           "id": 39,
@@ -1810,8 +1797,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/project-hail-mary.jpg",
-          "backdrop": "/images/backdrops/project-hail-mary.jpg"
+          "img": "/images/movies/project-hail-mary.jpg"
         },
         {
           "id": 40,
@@ -1840,8 +1826,7 @@
               "capturedAt": "2026-12-08T03:04:38.500Z"
             }
           ],
-          "img": "/images/movies/dune-part-three.jpg",
-          "backdrop": "/images/backdrops/dune-part-three.jpg"
+          "img": "/images/movies/dune-part-three.jpg"
         },
         {
           "id": 41,
@@ -1856,8 +1841,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
-          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg"
         }
       ]
     }

@@ -739,7 +739,7 @@ async function main(): Promise<void> {
   const dryRun = args.includes("--dry-run");
   const force = args.includes("--force");
   const retryMissing = args.includes("--retry-missing");
-  const includeBackdrops = !args.includes("--no-backdrops");
+  const includeBackdrops = args.includes("--with-backdrops") && !args.includes("--no-backdrops");
   const dbOnly = args.includes("--db-only");
   const onlyArg = args.find((a) => a.startsWith("--only="));
   const onlySlug = onlyArg ? onlyArg.slice("--only=".length).trim() : undefined;

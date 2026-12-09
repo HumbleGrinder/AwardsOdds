@@ -27,8 +27,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-odyssey.jpg",
-          "backdrop": "/images/backdrops/the-odyssey.jpg"
+          "img": "/images/movies/the-odyssey.jpg"
         },
         {
           "id": 43,
@@ -43,8 +42,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/wild-horse-nine.jpg",
-          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
+          "img": "/images/movies/wild-horse-nine.jpg"
         },
         {
           "id": 44,
@@ -59,8 +57,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/project-hail-mary.jpg",
-          "backdrop": "/images/backdrops/project-hail-mary.jpg"
+          "img": "/images/movies/project-hail-mary.jpg"
         },
         {
           "id": 45,
@@ -75,8 +72,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/la-bola-negra.jpg",
-          "backdrop": "/images/backdrops/la-bola-negra.jpg"
+          "img": "/images/movies/la-bola-negra.jpg"
         },
         {
           "id": 46,
@@ -91,8 +87,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-invite.jpg",
-          "backdrop": "/images/backdrops/the-invite.jpg"
+          "img": "/images/movies/the-invite.jpg"
         },
         {
           "id": 47,
@@ -107,8 +102,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/fjording.jpg",
-          "backdrop": "/images/backdrops/fjording.jpg"
+          "img": "/images/movies/fjording.jpg"
         },
         {
           "id": 48,
@@ -123,8 +117,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/disclosure-day.jpg",
-          "backdrop": "/images/backdrops/disclosure-day.jpg"
+          "img": "/images/movies/disclosure-day.jpg"
         },
         {
           "id": 49,
@@ -139,8 +132,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-social-reckoning.jpg",
-          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
+          "img": "/images/movies/the-social-reckoning.jpg"
         },
         {
           "id": 50,
@@ -155,8 +147,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
-          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg"
         },
         {
           "id": 51,
@@ -171,8 +162,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/dune-part-three.jpg",
-          "backdrop": "/images/backdrops/dune-part-three.jpg"
+          "img": "/images/movies/dune-part-three.jpg"
         },
         {
           "id": 52,
@@ -187,8 +177,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/digger.jpg",
-          "backdrop": "/images/backdrops/digger.jpg"
+          "img": "/images/movies/digger.jpg"
         },
         {
           "id": 53,
@@ -203,8 +192,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/werwulf.jpg",
-          "backdrop": "/images/backdrops/werwulf.jpg"
+          "img": "/images/movies/werwulf.jpg"
         },
         {
           "id": 54,
@@ -219,8 +207,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/misty-green.jpg",
-          "backdrop": "/images/backdrops/misty-green.jpg"
+          "img": "/images/movies/misty-green.jpg"
         }
       ],
       "slotLimit": 10
@@ -769,8 +756,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/wild-horse-nine.jpg",
-          "backdrop": "/images/backdrops/wild-horse-nine.jpg"
+          "img": "/images/movies/wild-horse-nine.jpg"
         },
         {
           "id": 88,
@@ -785,8 +771,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/disclosure-day.jpg",
-          "backdrop": "/images/backdrops/disclosure-day.jpg"
+          "img": "/images/movies/disclosure-day.jpg"
         },
         {
           "id": 89,
@@ -801,8 +786,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/la-bola-negra.jpg",
-          "backdrop": "/images/backdrops/la-bola-negra.jpg"
+          "img": "/images/movies/la-bola-negra.jpg"
         },
         {
           "id": 90,
@@ -817,8 +801,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/fjording.jpg",
-          "backdrop": "/images/backdrops/fjording.jpg"
+          "img": "/images/movies/fjording.jpg"
         },
         {
           "id": 91,
@@ -833,8 +816,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/digger.jpg",
-          "backdrop": "/images/backdrops/digger.jpg"
+          "img": "/images/movies/digger.jpg"
         },
         {
           "id": 92,
@@ -849,8 +831,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/werwulf.jpg",
-          "backdrop": "/images/backdrops/werwulf.jpg"
+          "img": "/images/movies/werwulf.jpg"
         }
       ],
       "slotLimit": 5
@@ -874,8 +855,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-odyssey.jpg",
-          "backdrop": "/images/backdrops/the-odyssey.jpg"
+          "img": "/images/movies/the-odyssey.jpg"
         },
         {
           "id": 94,
@@ -890,8 +870,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/project-hail-mary.jpg",
-          "backdrop": "/images/backdrops/project-hail-mary.jpg"
+          "img": "/images/movies/project-hail-mary.jpg"
         },
         {
           "id": 95,
@@ -906,8 +885,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-invite.jpg",
-          "backdrop": "/images/backdrops/the-invite.jpg"
+          "img": "/images/movies/the-invite.jpg"
         },
         {
           "id": 96,
@@ -922,8 +900,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-social-reckoning.jpg",
-          "backdrop": "/images/backdrops/the-social-reckoning.jpg"
+          "img": "/images/movies/the-social-reckoning.jpg"
         },
         {
           "id": 97,
@@ -938,8 +915,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/the-adventures-of-cliff-booth.jpg",
-          "backdrop": "/images/backdrops/the-adventures-of-cliff-booth.jpg"
+          "img": "/images/movies/the-adventures-of-cliff-booth.jpg"
         },
         {
           "id": 98,
@@ -954,8 +930,7 @@
           "best": null,
           "second": null,
           "allBooks": [],
-          "img": "/images/movies/dune-part-three.jpg",
-          "backdrop": "/images/backdrops/dune-part-three.jpg"
+          "img": "/images/movies/dune-part-three.jpg"
         }
       ],
       "slotLimit": 5

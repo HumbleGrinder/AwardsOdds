@@ -91,7 +91,7 @@ export function filmMonogram(title: string): string {
  * Set to `false` (and optionally delete `apps/web/public/images/backdrops/`)
  * to immediately fall back to framed 2:3 movie posters on all film hero stages.
  */
-export const USE_HERO_BACKDROPS = true;
+export const USE_HERO_BACKDROPS = false;
 
 export function renderHeroVisual(
   name: string,

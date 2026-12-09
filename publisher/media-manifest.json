@@ -9,9 +9,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:55.084Z",
       "path": "/images/movies/digger.jpg",
-      "tmdbFilePath": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "backdropPath": "/images/backdrops/digger.jpg",
-      "tmdbBackdropFilePath": "/b7t3r39Oll5qPxBKzLZ8eHMBD7l.jpg"
+      "tmdbFilePath": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg"
     },
     "disclosure-day": {
       "tmdbId": 1275779,
@@ -21,9 +19,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:55.805Z",
       "path": "/images/movies/disclosure-day.jpg",
-      "tmdbFilePath": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-      "backdropPath": "/images/backdrops/disclosure-day.jpg",
-      "tmdbBackdropFilePath": "/s6ly8laenkHWlIBRkLSfIuEMLC6.jpg"
+      "tmdbFilePath": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
     },
     "dune-part-three": {
       "tmdbId": 1170608,
@@ -33,9 +29,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:56.231Z",
       "path": "/images/movies/dune-part-three.jpg",
-      "tmdbFilePath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdropPath": "/images/backdrops/dune-part-three.jpg",
-      "tmdbBackdropFilePath": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
+      "tmdbFilePath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     "fjord": {
       "tmdbId": 1401459,
@@ -45,9 +39,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:56.631Z",
       "path": "/images/movies/fjord.jpg",
-      "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-      "backdropPath": "/images/backdrops/fjord.jpg",
-      "tmdbBackdropFilePath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
+      "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg"
     },
     "fjording": {
       "tmdbId": 1401459,
@@ -57,9 +49,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:56:00.872Z",
       "path": "/images/movies/fjording.jpg",
-      "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-      "backdropPath": "/images/backdrops/fjording.jpg",
-      "tmdbBackdropFilePath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
+      "tmdbFilePath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg"
     },
     "la-bola-negra": {
       "tmdbId": 1422041,
@@ -69,9 +59,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:57.220Z",
       "path": "/images/movies/la-bola-negra.jpg",
-      "tmdbFilePath": "/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg",
-      "backdropPath": "/images/backdrops/la-bola-negra.jpg",
-      "tmdbBackdropFilePath": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg"
+      "tmdbFilePath": "/l76qrRUs1e1Th4CNeQIQ10TjHOl.jpg"
     },
     "misty-green": {
       "tmdbId": 1381221,
@@ -81,9 +69,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:57.625Z",
       "path": "/images/movies/misty-green.jpg",
-      "tmdbFilePath": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
-      "backdropPath": "/images/backdrops/misty-green.jpg",
-      "tmdbBackdropFilePath": "/xvUUS1Z8bhfSIE72BBDy4m70CVx.jpg"
+      "tmdbFilePath": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg"
     },
     "project-hail-mary": {
       "tmdbId": 687163,
@@ -93,9 +79,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:58.037Z",
       "path": "/images/movies/project-hail-mary.jpg",
-      "tmdbFilePath": "/yihdXomYb5kTeSivtFndMy5iDmf.jpg",
-      "backdropPath": "/images/backdrops/project-hail-mary.jpg",
-      "tmdbBackdropFilePath": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg"
+      "tmdbFilePath": "/yihdXomYb5kTeSivtFndMy5iDmf.jpg"
     },
     "the-adventures-of-cliff-booth": {
       "tmdbId": 1457866,
@@ -105,9 +89,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:58.446Z",
       "path": "/images/movies/the-adventures-of-cliff-booth.jpg",
-      "tmdbFilePath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdropPath": "/images/backdrops/the-adventures-of-cliff-booth.jpg",
-      "tmdbBackdropFilePath": "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg"
+      "tmdbFilePath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
     "the-drama": {
       "tmdbId": 1325734,
@@ -117,9 +99,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:58.851Z",
       "path": "/images/movies/the-drama.jpg",
-      "tmdbFilePath": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
-      "backdropPath": "/images/backdrops/the-drama.jpg",
-      "tmdbBackdropFilePath": "/rw1WmxUvmbwRsbAX12m6toIg04j.jpg"
+      "tmdbFilePath": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg"
     },
     "the-invite": {
       "tmdbId": 950028,
@@ -129,9 +109,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:59.250Z",
       "path": "/images/movies/the-invite.jpg",
-      "tmdbFilePath": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "backdropPath": "/images/backdrops/the-invite.jpg",
-      "tmdbBackdropFilePath": "/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg"
+      "tmdbFilePath": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
     },
     "the-odyssey": {
       "tmdbId": 1368337,
@@ -141,9 +119,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:52:59.663Z",
       "path": "/images/movies/the-odyssey.jpg",
-      "tmdbFilePath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdropPath": "/images/backdrops/the-odyssey.jpg",
-      "tmdbBackdropFilePath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
+      "tmdbFilePath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     "the-social-reckoning": {
       "tmdbId": 1281331,
@@ -153,9 +129,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:53:00.077Z",
       "path": "/images/movies/the-social-reckoning.jpg",
-      "tmdbFilePath": "/qZr5bxGXE1t2A9pNSikb9fQKzov.jpg",
-      "backdropPath": "/images/backdrops/the-social-reckoning.jpg",
-      "tmdbBackdropFilePath": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg"
+      "tmdbFilePath": "/qZr5bxGXE1t2A9pNSikb9fQKzov.jpg"
     },
     "werwulf": {
       "tmdbId": 1421903,
@@ -165,9 +139,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:53:00.495Z",
       "path": "/images/movies/werwulf.jpg",
-      "tmdbFilePath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdropPath": "/images/backdrops/werwulf.jpg",
-      "tmdbBackdropFilePath": "/2uamdVhsENXwwDHlmxDojIuwSbA.jpg"
+      "tmdbFilePath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
     "wild-horse-nine": {
       "tmdbId": 891621,
@@ -177,9 +149,7 @@
       "status": "ok",
       "fetchedAt": "2026-12-08T22:53:00.994Z",
       "path": "/images/movies/wild-horse-nine.jpg",
-      "tmdbFilePath": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "backdropPath": "/images/backdrops/wild-horse-nine.jpg",
-      "tmdbBackdropFilePath": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
+      "tmdbFilePath": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
     }
   },
   "people": {

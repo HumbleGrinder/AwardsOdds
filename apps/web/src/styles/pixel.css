@@ -109,7 +109,7 @@ svg.pixel-svg {
 
 .wrap {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1360px;
   margin: 0 auto;
   padding: 18px 18px 44px;
   flex: 1;
@@ -1128,6 +1128,77 @@ h2.cat {
     min-width: 158px;
     width: 166px;
     padding: 8px;
+  }
+}
+
+@media (min-width: 1180px) {
+  .cinema-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px 18px;
+  }
+
+  .cinema-grid h2.cat {
+    font-size: clamp(14px, 1.15vw, 17px);
+  }
+
+  .cinema-grid .cat-sub {
+    font-size: 15px;
+  }
+
+  .cinema-grid .hero-stage {
+    height: 206px;
+    min-height: 200px;
+    max-height: 214px;
+  }
+
+  .cinema-grid .hero-portrait-box.is-photo,
+  .cinema-grid .hero-poster-box {
+    height: 84%;
+    margin-right: 3.5%;
+  }
+
+  .cinema-grid .hero-bottom-left {
+    left: 12px;
+    bottom: 12px;
+    right: 126px;
+  }
+
+  .cinema-grid .hero-pct {
+    font-size: 32px;
+  }
+
+  .cinema-grid .hero-chg {
+    font-size: 12px;
+    padding: 1px 5px;
+  }
+
+  .cinema-grid .hero-name {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .cinema-grid .hero-sub {
+    font-size: 15px;
+  }
+
+  .cinema-grid .bookpill {
+    right: 10px;
+    bottom: 10px;
+    padding: 5px 8px;
+  }
+
+  .cinema-grid .bookpill-main {
+    font-size: 13px;
+  }
+
+  .cinema-grid .bookpill-sub {
+    font-size: 12px;
+  }
+
+  .cinema-grid .scell {
+    min-width: 142px;
+    width: 148px;
+    padding: 7px;
   }
 }
 

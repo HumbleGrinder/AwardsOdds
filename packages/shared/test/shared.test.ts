@@ -73,8 +73,9 @@ describe("odds math primitives (Section 4)", () => {
     expect(formatAmericanOdds(Number.NaN)).toBe("—");
   });
 
-  it("computeHeadlinePct prefers Polymarket and falls back to Kalshi", () => {
-    expect(computeHeadlinePct(38.42, 36.0)).toBe(38.42);
+  it("computeHeadlinePct averages Polymarket and Kalshi when both exist and falls back cleanly", () => {
+    expect(computeHeadlinePct(38.42, 36.0)).toBe(37.21);
+    expect(computeHeadlinePct(42.5, null)).toBe(42.5);
     expect(computeHeadlinePct(null, 36.15)).toBe(36.15);
     expect(computeHeadlinePct(null, null)).toBe(0);
   });

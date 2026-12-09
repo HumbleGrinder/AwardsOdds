@@ -1161,7 +1161,7 @@ h2.cat {
   .cinema-grid h2.cat {
     font-size: clamp(16px, 1.5vw, 19px);
     line-height: 1.2;
-    min-height: 2.55em;
+    height: calc(2.6em + 10px);
     display: flex;
     align-items: flex-end;
     padding-bottom: 5px;
@@ -1241,7 +1241,7 @@ h2.cat {
   .cinema-grid h2.cat {
     font-size: clamp(14px, 1.15vw, 17px);
     line-height: 1.22;
-    min-height: 2.55em;
+    height: calc(2.6em + 10px);
   }
 
   .cinema-grid .cat-sub {
@@ -2011,6 +2011,15 @@ h2.cat {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px 20px;
     align-items: start;
+  }
+
+  .term-grid .term-cat-head {
+    height: 54px;
+    align-items: flex-end;
+  }
+
+  .term-grid .term-cat-title {
+    line-height: 1.22;
   }
 
   .term-grid .term-hide-2col {

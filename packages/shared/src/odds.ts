@@ -160,8 +160,11 @@ export function computeSlateParlay(probsPct: number[]): SlateParlayResult {
  * falling back to Kalshi if Polymarket lacks that contender.
  */
 export function computeHeadlinePct(poly: number | null, kalshi: number | null): number {
-  if (poly !== null && Number.isFinite(poly)) return roundTo(poly, 2);
-  if (kalshi !== null && Number.isFinite(kalshi)) return roundTo(kalshi, 2);
+  const hasPoly = poly !== null && Number.isFinite(poly);
+  const hasKalshi = kalshi !== null && Number.isFinite(kalshi);
+  if (hasPoly && hasKalshi) return roundTo((poly + kalshi) / 2, 2);
+  if (hasPoly) return roundTo(poly, 2);
+  if (hasKalshi) return roundTo(kalshi, 2);
   return 0;
 }
 

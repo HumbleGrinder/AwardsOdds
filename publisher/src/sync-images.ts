@@ -1,6 +1,9 @@
+import dns from "node:dns";
 import fs from "node:fs";
 import path from "node:path";
 import { createDbClient, REPO_ROOT } from "./db.js";
+
+dns.setDefaultResultOrder("ipv4first");
 import {
   DEFAULT_MANIFEST_PATH,
   DEFAULT_WEB_PUBLIC_DIR,
@@ -278,31 +281,42 @@ async function tmdbJson<T>(
   fetchImpl: typeof fetch
 ): Promise<T> {
   const url = endpoint.startsWith("http") ? endpoint : `${TMDB_API_BASE}${endpoint}`;
+  let lastErr: unknown;
 
   for (let attempt = 0; attempt < 4; attempt++) {
-    const res = await fetchImpl(url, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/json",
-      },
-    });
+    try {
+      const res = await fetchImpl(url, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/json",
+        },
+      });
 
-    if (res.status === 429 || res.status >= 500) {
-      const retryAfter = Number(res.headers.get("retry-after") ?? "1");
-      const waitMs = Math.max(500, (Number.isFinite(retryAfter) ? retryAfter : 1) * 1000) * (attempt + 1);
-      await sleep(waitMs);
-      continue;
+      if (res.status === 429 || res.status >= 500) {
+        const retryAfter = Number(res.headers.get("retry-after") ?? "1");
+        const waitMs = Math.max(500, (Number.isFinite(retryAfter) ? retryAfter : 1) * 1000) * (attempt + 1);
+        await sleep(waitMs);
+        continue;
+      }
+
+      if (!res.ok) {
+        const body = await res.text().catch(() => "");
+        throw new Error(`TMDB HTTP ${res.status} for ${endpoint}: ${body.slice(0, 200)}`);
+      }
+
+      return (await res.json()) as T;
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 3) {
+        await sleep(1000 * (attempt + 1));
+        continue;
+      }
     }
-
-    if (!res.ok) {
-      const body = await res.text().catch(() => "");
-      throw new Error(`TMDB HTTP ${res.status} for ${endpoint}: ${body.slice(0, 200)}`);
-    }
-
-    return (await res.json()) as T;
   }
 
-  throw new Error(`TMDB request failed after retries: ${endpoint}`);
+  throw lastErr instanceof Error
+    ? lastErr
+    : new Error(`TMDB request failed after retries: ${endpoint}`);
 }
 
 async function downloadTmdbImage(
@@ -312,23 +326,34 @@ async function downloadTmdbImage(
   fetchImpl: typeof fetch
 ): Promise<void> {
   const url = `${TMDB_IMAGE_BASE}/${size}${tmdbFilePath}`;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await fetchImpl(url);
-    if (res.status === 429 || res.status >= 500) {
-      await sleep(750 * (attempt + 1));
-      continue;
+  let lastErr: unknown;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      const res = await fetchImpl(url);
+      if (res.status === 429 || res.status >= 500) {
+        await sleep(750 * (attempt + 1));
+        continue;
+      }
+      if (!res.ok) {
+        throw new Error(`TMDB image download HTTP ${res.status} for ${url}`);
+      }
+      const buf = Buffer.from(await res.arrayBuffer());
+      fs.mkdirSync(path.dirname(destAbsPath), { recursive: true });
+      const tmpPath = `${destAbsPath}.tmp-${process.pid}`;
+      fs.writeFileSync(tmpPath, buf);
+      fs.renameSync(tmpPath, destAbsPath);
+      return;
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 3) {
+        await sleep(1000 * (attempt + 1));
+        continue;
+      }
     }
-    if (!res.ok) {
-      throw new Error(`TMDB image download HTTP ${res.status} for ${url}`);
-    }
-    const buf = Buffer.from(await res.arrayBuffer());
-    fs.mkdirSync(path.dirname(destAbsPath), { recursive: true });
-    const tmpPath = `${destAbsPath}.tmp-${process.pid}`;
-    fs.writeFileSync(tmpPath, buf);
-    fs.renameSync(tmpPath, destAbsPath);
-    return;
   }
-  throw new Error(`TMDB image download failed after retries: ${url}`);
+  throw lastErr instanceof Error
+    ? lastErr
+    : new Error(`TMDB image download failed after retries: ${url}`);
 }
 
 export function collectContendersFromFiles(repoRoot: string = REPO_ROOT): ContenderTarget[] {

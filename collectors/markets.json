@@ -2,8 +2,8 @@
   "version": "1",
   "defaults": {
     "min_write_delta_pct": 0.3,
-    "heartbeat_hours": 4.0,
-    "max_spread_pct": 10.0,
+    "heartbeat_hours": 4,
+    "max_spread_pct": 10,
     "request_delay_sec": 0.25,
     "polymarket_delay_sec": 0.25,
     "kalshi_delay_sec": 0.55,
@@ -14,7 +14,7 @@
       "enabled": true,
       "phase": "locked",
       "auto_add_min_prob_pct": null,
-      "quarantine_min_prob_pct": 0.0,
+      "quarantine_min_prob_pct": 0,
       "ignore_labels": [
         "Other",
         "Field",
@@ -49,6 +49,30 @@
         "javier-ambrossi-and-javier-calvo": {
           "canonical_slug": "javier-calvo-and-javier-ambrossi",
           "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "i-knew-it-i-knew-you": {
+          "canonical_slug": "i-knew-it-i-knew-you-i-knew-it-i-knew-you-toy-story-5",
+          "canonical_name": "I Knew It, I Knew You & I Knew It, I Knew You - Toy Story 5"
+        },
+        "i-knew-it-i-knew-you-toy-story-5": {
+          "canonical_slug": "i-knew-it-i-knew-you-i-knew-it-i-knew-you-toy-story-5",
+          "canonical_name": "I Knew It, I Knew You & I Knew It, I Knew You - Toy Story 5"
+        },
+        "la-nieve": {
+          "canonical_slug": "la-nieve-la-nieve-la-bola-negra",
+          "canonical_name": "La Nieve & La Nieve - La Bola Negra"
+        },
+        "la-nieve-la-bola-negra": {
+          "canonical_slug": "la-nieve-la-nieve-la-bola-negra",
+          "canonical_name": "La Nieve & La Nieve - La Bola Negra"
+        },
+        "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out-the-debut": {
+          "canonical_slug": "this-city-may-have-chewed-me-up-but-it-hasnt-spit-me-out",
+          "canonical_name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out)"
+        },
+        "when-im-home-the-odyssey": {
+          "canonical_slug": "when-im-home",
+          "canonical_name": "When I’m Home"
         }
       },
       "categories": {
@@ -178,7 +202,7 @@
       "enabled": true,
       "phase": "locked",
       "auto_add_min_prob_pct": null,
-      "quarantine_min_prob_pct": 0.0,
+      "quarantine_min_prob_pct": 0,
       "ignore_labels": [
         "Other",
         "Field",
@@ -316,7 +340,7 @@
     "oscars": {
       "enabled": true,
       "phase": "open",
-      "auto_add_min_prob_pct": 2.0,
+      "auto_add_min_prob_pct": 2,
       "quarantine_min_prob_pct": 1.5,
       "ignore_labels": [
         "Other",
@@ -369,7 +393,9 @@
           },
           "kalshi": {
             "event_ticker": "KXOSCARDIR-27",
-            "ignore_tickers": ["KXOSCARDIR-27-LAN"]
+            "ignore_tickers": [
+              "KXOSCARDIR-27-LAN"
+            ]
           }
         },
         "best-actor": {
@@ -515,8 +541,8 @@
     "oscars-nominations": {
       "enabled": true,
       "phase": "open",
-      "auto_add_min_prob_pct": 3.0,
-      "quarantine_min_prob_pct": 2.0,
+      "auto_add_min_prob_pct": 3,
+      "quarantine_min_prob_pct": 2,
       "ignore_labels": [
         "Other",
         "Field",

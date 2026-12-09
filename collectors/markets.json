@@ -51,7 +51,8 @@
             "event_slug": "oscars-2027-best-director-winner-20260727173335231"
           },
           "kalshi": {
-            "event_ticker": "KXOSCARDIR-27"
+            "event_ticker": "KXOSCARDIR-27",
+            "ignore_tickers": ["KXOSCARDIR-27-LAN"]
           }
         },
         "best-actor": {

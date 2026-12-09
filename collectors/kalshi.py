@@ -37,7 +37,9 @@ def parse_kalshi_markets(
     show_slug: str,
     category_slug: str,
     max_spread_pct: float = 10.0,
+    ignore_tickers: set[str] | frozenset[str] | None = None,
 ) -> list[MarketQuote]:
+    ignored = ignore_tickers or frozenset()
     quotes: list[MarketQuote] = []
     for market in markets:
         if not isinstance(market, dict):
@@ -49,6 +51,8 @@ def parse_kalshi_markets(
                 continue
 
         external_id = str(market.get("ticker") or "").strip()
+        if external_id in ignored:
+            continue
         external_name = str(
             market.get("yes_sub_title")
             or market.get("subtitle")
@@ -149,9 +153,15 @@ def fetch_kalshi_category(
         ticker_label = event_ticker or series_ticker
         raise ValueError(f"No open Kalshi markets returned for {show_slug}/{category_slug} ({ticker_label})")
 
+    ignore_tickers = {
+        str(t).strip()
+        for t in (cfg.get("ignore_tickers") or [])
+        if str(t).strip()
+    }
     return parse_kalshi_markets(
         all_markets,
         show_slug=show_slug,
         category_slug=category_slug,
         max_spread_pct=max_spread_pct,
+        ignore_tickers=ignore_tickers,
     )

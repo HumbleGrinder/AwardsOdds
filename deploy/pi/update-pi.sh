@@ -116,6 +116,12 @@ if [[ "${FORCE_STEPS}" -eq 1 ]] || printf '%s\n' "${CHANGED_FILES}" | grep -Eq '
   pnpm db:migrate
 fi
 
+# 2b. Sync media-manifest.json image paths into Postgres if manifest changed (or --force)
+if [[ -f "${REPO_ROOT}/.env" ]] && { [[ "${FORCE_STEPS}" -eq 1 ]] || printf '%s\n' "${CHANGED_FILES}" | grep -Fxq 'publisher/media-manifest.json'; }; then
+  echo "[ao-update] Media manifest changed — syncing image paths to Postgres..."
+  pnpm run images:sync -- --db-only
+fi
+
 # 3. Sync Python collector venv if requirements changed (or --force) and ~/bots-venv exists
 if [[ -x "${HOME}/bots-venv/bin/pip" && -f "${REPO_ROOT}/collectors/requirements.txt" ]]; then
   if [[ "${FORCE_STEPS}" -eq 1 ]] || printf '%s\n' "${CHANGED_FILES}" | grep -Fxq 'collectors/requirements.txt'; then

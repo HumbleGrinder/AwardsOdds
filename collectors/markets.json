@@ -35,6 +35,18 @@
         "the-further-mis-adventures-of-cliff-booth": {
           "canonical_slug": "the-adventures-of-cliff-booth",
           "canonical_name": "The Adventures of Cliff Booth"
+        },
+        "javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi-and-javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
         }
       },
       "categories": {
@@ -132,6 +144,18 @@
         "the-further-mis-adventures-of-cliff-booth": {
           "canonical_slug": "the-adventures-of-cliff-booth",
           "canonical_name": "The Adventures of Cliff Booth"
+        },
+        "javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
+        },
+        "javier-ambrossi-and-javier-calvo": {
+          "canonical_slug": "javier-calvo-and-javier-ambrossi",
+          "canonical_name": "Javier Calvo & Javier Ambrossi"
         }
       },
       "categories": {

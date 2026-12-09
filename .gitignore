@@ -42,3 +42,6 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+
+# Admin UI uncropped image originals
+publisher/.originals/

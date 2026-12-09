@@ -10,6 +10,7 @@
     "db:import-override": "tsx src/import-override.ts",
     "publish:data": "tsx src/publish.ts",
     "images:sync": "tsx src/sync-images.ts",
+    "admin": "tsx src/admin/server.ts",
     "pi:sync": "tsx src/pi-sync.ts",
     "map:list": "tsx src/map-cli.ts list",
     "map:link": "tsx src/map-cli.ts link",

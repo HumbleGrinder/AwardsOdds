@@ -1,3 +1,4 @@
+import type { BoardSnapshot } from "@awardsodds/shared";
 import {
   fetchBoardSnapshot,
   fetchNominationsSnapshot,
@@ -7,18 +8,19 @@ import { esc } from "./lib/escape.js";
 import { closeChartModal, initChartModalGlobalEvents } from "./modal/chart.js";
 import { startRouter, type RouteMatch } from "./router.js";
 import { renderBoardPage } from "./views/board.js";
+import { renderFavoritesPage } from "./views/favorites.js";
 import { renderFullTablePage } from "./views/fulltable.js";
 import { renderHubView } from "./views/hub.js";
 import { renderNominationsPage } from "./views/nominations.js";
 
 function renderErrorScreen(container: HTMLElement, title: string, detail: string): void {
-  document.title = `${title} · awardsodds.com`;
+  document.title = `${title} — awardsodds.com`;
   container.innerHTML = `
     <div class="page-shell">
       <header class="topbar">
         <div class="topbar-inner">
           <div class="topbar-left">
-            <a class="brand" href="/" data-nav>sup dude<span class="cursor-block">▮</span></a>
+            <a class="brand" href="/" data-nav>awards odds dot com<span class="cursor-block">▮</span></a>
           </div>
           <div class="topbar-right">
             <a class="goldbtn" href="/" data-nav>← back to shows</a>
@@ -31,14 +33,29 @@ function renderErrorScreen(container: HTMLElement, title: string, detail: string
             ${esc(title)}
           </h1>
           <p style="margin:0 0 16px;color:var(--txt)">${esc(detail)}</p>
-          <a class="goldbtn" href="/" data-nav>▶ return to select board</a>
+          <a class="goldbtn" href="/" data-nav>▶ return to shows</a>
         </div>
       </main>
       <footer class="site-footer">
-        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though.
+        Come On You Spurs — imagery via TMDB
       </footer>
     </div>
   `;
+}
+
+async function fetchAllLiveBoards(slugs: string[]): Promise<Map<string, BoardSnapshot>> {
+  const map = new Map<string, BoardSnapshot>();
+  await Promise.all(
+    slugs.map(async (slug) => {
+      try {
+        const b = await fetchBoardSnapshot(slug);
+        map.set(slug, b);
+      } catch {
+        // Ignore unavailable board snapshot gracefully
+      }
+    })
+  );
+  return map;
 }
 
 async function handleRoute(route: RouteMatch): Promise<void> {
@@ -50,7 +67,21 @@ async function handleRoute(route: RouteMatch): Promise<void> {
   try {
     if (route.kind === "hub") {
       const showsIndex = await fetchShowsIndex();
-      renderHubView(appEl, showsIndex);
+      const liveSlugs = showsIndex.shows
+        .filter((s) => s.status !== "upcoming")
+        .map((s) => s.slug);
+      const boardsByShow = await fetchAllLiveBoards(liveSlugs);
+      renderHubView(appEl, showsIndex, boardsByShow);
+      return;
+    }
+
+    if (route.kind === "favorites") {
+      const showsIndex = await fetchShowsIndex();
+      const liveSlugs = showsIndex.shows
+        .filter((s) => s.status !== "upcoming")
+        .map((s) => s.slug);
+      const boardsByShow = await fetchAllLiveBoards(liveSlugs);
+      renderFavoritesPage(appEl, showsIndex, boardsByShow);
       return;
     }
 
@@ -83,7 +114,7 @@ async function handleRoute(route: RouteMatch): Promise<void> {
 
     renderErrorScreen(
       appEl,
-      "404 · BOARD NOT FOUND",
+      "404 — BOARD NOT FOUND",
       `No board lives at '${route.path}'. Pick an active award show from the hub.`
     );
   } catch (err) {

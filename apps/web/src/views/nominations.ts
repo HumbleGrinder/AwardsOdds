@@ -557,7 +557,7 @@ export function renderNominationsPage(
         <header class="topbar">
           <div class="topbar-inner">
             <div class="topbar-left">
-              <a class="brand" href="/" data-nav>sup dude<span class="cursor-block">▮</span></a>
+              <a class="brand" href="/" data-nav>awards odds dot com<span class="cursor-block">▮</span></a>
               <div class="show-switcher">
                 <a class="back-shows-link" href="/${esc(nomBoard.showSlug)}" data-nav>← ${esc(nomBoard.showShortName.toLowerCase())} winners</a>
                 <span class="nom-topbar-label">★ Nominations</span>
@@ -565,8 +565,9 @@ export function renderNominationsPage(
             </div>
 
             <div class="topbar-right">
-              <span class="meta-pill" title="Oscar Nominations Announcement: ${esc(nomBoard.nominationDate)}">🕒 ${esc(countdownPill)}</span>
-              <span class="meta-pill">⟳ ${esc(ageText)}</span>
+              <a class="watchlist-nav-pill" href="/favorites" data-nav>★ Watchlist</a>
+              <span class="meta-pill num-tab" title="Oscar Nominations Announcement: ${esc(nomBoard.nominationDate)}">${esc(countdownPill)}</span>
+              <span class="meta-pill num-tab">${esc(ageText)}</span>
               ${topActionHtml}
             </div>
           </div>
@@ -577,7 +578,7 @@ export function renderNominationsPage(
         </main>
 
         <footer class="site-footer">
-          awardsodds.com · v5.2 pixel era · nominations isolated from winner markets · imagery via TMDB
+          Come On You Spurs — imagery via TMDB
         </footer>
         ${renderPosterModalHtml()}
       </div>

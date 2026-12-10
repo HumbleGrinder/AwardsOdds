@@ -7,6 +7,7 @@ import {
 } from "@awardsodds/shared";
 import { badge, hasAnyBooks } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
+import { mountMoversDrawer } from "../lib/movers.js";
 import { openChartModal } from "../modal/chart.js";
 import { formatChgBadge, renderOutliersSection } from "./cinema.js";
 
@@ -169,52 +170,14 @@ export function renderTerminalTablesHtml(
     .join("");
 }
 
-function renderMarqueeHalf(board: BoardSnapshot): string {
-  const moverItems = board.movers.map((m) => {
-    const icon = m.chg >= 0 ? "🚀" : "📉";
-    const chg = formatChgBadge(m.chg);
-    return `
-      <span class="marquee-item" data-mq-cat="${esc(m.catSlug)}" data-mq-cid="${m.contenderId}">
-        <span>${icon} ${esc(m.name)}</span>
-        <span class="${chg.cls}">${esc(chg.text)}</span>
-        <span style="color:var(--mut)">(${esc(m.cat)})</span>
-      </span>
-    `;
-  });
-
-  const leaderItems = board.categories
-    .filter((cat) => cat.contenders.length > 0)
-    .map((cat) => {
-      const leader = cat.contenders[0]!;
-      return `
-        <span class="marquee-item" data-mq-cat="${esc(cat.slug)}" data-mq-cid="${leader.id}">
-          <span style="color:var(--pink)">★</span>
-          <span>${esc(cat.shortName)}:</span>
-          <strong style="color:var(--gold)">${esc(leader.name)} ${esc(formatPctSummary(leader.pct))}</strong>
-        </span>
-      `;
-    });
-
-  return [...moverItems, ...leaderItems].join("");
-}
-
 export function renderTerminalView(container: HTMLElement, board: BoardSnapshot): void {
   let mode: TerminalOddsMode = "pct";
-  const marqueeHalf = renderMarqueeHalf(board);
 
   container.innerHTML = `
-    <section>
-      <div class="sec-label"><span class="sec-star">★</span> 🔥 movers · last 24h</div>
-      <div class="marquee-wrap">
-        <div class="marquee-track" id="termMarqueeTrack">
-          <div style="display:flex">${marqueeHalf}</div>
-          <div style="display:flex" aria-hidden="true">${marqueeHalf}</div>
-        </div>
-      </div>
-    </section>
+    <div id="termMoversRoot"></div>
 
     <div class="term-ctrl-bar">
-      <span class="term-hint">&gt; terminal board · tap any row for chart</span>
+      <span class="term-hint">Tap any row for chart &amp; watchlist</span>
       <div class="seg-group" role="group" aria-label="Terminal odds display format">
         <button type="button" class="seg-btn active" data-term-mode="pct" id="termModePct">%</button>
         <button type="button" class="seg-btn" data-term-mode="american" id="termModeAm">American</button>
@@ -229,11 +192,25 @@ export function renderTerminalView(container: HTMLElement, board: BoardSnapshot)
 
     <div class="board-footer-bar">
       <a class="full-table-link" href="/${esc(board.showSlug)}/table" data-nav id="terminalFullTableLink">▶ View full table →</a>
-      <span style="color:var(--mut)">terminal v5.2 · isolated show snapshot</span>
+      <span style="color:var(--mut)">film categories only</span>
     </div>
   `;
 
-  // Update ONLY #termTables on [% | American] toggle so marquee animation never resets
+  const moversRoot = container.querySelector<HTMLElement>("#termMoversRoot");
+  if (moversRoot) {
+    mountMoversDrawer(moversRoot, board, (catSlug, contenderId) => {
+      const cat = board.categories.find((c) => c.slug === catSlug);
+      if (cat) {
+        void openChartModal({
+          showSlug: board.showSlug,
+          showShortName: board.showShortName,
+          category: cat,
+          contenderId,
+        });
+      }
+    });
+  }
+
   container.querySelectorAll<HTMLButtonElement>("button[data-term-mode]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const next: TerminalOddsMode = btn.dataset.termMode === "american" ? "american" : "pct";
@@ -259,22 +236,6 @@ export function renderTerminalView(container: HTMLElement, board: BoardSnapshot)
     if (row) {
       const catSlug = row.dataset.termCat!;
       const cid = Number(row.dataset.termCid ?? "0");
-      const cat = board.categories.find((c) => c.slug === catSlug);
-      if (cat) {
-        void openChartModal({
-          showSlug: board.showSlug,
-          showShortName: board.showShortName,
-          category: cat,
-          contenderId: cid,
-        });
-      }
-      return;
-    }
-
-    const mqItem = target.closest<HTMLElement>("[data-mq-cat]");
-    if (mqItem) {
-      const catSlug = mqItem.dataset.mqCat!;
-      const cid = Number(mqItem.dataset.mqCid ?? "0");
       const cat = board.categories.find((c) => c.slug === catSlug);
       if (cat) {
         void openChartModal({

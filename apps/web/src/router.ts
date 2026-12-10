@@ -2,6 +2,7 @@ export type BoardViewMode = "cinema" | "terminal";
 
 export type RouteMatch =
   | { kind: "hub" }
+  | { kind: "favorites" }
   | { kind: "board"; showSlug: string; view: BoardViewMode }
   | { kind: "table"; showSlug: string }
   | { kind: "nominations"; showSlug: string; builder: boolean }
@@ -17,6 +18,9 @@ export function parseRoute(pathname: string, search: string): RouteMatch {
   const cleanPath = normalizePath(pathname);
   if (cleanPath === "/" || cleanPath === "/index.html") {
     return { kind: "hub" };
+  }
+  if (cleanPath === "/favorites") {
+    return { kind: "favorites" };
   }
 
   const segments = cleanPath.split("/").filter(Boolean);

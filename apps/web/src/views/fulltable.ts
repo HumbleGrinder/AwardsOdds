@@ -161,21 +161,21 @@ export function renderFullTablePage(
   };
 
   const matrixHeading = booksExist
-    ? `${esc(board.showName)} · FULL BOOK MATRIX`
-    : `${esc(board.showName)} · MARKET MATRIX`;
+    ? `${esc(board.showName)} — FULL BOOK MATRIX`
+    : `${esc(board.showName)} — MARKET MATRIX`;
   const matrixSub = booksExist
-    ? "&gt; every active book quote vs prediction markets · tap any row for chart"
-    : "&gt; polymarket vs kalshi across all categories · tap any row for chart";
+    ? "Every active book quote vs prediction markets — tap any row for chart"
+    : "Polymarket vs Kalshi across all categories — tap any row for chart";
   const footerNote = booksExist
-    ? "highlighted cells = best active market payout"
-    : "sportsbook columns appear automatically once quotes go live";
+    ? "Highlighted cells = best active market payout"
+    : "Sportsbook columns appear automatically once quotes go live";
 
   container.innerHTML = `
     <div class="page-shell">
       <header class="topbar">
         <div class="topbar-inner">
           <div class="topbar-left">
-            <a class="brand" href="/" data-nav>sup dude<span class="cursor-block">▮</span></a>
+            <a class="brand" href="/" data-nav>awards odds dot com<span class="cursor-block">▮</span></a>
             <div class="show-switcher">
               <a class="back-shows-link" href="/${esc(board.showSlug)}" data-nav id="backToShowBoard">← ${esc(board.showShortName.toLowerCase())}</a>
               <select class="show-select" id="matrixShowSelect" aria-label="Switch award show matrix">
@@ -193,9 +193,10 @@ export function renderFullTablePage(
           </div>
 
           <div class="topbar-right">
-            <span class="meta-pill">🕒 ${esc(formatShortCountdown(board.ceremonyDate, now))}</span>
-            <span class="meta-pill">⟳ ${esc(formatSmartAge(board.generatedAt, now))}</span>
-            <button type="button" class="goldbtn" id="matrixCopyBtn">⧉ copy the board</button>
+            <a class="watchlist-nav-pill" href="/favorites" data-nav>★ Watchlist</a>
+            <span class="meta-pill num-tab">${esc(formatShortCountdown(board.ceremonyDate, now))}</span>
+            <span class="meta-pill num-tab">${esc(formatSmartAge(board.generatedAt, now))}</span>
+            <button type="button" class="goldbtn" id="matrixCopyBtn">⧉ copy board</button>
           </div>
         </div>
       </header>
@@ -206,7 +207,7 @@ export function renderFullTablePage(
             <h1 style="margin:0;font-family:Silkscreen,monospace;font-size:18px;color:var(--txt)">
               ${matrixHeading}
             </h1>
-            <div style="color:var(--mut)">${matrixSub}</div>
+            <div style="color:var(--mut);font-size:13px;margin-top:4px">${matrixSub}</div>
           </div>
           <div class="seg-group" role="group" aria-label="Matrix odds format">
             <button type="button" class="seg-btn ${mode === "pct" ? "active" : ""}" data-matrix-mode="pct">%</button>
@@ -235,7 +236,7 @@ export function renderFullTablePage(
       </main>
 
       <footer class="site-footer">
-        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though.
+        Come On You Spurs — imagery via TMDB
       </footer>
     </div>
   `;

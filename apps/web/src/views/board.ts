@@ -1,6 +1,7 @@
 import type { BoardSnapshot, ShowsIndex } from "@awardsodds/shared";
 import { copyBoardToDiscord } from "../lib/clipboard.js";
 import { esc } from "../lib/escape.js";
+import { getFavoritesCount, onFavoritesChange } from "../lib/favorites.js";
 import {
   formatShortCountdown,
   formatSmartAge,
@@ -22,7 +23,7 @@ export function renderBoardPage(
   initialView: BoardViewMode
 ): void {
   let activeView: BoardViewMode = initialView;
-  document.title = `${board.showName} Odds · awardsodds.com`;
+  document.title = `${board.showName} Odds — awardsodds.com`;
 
   const now = new Date();
   const countdownPill = formatShortCountdown(board.ceremonyDate, now);
@@ -45,7 +46,7 @@ export function renderBoardPage(
       <header class="topbar">
         <div class="topbar-inner">
           <div class="topbar-left">
-            <a class="brand" href="/" data-nav id="boardBrandLink">sup dude<span class="cursor-block">▮</span></a>
+            <a class="brand" href="/" data-nav id="boardBrandLink">awards odds dot com<span class="cursor-block">▮</span></a>
             <div class="show-switcher">
               <a class="back-shows-link" href="/" data-nav id="backToShowsLink">← shows</a>
               <select class="show-select" id="showSwitcherSelect" aria-label="Switch award show">
@@ -70,7 +71,7 @@ export function renderBoardPage(
                 data-board-view="cinema"
                 id="viewCinemaBtn"
               >
-                A · Cinema
+                Cinema
               </button>
               <button
                 type="button"
@@ -78,16 +79,17 @@ export function renderBoardPage(
                 data-board-view="terminal"
                 id="viewTerminalBtn"
               >
-                B · Terminal
+                Terminal
               </button>
               ${nomsTabHtml}
             </div>
           </div>
 
           <div class="topbar-right">
-            <span class="meta-pill" id="boardCountdownPill" title="Ceremony: ${esc(board.ceremonyDate)}">🕒 ${esc(countdownPill)}</span>
-            <span class="meta-pill ${stale ? "stale" : ""}" id="boardAgePill" title="${esc(exactTooltip)}">⟳ ${esc(ageText)}</span>
-            <button type="button" class="goldbtn" id="copyBoardBtn">⧉ copy the board</button>
+            <a class="watchlist-nav-pill" href="/favorites" data-nav id="boardWatchlistLink">★ Watchlist <span class="num-tab" data-fav-count>${getFavoritesCount()}</span></a>
+            <span class="meta-pill num-tab" id="boardCountdownPill" title="Ceremony: ${esc(board.ceremonyDate)}">${esc(countdownPill)}</span>
+            <span class="meta-pill num-tab ${stale ? "stale" : ""}" id="boardAgePill" title="${esc(exactTooltip)}">${esc(ageText)}</span>
+            <button type="button" class="goldbtn" id="copyBoardBtn">⧉ copy board</button>
           </div>
         </div>
       </header>
@@ -100,18 +102,23 @@ export function renderBoardPage(
       </main>
 
       <footer class="site-footer">
-        awardsodds.com · v5.2 pixel era · made for free by a dude. it works though. · imagery via TMDB
+        Come On You Spurs — imagery via TMDB
       </footer>
     </div>
   `;
 
+  let innerCleanup: (() => void) | null = null;
   const mountActiveVariant = () => {
+    if (innerCleanup) {
+      innerCleanup();
+      innerCleanup = null;
+    }
     const viewport = container.querySelector<HTMLElement>("#boardViewport");
     if (!viewport) return;
     if (activeView === "terminal") {
       renderTerminalView(viewport, board);
     } else {
-      renderCinemaView(viewport, board);
+      innerCleanup = renderCinemaView(viewport, board);
     }
   };
 
@@ -144,19 +151,29 @@ export function renderBoardPage(
     void copyBoardToDiscord(board, new Date());
   });
 
-  // Refresh age pill every 30s
   const ageTimer = window.setInterval(() => {
     const pill = container.querySelector<HTMLElement>("#boardAgePill");
     if (!pill) return;
     const tickNow = new Date();
-    pill.textContent = `⟳ ${formatSmartAge(board.generatedAt, tickNow)}`;
+    pill.textContent = formatSmartAge(board.generatedAt, tickNow);
     pill.classList.toggle(
       "stale",
       isSnapshotStale(board.generatedAt, board.staleAfterHours, tickNow)
     );
   }, 30_000);
 
+  const unsubFav = onFavoritesChange((count) => {
+    container.querySelectorAll<HTMLElement>("[data-fav-count]").forEach((el) => {
+      el.textContent = String(count);
+    });
+  });
+
   registerRouteCleanup(() => {
     window.clearInterval(ageTimer);
+    unsubFav();
+    if (innerCleanup) {
+      innerCleanup();
+      innerCleanup = null;
+    }
   });
 }

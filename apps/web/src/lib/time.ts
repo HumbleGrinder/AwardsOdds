@@ -51,11 +51,11 @@ export function formatLiveHubCountdown(ceremonyDate: string, now: Date = new Dat
   const minutes = totalMinutes % 60;
 
   if (days >= 60) {
-    return `T-${days}d`;
+    return `${days}d to ceremony`;
   }
   const hh = String(hours).padStart(2, "0");
   const mm = String(minutes).padStart(2, "0");
-  return `T-${days}d · ${hh}h ${mm}m`;
+  return `${days}d ${hh}h ${mm}m`;
 }
 
 const MONTHS_SHORT = [

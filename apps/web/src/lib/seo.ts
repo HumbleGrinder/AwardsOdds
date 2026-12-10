@@ -17,6 +17,15 @@ export interface RouteSeoMeta {
   url: string;
 }
 
+export function buildFavoritesSeo(): RouteSeoMeta {
+  return {
+    title: "Watchlist — awardsodds.com",
+    ogTitle: "★ My Watchlist — awardsodds.com",
+    description: "Track your favorite awards contenders and live prediction market movements.",
+    url: "https://awardsodds.com/favorites",
+  };
+}
+
 export function buildShowNominationsSeo(
   slug: string,
   nomBoard: NominationsSnapshot | null,
@@ -26,7 +35,7 @@ export function buildShowNominationsSeo(
   const baseUrl = `https://awardsodds.com/${encodeURIComponent(slug)}/nominations`;
   const catCount = nomBoard?.categories.length ?? summary?.categoryCount ?? 8;
   return {
-    title: `${showName} Nominations & Slate Builder · awardsodds.com`,
+    title: `${showName} Nominations & Slate Builder — awardsodds.com`,
     ogTitle: `🏆 ${showName} — Nomination Odds & Build-Your-Own Slate`,
     description: `Live Polymarket & Kalshi nomination odds across ${catCount} film categories, plus the interactive Oscar Nominations Slate Builder.`,
     url: baseUrl,
@@ -52,7 +61,7 @@ export function buildShowBoardSeo(
       ? `Side-by-side Polymarket, Kalshi, FanDuel & DraftKings odds across ${catCount} film categories.`
       : `Side-by-side Polymarket & Kalshi odds across ${catCount} film categories.`;
     return {
-      title: `${showName} · Full Book Matrix · awardsodds.com`,
+      title: `${showName} Full Book Matrix — awardsodds.com`,
       ogTitle: `${showName} — ${matrixLabel}`,
       description: matrixDesc,
       url: `${baseUrl}/table`,
@@ -61,7 +70,7 @@ export function buildShowBoardSeo(
 
   if (!board) {
     return {
-      title: `${showName} Odds · awardsodds.com`,
+      title: `${showName} Odds — awardsodds.com`,
       ogTitle: `${showName} — Live Market vs Sportsbook Odds`,
       description:
         summary?.subtitle ||
@@ -87,11 +96,11 @@ export function buildShowBoardSeo(
   parts.push(`${board.categories.length} film categories tracked.`);
 
   return {
-    title: `${showName} Odds · awardsodds.com`,
+    title: `${showName} Odds — awardsodds.com`,
     ogTitle: booksExist
       ? `🏆 ${showName} — Market vs Sportsbook Odds`
       : `🏆 ${showName} — Polymarket vs Kalshi Odds`,
-    description: parts.join(" · "),
+    description: parts.join(" — "),
     url: baseUrl,
   };
 }

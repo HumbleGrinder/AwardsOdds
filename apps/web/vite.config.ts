@@ -9,6 +9,7 @@ import type {
   ShowsIndex,
 } from "@awardsodds/shared";
 import {
+  buildFavoritesSeo,
   buildShowBoardSeo,
   buildShowNominationsSeo,
   injectRouteSeoIntoHtml,
@@ -93,6 +94,12 @@ function githubPagesCleanRoutesPlugin(): Plugin {
           fs.writeFileSync(path.join(nomRouteDir, "index.html"), nomHtml, "utf8");
         }
       }
+
+      // Emit /favorites clean-URL route
+      const favHtml = injectRouteSeoIntoHtml(baseHtml, buildFavoritesSeo());
+      const favDir = path.join(distDir, "favorites");
+      fs.mkdirSync(favDir, { recursive: true });
+      fs.writeFileSync(path.join(favDir, "index.html"), favHtml, "utf8");
 
       // Emit 404.html SPA fallback for future shows added dynamically
       fs.writeFileSync(path.join(distDir, "404.html"), baseHtml, "utf8");

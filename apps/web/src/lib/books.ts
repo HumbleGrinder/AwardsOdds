@@ -46,3 +46,28 @@ export function hasAnyBooks(board: BoardSnapshot): boolean {
   }
   return false;
 }
+
+/**
+ * Renders blue pixel P square + blue % and green pixel K square + green % (no slash).
+ */
+export function renderExchangeSplitsHtml(
+  poly: number | null | undefined,
+  kalshi: number | null | undefined
+): string {
+  const parts: string[] = [];
+  if (poly !== null && poly !== undefined && Number.isFinite(poly)) {
+    const pText = poly > 0 && poly < 1 ? `${poly.toFixed(1)}%` : `${Math.round(poly)}%`;
+    parts.push(
+      `<span class="split-p"><span class="xbadge p" title="Polymarket">P</span>${esc(pText)}</span>`
+    );
+  }
+  if (kalshi !== null && kalshi !== undefined && Number.isFinite(kalshi)) {
+    const kText = kalshi > 0 && kalshi < 1 ? `${kalshi.toFixed(1)}%` : `${Math.round(kalshi)}%`;
+    parts.push(
+      `<span class="split-k"><span class="xbadge k" title="Kalshi">K</span>${esc(kText)}</span>`
+    );
+  }
+  if (parts.length === 0) return "";
+  return `<span class="split-pair num-tab">${parts.join("")}</span>`;
+}
+

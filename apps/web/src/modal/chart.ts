@@ -5,9 +5,10 @@ import {
   type CategoryHistory,
   type ContenderItem,
 } from "@awardsodds/shared";
-import { badge, getBookStyle } from "../lib/books.js";
+import { badge, getBookStyle, renderExchangeSplitsHtml } from "../lib/books.js";
 import { fetchCategoryHistory } from "../lib/data.js";
 import { esc } from "../lib/escape.js";
+import { isFavorite, makeFavKey, toggleFavorite } from "../lib/favorites.js";
 
 type ChartAxisMode = "prob" | "american";
 type ChartRangeMode = "48h" | "all";
@@ -117,17 +118,10 @@ function formatPointLabel(pt: { raw: string; ms: number }, mode: "axis" | "tip",
   return `${mm}-${dd}`;
 }
 
-function renderPrimaryMarketSummary(primary: ContenderItem): string {
-  if (primary.poly !== null && primary.kalshi !== null) {
-    return `Poly ${formatPctSummary(primary.poly)} · Kalshi ${formatPctSummary(primary.kalshi)}`;
-  }
-  if (primary.poly !== null) {
-    return `Poly ${formatPctSummary(primary.poly)}`;
-  }
-  if (primary.kalshi !== null) {
-    return `Kalshi ${formatPctSummary(primary.kalshi)}`;
-  }
-  return `Market ${formatPctSummary(primary.pct)}`;
+function renderPrimaryMarketSummaryHtml(primary: ContenderItem): string {
+  const splits = renderExchangeSplitsHtml(primary.poly, primary.kalshi);
+  if (splits) return splits;
+  return `<span class="num-tab">${esc(formatPctSummary(primary.pct))}</span>`;
 }
 
 interface ChartRenderResult {
@@ -241,7 +235,7 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
       const label = st.axisMode === "prob" ? `${t}%` : pctToAm(t);
       return `
         <line x1="${PAD_L}" y1="${y}" x2="${W - PAD_R}" y2="${y}" stroke="#3d1428" stroke-width="1"/>
-        <text x="${PAD_L - 8}" y="${Number(y) + 4}" fill="#c48fa8" font-family="VT323, monospace" font-size="15" text-anchor="end">${esc(label)}</text>
+        <text x="${PAD_L - 8}" y="${Number(y) + 4}" fill="#c896ae" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="end">${esc(label)}</text>
       `;
     })
     .join("");
@@ -256,7 +250,7 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
       const pt = timeline[idx]!;
       const x = xOfMs(pt.ms).toFixed(1);
       const text = formatPointLabel(pt, "axis", spanMs);
-      return `<text x="${x}" y="${H - 8}" fill="#c48fa8" font-family="VT323, monospace" font-size="15" text-anchor="middle">${esc(text)}</text>`;
+      return `<text x="${x}" y="${H - 8}" fill="#c896ae" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="middle">${esc(text)}</text>`;
     })
     .join("");
 
@@ -277,7 +271,7 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
             const textY = PAD_T + 12 + (idx % 3) * 14;
             return `
               <line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${H - PAD_B}" stroke="#ff6ec7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 3"/>
-              <text x="${textX}" y="${textY}" fill="#ff6ec7" font-family="VT323, monospace" font-size="14" text-anchor="${anchor}">${esc(c.label)}</text>
+              <text x="${textX}" y="${textY}" fill="#ff6ec7" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="${anchor}">${esc(c.label)}</text>
             `;
           })
           .join("")
@@ -292,7 +286,7 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
     const dAttr = pts
       .map((p, idx) => `${idx === 0 ? "M" : "L"} ${xOfMs(p.ms).toFixed(1)} ${yOfPct(p.val).toFixed(1)}`)
       .join(" ");
-    return `<path d="${dAttr}" fill="none" stroke="${color}" stroke-width="${color === "#7dd3fc" ? "2.8" : "2.2"}"/>`;
+    return `<path d="${dAttr}" fill="none" stroke="${color}" stroke-width="${color === "#74adff" ? "2.8" : "2.4"}"/>`;
   };
 
   const renderDots = (pts: ParsedPoint[], color: string): string => {
@@ -302,7 +296,7 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
     return targetPts
       .map(
         (p) =>
-          `<rect x="${(xOfMs(p.ms) - 3).toFixed(1)}" y="${(yOfPct(p.val) - 3).toFixed(1)}" width="6" height="6" fill="${color}" stroke="#1b060f" stroke-width="1"/>`
+          `<rect x="${(xOfMs(p.ms) - 3).toFixed(1)}" y="${(yOfPct(p.val) - 3).toFixed(1)}" width="6" height="6" fill="${color}" stroke="#18050c" stroke-width="1"/>`
       )
       .join("");
   };
@@ -332,15 +326,15 @@ function renderSvgChart(st: ModalState): ChartRenderResult {
         ? `${bs.a} ${formatPctSummary(st.primary.best.imp)}`
         : `${bs.a} ${st.primary.best.odds}`;
     bestBookLine = `
-      <line x1="${PAD_L}" y1="${by}" x2="${W - PAD_R}" y2="${by}" stroke="#6ef3c5" stroke-width="1.8" stroke-dasharray="6 4"/>
-      <text x="${W - PAD_R - 4}" y="${Math.max(PAD_T + 12, Number(by) - 5)}" fill="#6ef3c5" font-family="Silkscreen, monospace" font-size="10" text-anchor="end">${esc(label)}</text>
+      <line x1="${PAD_L}" y1="${by}" x2="${W - PAD_R}" y2="${by}" stroke="#ffd166" stroke-width="1.8" stroke-dasharray="6 4"/>
+      <text x="${W - PAD_R - 4}" y="${Math.max(PAD_T + 12, Number(by) - 5)}" fill="#ffd166" font-family="Silkscreen, monospace" font-size="10" text-anchor="end">${esc(label)}</text>
     `;
   }
 
-  const kalshiPath = buildPath(kalshiPts, "#c4b5fd");
-  const polyPath = buildPath(polyPts, "#7dd3fc");
-  const kalshiDots = polyPts.length === 0 || kalshiPts.length <= 28 ? renderDots(kalshiPts, "#c4b5fd") : "";
-  const polyDots = renderDots(polyPts, "#7dd3fc");
+  const kalshiPath = buildPath(kalshiPts, "#56ebb0");
+  const polyPath = buildPath(polyPts, "#74adff");
+  const kalshiDots = polyPts.length === 0 || kalshiPts.length <= 28 ? renderDots(kalshiPts, "#56ebb0") : "";
+  const polyDots = renderDots(polyPts, "#74adff");
 
   const svgHtml = `
     <svg id="chartSvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
@@ -471,31 +465,48 @@ function renderModal(): void {
   const siblings = opts.category.contenders.filter((c) => c.id !== primary.id);
   const rendered = renderSvgChart(st);
 
+  const favKey = makeFavKey(opts.showSlug, opts.category.slug, primary.slug);
+  const watchlisted = isFavorite(favKey);
+
   const categoryHasBooks = opts.category.contenders.some((c) => c.best !== null);
   const bestSummary = primary.best
     ? `${badge(primary.best.book)} <strong>${esc(primary.best.odds)}</strong> (${esc(formatPctSummary(primary.best.imp))} imp)`
     : `<span class="muted-dash">no sportsbook line</span>`;
 
-  const marketSummary = renderPrimaryMarketSummary(primary);
-  const bestTail = categoryHasBooks ? ` · Best: ${bestSummary}` : "";
+  const marketSummaryHtml = renderPrimaryMarketSummaryHtml(primary);
+  const bestTail = categoryHasBooks ? `<span class="modal-best-tail">Best: ${bestSummary}</span>` : "";
 
   root.innerHTML = `
     <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-card">
         <div class="modal-head">
           <div>
-            <div class="modal-cat">★ ${esc(opts.showShortName)} · ${esc(opts.category.name)}</div>
+            <div class="modal-cat">${esc(opts.showShortName)} — ${esc(opts.category.name)}</div>
             <h3 class="modal-title" id="modalTitle">${esc(primary.name)}</h3>
-            <div style="color:var(--mut)">${esc(primary.sub || "market history")} · ${esc(marketSummary)}${bestTail}</div>
+            <div class="modal-subline">
+              ${primary.sub ? `<span>${esc(primary.sub)}</span>` : ""}
+              ${marketSummaryHtml}
+              ${bestTail}
+            </div>
           </div>
-          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close chart modal">✕</button>
+          <div class="modal-head-actions">
+            <button
+              type="button"
+              class="modal-fav-btn ${watchlisted ? "is-fav" : ""}"
+              id="modalFavBtn"
+              aria-pressed="${watchlisted ? "true" : "false"}"
+            >
+              ${watchlisted ? "★ Watchlisted" : "☆ Watchlist"}
+            </button>
+            <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close chart modal">✕</button>
+          </div>
         </div>
 
         <div class="modal-toolbar">
           <div class="chart-legend">
-            ${primary.poly !== null || rendered.polyPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--cyan)"></span> Polymarket</span>` : ""}
-            ${primary.kalshi !== null || rendered.kalshiPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--lav)"></span> Kalshi</span>` : ""}
-            ${primary.best ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--gold)"></span> Best Book</span>` : ""}
+            ${primary.poly !== null || rendered.polyPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--poly)"></span> Polymarket</span>` : ""}
+            ${primary.kalshi !== null || rendered.kalshiPts.length > 0 ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--kalshi)"></span> Kalshi</span>` : ""}
+            ${primary.best ? `<span class="legend-item"><span class="legend-swatch" style="background:var(--trophy)"></span> Best Book</span>` : ""}
             <span class="legend-item"><span class="legend-swatch" style="background:#9e7890"></span> Ghost Comp</span>
           </div>
           <div class="modal-controls-right">
@@ -521,7 +532,7 @@ function renderModal(): void {
         </div>
 
         <div>
-          <div style="color:var(--mut);font-size:16px;margin-bottom:6px">&gt; compare ghost nominees (dashed #9e7890):</div>
+          <div style="color:var(--mut);font-size:13px;font-weight:600;margin-bottom:6px">Compare contenders</div>
           <div class="ghost-rail">
             <span class="ghost-chip primary">★ ${esc(primary.name)}</span>
             ${siblings
@@ -529,7 +540,7 @@ function renderModal(): void {
                 (sib) => `
                   <button
                     type="button"
-                    class="ghost-chip ${st.ghostSlugs.has(sib.slug) ? "active" : ""}"
+                    class="ghost-chip num-tab ${st.ghostSlugs.has(sib.slug) ? "active" : ""}"
                     data-ghost-slug="${esc(sib.slug)}"
                   >
                     + ${esc(sib.name)} (${esc(formatPctSummary(sib.pct))})
@@ -544,6 +555,22 @@ function renderModal(): void {
   `;
 
   document.getElementById("modalCloseBtn")?.addEventListener("click", closeChartModal);
+  document.getElementById("modalFavBtn")?.addEventListener("click", () => {
+    toggleFavorite({
+      key: favKey,
+      showSlug: opts.showSlug,
+      showShortName: opts.showShortName,
+      catSlug: opts.category.slug,
+      catName: opts.category.name,
+      contenderId: primary.id,
+      contenderSlug: primary.slug,
+      name: primary.name,
+      sub: primary.sub,
+      pic: primary.pic,
+      img: primary.img,
+    });
+    renderModal();
+  });
   document.getElementById("modalBackdrop")?.addEventListener("click", (ev) => {
     if (ev.target === ev.currentTarget) closeChartModal();
   });

@@ -5,11 +5,11 @@ import {
   type ContenderItem,
   type OutlierItem,
 } from "@awardsodds/shared";
-import { badge, hasAnyBooks } from "../lib/books.js";
+import { badge, hasAnyBooks, renderExchangeSplitsHtml } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
+import { mountMoversDrawer } from "../lib/movers.js";
 import { renderHeroVisual, renderMiniAvatar } from "../lib/portrait.js";
 import { openChartModal } from "../modal/chart.js";
-import { registerRouteCleanup } from "../router.js";
 
 export function formatChgBadge(chg: number): { cls: string; text: string } {
   if (chg >= 0.05) {
@@ -25,34 +25,21 @@ function renderHeroMarketPill(active: ContenderItem): { main: string; sub: strin
   if (active.best) {
     return {
       main: `${badge(active.best.book)} <span>${esc(active.best.odds)}</span>`,
-      sub: "best in market · tap for chart",
+      sub: "tap for chart",
     };
   }
 
-  if (active.poly !== null && active.kalshi !== null) {
+  const splits = renderExchangeSplitsHtml(active.poly, active.kalshi);
+  if (splits) {
     return {
-      main: `${badge("Polymarket")} <span>${esc(formatPctSummary(active.poly))}</span> <span class="muted-dash">·</span> ${badge("Kalshi")} <span>${esc(formatPctSummary(active.kalshi))}</span>`,
-      sub: "market line · tap for chart",
-    };
-  }
-
-  if (active.poly !== null) {
-    return {
-      main: `${badge("Polymarket")} <span>${esc(formatPctSummary(active.poly))}</span>`,
-      sub: "market line · tap for chart",
-    };
-  }
-
-  if (active.kalshi !== null) {
-    return {
-      main: `${badge("Kalshi")} <span>${esc(formatPctSummary(active.kalshi))}</span>`,
-      sub: "kalshi-only · tap for chart",
+      main: splits,
+      sub: "tap for chart",
     };
   }
 
   return {
     main: `<span>${esc(formatPctSummary(active.pct))}</span>`,
-    sub: "market line · tap for chart",
+    sub: "tap for chart",
   };
 }
 
@@ -61,15 +48,8 @@ function renderStripCornerBadge(c: ContenderItem, booksExist: boolean): string {
     return `<span>${badge(c.best.book)} ${esc(c.best.odds)}</span>`;
   }
   if (!booksExist) {
-    if (c.poly !== null && c.kalshi !== null) {
-      return `<span>${badge("Kalshi")} ${esc(formatPctSummary(c.kalshi))}</span>`;
-    }
-    if (c.kalshi !== null) {
-      return `<span>${badge("Kalshi")}</span>`;
-    }
-    if (c.poly !== null) {
-      return `<span>${badge("Polymarket")}</span>`;
-    }
+    const splits = renderExchangeSplitsHtml(c.poly, c.kalshi);
+    if (splits) return splits;
   }
   return `<span class="muted-dash">—</span>`;
 }
@@ -81,7 +61,7 @@ export function renderOutliersSection(outliers: OutlierItem[]): string {
 
   return `
     <section class="outliers-section">
-      <div class="sec-label"><span class="sec-star">★</span> 💸 widest outliers · book vs poly</div>
+      <div class="sec-label"><span class="sec-star">★</span> Widest Outliers — Book vs Poly</div>
       <div class="outliers-grid">
         ${topThree
           .map((o, idx) => {
@@ -105,8 +85,8 @@ export function renderOutliersSection(outliers: OutlierItem[]): string {
                     <div class="arb-cat">${esc(o.cat)}</div>
                   </div>
                 </div>
-                <div class="arb-prices">
-                  <span>${badge(o.book)} <strong>${esc(o.odds)}</strong> vs poly ${esc(formatPctSummary(o.poly))}</span>
+                <div class="arb-prices num-tab">
+                  <span>${badge(o.book)} <strong>${esc(o.odds)}</strong> vs ${renderExchangeSplitsHtml(o.poly, null)}</span>
                   <span class="arb-off">${o.off.toFixed(1)}% off</span>
                 </div>
               </article>
@@ -131,9 +111,6 @@ function renderCategoryBlockInner(
 
   const seedBase = catIdx * 17 + safeIdx;
   const chg = formatChgBadge(active.chg);
-  const isKalshiOnlyCat =
-    cat.contenders.length > 0 &&
-    cat.contenders.every((c) => c.poly === null && c.kalshi !== null);
 
   const backLeaderHtml =
     safeIdx !== 0
@@ -141,19 +118,9 @@ function renderCategoryBlockInner(
       : "";
 
   const pill = renderHeroMarketPill(active);
-  const catSubText = cat.sub
-    ? isKalshiOnlyCat
-      ? `${cat.sub} · kalshi-only`
-      : cat.sub
-    : isKalshiOnlyCat
-    ? "kalshi-only market"
-    : booksExist
-    ? "market vs books"
-    : "polymarket vs kalshi";
 
   return `
     <h2 class="cat">${esc(cat.name)}</h2>
-    <div class="cat-sub">&gt; ${esc(catSubText)}</div>
 
     <div class="hero-stage">
       <span class="vf-corner c-tl"></span>
@@ -171,7 +138,7 @@ function renderCategoryBlockInner(
       </div>
 
       <div class="hero-bottom-left">
-        <div class="hero-pct-row">
+        <div class="hero-pct-row num-tab">
           <span class="hero-pct">${esc(formatPctSummary(active.pct))}</span>
           <span class="hero-chg ${chg.cls}">${esc(chg.text)}</span>
         </div>
@@ -205,12 +172,12 @@ function renderCategoryBlockInner(
               <div class="scell-head">
                 ${renderMiniAvatar(c.name, c.pic, catIdx * 17 + idx, c.img)}
                 <div class="scell-meta">
-                  <div class="scell-rank">#${idx + 1} · <span class="${itemChg.cls}">${esc(itemChg.text)}</span></div>
+                  <div class="scell-rank num-tab"><span>#${idx + 1}</span> <span class="${itemChg.cls}">${esc(itemChg.text)}</span></div>
                   <div class="scell-name">${esc(c.name)}</div>
                   ${c.sub ? `<div class="scell-sub">${esc(c.sub)}</div>` : ""}
                 </div>
               </div>
-              <div class="scell-foot">
+              <div class="scell-foot num-tab">
                 <span class="scell-pct">${esc(formatPctSummary(c.pct))}</span>
                 ${miniBook}
               </div>
@@ -237,12 +204,15 @@ function scrollActiveCellIntoStrip(sectionEl: HTMLElement, prevScrollLeft?: numb
   const viewRight = viewLeft + strip.clientWidth;
 
   if (cellLeft < viewLeft || cellRight > viewRight) {
-    const targetLeft = Math.max(0, cellLeft - Math.round((strip.clientWidth - activeCell.offsetWidth) / 2));
+    const targetLeft = Math.max(
+      0,
+      cellLeft - Math.round((strip.clientWidth - activeCell.offsetWidth) / 2)
+    );
     strip.scrollTo({ left: targetLeft, behavior: "smooth" });
   }
 }
 
-export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): void {
+export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): () => void {
   const selectedByCat = new Map<string, number>();
   const hoveredCats = new Set<string>();
   const pausedUntilByCat = new Map<string, number>();
@@ -252,39 +222,8 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
   const MANUAL_PAUSE_MS = 60_000;
   const MAX_CYCLE_DEPTH = 5;
 
-  const moversHtml =
-    board.movers.length > 0
-      ? `
-        <section>
-          <div class="sec-label"><span class="sec-star">★</span> 🔥 movers · last 24h</div>
-          <div class="movers-rail">
-            ${board.movers
-              .map((m) => {
-                const icon = m.chg >= 0 ? "🚀" : "📉";
-                const chg = formatChgBadge(m.chg);
-                return `
-                  <button
-                    type="button"
-                    class="mchip"
-                    data-mover-cat="${esc(m.catSlug)}"
-                    data-mover-cid="${m.contenderId}"
-                  >
-                    <div class="mchip-top">
-                      <span class="mchip-name">${icon} ${esc(m.name)}</span>
-                      <span class="${chg.cls}">${esc(chg.text)}</span>
-                    </div>
-                    <div class="mchip-cat">${esc(m.cat)}</div>
-                  </button>
-                `;
-              })
-              .join("")}
-          </div>
-        </section>
-      `
-      : "";
-
   container.innerHTML = `
-    ${moversHtml}
+    <div id="cinemaMoversRoot"></div>
 
     <div id="cinemaCategories" class="cinema-grid">
       ${board.categories
@@ -302,7 +241,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
 
     <div class="board-footer-bar">
       <a class="full-table-link" href="/${esc(board.showSlug)}/table" data-nav id="cinemaFullTableLink">▶ View full table →</a>
-      <span style="color:var(--mut)">film categories only · zero tv clutter</span>
+      <span style="color:var(--mut)">film categories only</span>
     </div>
   `;
 
@@ -324,6 +263,26 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     }
   }
 
+  // Mount expandable multi-window Movers drawer
+  const moversRoot = container.querySelector<HTMLElement>("#cinemaMoversRoot");
+  if (moversRoot) {
+    mountMoversDrawer(moversRoot, board, (catSlug, contenderId) => {
+      const cat = board.categories.find((c) => c.slug === catSlug);
+      if (!cat) return;
+      const idx = cat.contenders.findIndex((c) => c.id === contenderId);
+      if (idx >= 0) {
+        pausedUntilByCat.set(catSlug, Date.now() + MANUAL_PAUSE_MS);
+        selectCategoryContender(catSlug, idx, true);
+      }
+      void openChartModal({
+        showSlug: board.showSlug,
+        showShortName: board.showShortName,
+        category: cat,
+        contenderId,
+      });
+    });
+  }
+
   // Click-and-drag horizontal scrolling on every .contender-strip
   let dragStrip: HTMLElement | null = null;
   let dragStartX = 0;
@@ -331,7 +290,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
   let didDrag = false;
   let suppressNextClickUntil = 0;
 
-  container.addEventListener("pointerdown", (ev) => {
+  const onPointerDown = (ev: PointerEvent) => {
     if (ev.button !== 0) return;
     const target = ev.target as HTMLElement | null;
     const strip = target?.closest<HTMLElement>(".contender-strip");
@@ -340,7 +299,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     dragStartX = ev.clientX;
     dragStartScrollLeft = strip.scrollLeft;
     didDrag = false;
-  });
+  };
 
   const onPointerMove = (ev: PointerEvent) => {
     if (!dragStrip) return;
@@ -367,22 +326,25 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     didDrag = false;
   };
 
+  container.addEventListener("pointerdown", onPointerDown);
   window.addEventListener("pointermove", onPointerMove);
   window.addEventListener("pointerup", onPointerUp);
   window.addEventListener("pointercancel", onPointerUp);
 
   // Pause auto-advance while hovering a category tile
-  container.addEventListener("pointerover", (ev) => {
+  const onPointerOver = (ev: PointerEvent) => {
     const sec = (ev.target as HTMLElement | null)?.closest<HTMLElement>("[data-cat-section]");
     if (sec?.dataset.catSection) hoveredCats.add(sec.dataset.catSection);
-  });
-  container.addEventListener("pointerout", (ev) => {
+  };
+  const onPointerOut = (ev: PointerEvent) => {
     const sec = (ev.target as HTMLElement | null)?.closest<HTMLElement>("[data-cat-section]");
     const related = ev.relatedTarget as HTMLElement | null;
     if (sec?.dataset.catSection && (!related || !sec.contains(related))) {
       hoveredCats.delete(sec.dataset.catSection);
     }
-  });
+  };
+  container.addEventListener("pointerover", onPointerOver);
+  container.addEventListener("pointerout", onPointerOut);
 
   // Staggered 20-second auto-advance across top 5 contenders per tile
   const timers: number[] = [];
@@ -397,6 +359,7 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
         if (hoveredCats.has(cat.slug)) return;
         const pausedUntil = pausedUntilByCat.get(cat.slug) ?? 0;
         if (Date.now() < pausedUntil) return;
+        if (document.getElementById("modalBackdrop")) return;
 
         const current = selectedByCat.get(cat.slug) ?? 0;
         const nextIdx = (current + 1) % cycleCount;
@@ -409,18 +372,8 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
     timers.push(startTimer);
   });
 
-  registerRouteCleanup(() => {
-    window.removeEventListener("pointermove", onPointerMove);
-    window.removeEventListener("pointerup", onPointerUp);
-    window.removeEventListener("pointercancel", onPointerUp);
-    for (const id of timers) {
-      window.clearTimeout(id);
-      window.clearInterval(id);
-    }
-  });
-
-  // Event delegation inside Cinema container so swapping hero contenders stays crisp and fast
-  container.addEventListener("click", (ev) => {
+  // Event delegation inside Cinema container
+  const onClick = (ev: MouseEvent) => {
     if (Date.now() < suppressNextClickUntil) {
       ev.preventDefault();
       ev.stopPropagation();
@@ -463,22 +416,6 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
       return;
     }
 
-    const moverChip = target.closest<HTMLElement>("[data-mover-cat]");
-    if (moverChip) {
-      const catSlug = moverChip.dataset.moverCat!;
-      const cid = Number(moverChip.dataset.moverCid ?? "0");
-      const cat = board.categories.find((c) => c.slug === catSlug);
-      if (cat) {
-        void openChartModal({
-          showSlug: board.showSlug,
-          showShortName: board.showShortName,
-          category: cat,
-          contenderId: cid,
-        });
-      }
-      return;
-    }
-
     const arbCard = target.closest<HTMLElement>("[data-outlier-cat]");
     if (arbCard) {
       const catSlug = arbCard.dataset.outlierCat!;
@@ -493,5 +430,20 @@ export function renderCinemaView(container: HTMLElement, board: BoardSnapshot): 
         });
       }
     }
-  });
+  };
+  container.addEventListener("click", onClick);
+
+  return () => {
+    container.removeEventListener("pointerdown", onPointerDown);
+    container.removeEventListener("pointerover", onPointerOver);
+    container.removeEventListener("pointerout", onPointerOut);
+    container.removeEventListener("click", onClick);
+    window.removeEventListener("pointermove", onPointerMove);
+    window.removeEventListener("pointerup", onPointerUp);
+    window.removeEventListener("pointercancel", onPointerUp);
+    for (const id of timers) {
+      window.clearTimeout(id);
+      window.clearInterval(id);
+    }
+  };
 }

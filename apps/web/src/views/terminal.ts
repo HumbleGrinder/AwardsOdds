@@ -151,7 +151,6 @@ export function renderTerminalTablesHtml(
         <section class="term-cat-block">
           <div class="term-cat-head">
             <h2 class="term-cat-title">${esc(cat.name)}</h2>
-            <span style="color:var(--mut);font-size:17px">${esc(cat.sub)}</span>
           </div>
           <table class="term-table">
             ${colgroupHtml}

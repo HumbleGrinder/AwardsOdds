@@ -134,7 +134,6 @@ export function renderFullTablePage(
           <section style="margin-bottom:28px">
             <div class="term-cat-head">
               <h2 class="term-cat-title">${esc(cat.name)}</h2>
-              <span style="color:var(--mut);font-size:17px">${esc(cat.sub)}</span>
             </div>
             <div class="matrix-scroll">
               <table class="matrix-table ${booksExist ? "" : "no-books"}">

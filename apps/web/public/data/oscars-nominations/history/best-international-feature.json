@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-international-feature",
-  "generatedAt": "2026-12-11T16:42:09.821Z",
+  "generatedAt": "2026-12-11T16:47:16.389Z",
   "catalysts": [],
   "series": {
     "la-bola-negra": {
@@ -914,10 +914,6 @@
       "polymarket": [
         [
           "2026-12-09",
-          68
-        ],
-        [
-          "2026-12-09T16:47:09Z",
           68.5
         ],
         [
@@ -1790,6 +1786,10 @@
         [
           "2026-12-11T16:26:11Z",
           15
+        ],
+        [
+          "2026-12-11T16:47:02Z",
+          14.5
         ]
       ],
       "kalshi": [
@@ -1893,10 +1893,6 @@
       "polymarket": [
         [
           "2026-12-09",
-          6.75
-        ],
-        [
-          "2026-12-09T16:47:09Z",
           5.7
         ],
         [

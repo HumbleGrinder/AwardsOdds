@@ -95,7 +95,7 @@ sudo systemctl enable --now awardsodds-poll.timer
 echo ""
 systemctl list-timers --all awardsodds-poll.timer --no-pager || true
 echo ""
-echo "[install-poll-timer] Installed & enabled (DB-only every 30m + 60s jitter; no git pushes)."
+echo "[install-poll-timer] Installed & enabled (live poll + delta-gated git push every 15m)."
 echo "  Run once immediately : sudo systemctl start awardsodds-poll.service"
 echo "  Tail collector logs  : sudo journalctl -u awardsodds-poll.service -n 50 -f"
 echo "  Uninstall later      : ${SCRIPT_DIR}/install-poll-timer.sh --uninstall"

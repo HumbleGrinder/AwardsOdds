@@ -1,5 +1,5 @@
 [Unit]
-Description=AwardsOdds Polymarket & Kalshi DB-Only Poll
+Description=AwardsOdds Polymarket & Kalshi Poll + Live Sync
 After=network-online.target postgresql.service
 Wants=network-online.target
 
@@ -10,10 +10,11 @@ Group=__GROUP__
 WorkingDirectory=__REPO_ROOT__
 Environment=HOME=__HOME__
 Environment=BOTS_VENV=__HOME__/bots-venv
-ExecStart=__REPO_ROOT__/deploy/pi/run-poll-and-sync.sh --no-sync
+Environment=ALLOW_MAIN_PUSH=1
+ExecStart=__REPO_ROOT__/deploy/pi/run-poll-and-sync.sh --push
 Nice=10
 IOSchedulingClass=idle
-MemoryMax=256M
-TimeoutStartSec=180
+MemoryMax=512M
+TimeoutStartSec=240
 StandardOutput=journal
 StandardError=journal

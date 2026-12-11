@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-cinematography",
-  "generatedAt": "2026-12-11T22:23:30.590Z",
+  "generatedAt": "2026-12-11T22:39:00.659Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -361,6 +361,10 @@
         ],
         [
           "2026-12-11T18:28:45Z",
+          20.5
+        ],
+        [
+          "2026-12-11T22:38:25Z",
           20.5
         ]
       ]

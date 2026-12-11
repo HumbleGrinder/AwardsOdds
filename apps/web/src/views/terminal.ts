@@ -102,7 +102,7 @@ export function renderTerminalTablesHtml(
       const colgroupHtml = booksExist
         ? `
           <colgroup>
-            <col style="width:32px">
+            <col style="width:40px">
             <col>
             <col class="hideM term-hide-2col" style="width:94px">
             <col class="hideM" style="width:66px">
@@ -115,7 +115,7 @@ export function renderTerminalTablesHtml(
         `
         : `
           <colgroup>
-            <col style="width:28px">
+            <col style="width:40px">
             <col>
             <col class="hideM" style="width:74px">
             <col style="width:68px">

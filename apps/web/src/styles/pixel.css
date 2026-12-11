@@ -1523,8 +1523,14 @@ h2.cat {
 
 .td-rank {
   color: var(--mut);
-  font-family: "Silkscreen", "Press Start 2P", monospace;
-  font-size: 11px;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 700;
+  padding-left: 6px !important;
+  padding-right: 4px !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
 }
 
 .leader-row .td-rank {

@@ -128,13 +128,68 @@ async function copyTextFallback(text: string): Promise<void> {
   document.body.removeChild(ta);
 }
 
+const JOINT_NOMINEE_ALIASES: Record<string, { slug: string; name: string }> = {
+  "javier-calvo": {
+    slug: "javier-calvo-and-javier-ambrossi",
+    name: "Javier Calvo & Javier Ambrossi",
+  },
+  "javier-ambrossi": {
+    slug: "javier-calvo-and-javier-ambrossi",
+    name: "Javier Calvo & Javier Ambrossi",
+  },
+  "javier-ambrossi-and-javier-calvo": {
+    slug: "javier-calvo-and-javier-ambrossi",
+    name: "Javier Calvo & Javier Ambrossi",
+  },
+};
+
+function mergeJointNominees(raw: NominationsSnapshot): NominationsSnapshot {
+  return {
+    ...raw,
+    categories: raw.categories.map((cat) => {
+      const mergedByKey = new Map<string, ContenderItem>();
+      const order: string[] = [];
+
+      for (const c of cat.contenders) {
+        const alias = JOINT_NOMINEE_ALIASES[c.slug];
+        const key = alias ? alias.slug : c.slug;
+        const existing = mergedByKey.get(key);
+        if (!existing) {
+          mergedByKey.set(key, alias ? { ...c, name: alias.name } : c);
+          order.push(key);
+        } else {
+          const existingScore =
+            (existing.poly !== null && existing.kalshi !== null ? 1000 : 0) + existing.pct;
+          const nextScore =
+            (c.poly !== null && c.kalshi !== null ? 1000 : 0) + c.pct;
+          const winner = nextScore > existingScore ? c : existing;
+          const other = winner === c ? existing : c;
+          mergedByKey.set(key, {
+            ...winner,
+            name: alias ? alias.name : winner.name,
+            poly: winner.poly ?? other.poly,
+            kalshi: winner.kalshi ?? other.kalshi,
+            img: winner.img ?? other.img,
+          });
+        }
+      }
+
+      const merged = order
+        .map((k) => mergedByKey.get(k)!)
+        .sort((a, b) => b.pct - a.pct);
+      return { ...cat, contenders: merged };
+    }),
+  };
+}
+
 export function renderNominationsPage(
   container: HTMLElement,
-  nomBoard: NominationsSnapshot,
+  rawNomBoard: NominationsSnapshot,
   _showsIndex: ShowsIndex,
   initialBuilder: boolean = false
 ): void {
-  document.title = `${nomBoard.showName} Nominations · awardsodds.com`;
+  const nomBoard = mergeJointNominees(rawNomBoard);
+  document.title = `${nomBoard.showName} Nominations — awardsodds.com`;
 
   let builderActive = initialBuilder;
   let oddsMode: TerminalOddsMode = "pct";
@@ -205,11 +260,10 @@ export function renderNominationsPage(
                 <h2 class="term-cat-title">${esc(cat.shortName)}</h2>
                 <span class="nom-slot-tag">${cat.slotLimit} SLOTS</span>
               </div>
-              <span style="color:var(--mut);font-size:16px">${esc(cat.sub)}</span>
             </div>
             <table class="term-table">
               <colgroup>
-                <col style="width:28px">
+                <col style="width:40px">
                 <col>
                 <col style="width:72px">
                 <col style="width:88px">

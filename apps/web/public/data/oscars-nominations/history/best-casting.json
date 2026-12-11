@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-casting",
-  "generatedAt": "2026-12-11T16:07:12.319Z",
+  "generatedAt": "2026-12-11T16:11:12.166Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -1253,6 +1253,10 @@
         [
           "2026-12-11T16:07:08Z",
           11
+        ],
+        [
+          "2026-12-11T16:11:02Z",
+          11.5
         ]
       ]
     },

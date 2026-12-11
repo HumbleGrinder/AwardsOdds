@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-supporting-actor",
-  "generatedAt": "2026-12-11T16:07:12.319Z",
+  "generatedAt": "2026-12-11T16:11:12.166Z",
   "catalysts": [],
   "series": {
     "paul-giamatti": {
@@ -229,6 +229,10 @@
         [
           "2026-12-11T16:07:08Z",
           91.5
+        ],
+        [
+          "2026-12-11T16:11:02Z",
+          91
         ]
       ]
     },
@@ -3589,6 +3593,10 @@
         [
           "2026-12-11T16:07:08Z",
           3.5
+        ],
+        [
+          "2026-12-11T16:11:02Z",
+          4.5
         ]
       ]
     },

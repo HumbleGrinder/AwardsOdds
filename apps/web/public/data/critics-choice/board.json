@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-11T16:06:21.579Z",
+  "generatedAt": "2026-12-11T16:10:16.887Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -20,13 +20,6 @@
       "cat": "Foreign Film",
       "catSlug": "best-foreign-language-film",
       "chg": 8
-    },
-    {
-      "contenderId": 453,
-      "name": "La Bola Negra",
-      "cat": "Foreign Film",
-      "catSlug": "best-foreign-language-film",
-      "chg": -7
     },
     {
       "contenderId": 443,
@@ -76,6 +69,13 @@
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": -4.3
+    },
+    {
+      "contenderId": 453,
+      "name": "La Bola Negra",
+      "cat": "Foreign Film",
+      "catSlug": "best-foreign-language-film",
+      "chg": -4
     }
   ],
   "categories": [
@@ -251,7 +251,7 @@
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
           "pct": 75,
-          "chg": 4,
+          "chg": 3.5,
           "kalshi": 73.5,
           "poly": 76.5,
           "best": null,
@@ -265,9 +265,9 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/nathan-fielder-lance-oppenheim.jpg",
-          "pct": 11.48,
+          "pct": 11.73,
           "chg": -1.1,
-          "kalshi": 13,
+          "kalshi": 13.5,
           "poly": 9.95,
           "best": null,
           "second": null,
@@ -280,10 +280,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 11.3,
-          "chg": 3.6,
+          "pct": 10.5,
+          "chg": -0.9,
           "kalshi": 2,
-          "poly": 20.6,
+          "poly": 19,
           "best": null,
           "second": null,
           "allBooks": []
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 15.73,
-          "chg": -0.9,
+          "chg": -2.5,
           "kalshi": 16.5,
           "poly": 14.95,
           "best": null,
@@ -605,7 +605,7 @@
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
           "pct": 9.4,
-          "chg": -0.7,
+          "chg": -1.4,
           "kalshi": 5.5,
           "poly": 13.3,
           "best": null,
@@ -672,9 +672,9 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
-          "pct": 13,
+          "pct": 13.25,
           "chg": 5.9,
-          "kalshi": 13.5,
+          "kalshi": 14,
           "poly": 12.5,
           "best": null,
           "second": null,
@@ -1133,7 +1133,7 @@
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
           "pct": 57.5,
-          "chg": -7,
+          "chg": -4,
           "kalshi": 57.5,
           "poly": null,
           "best": null,

@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-original-song",
-  "generatedAt": "2026-12-11T17:27:54.005Z",
+  "generatedAt": "2026-12-11T17:43:32.383Z",
   "catalysts": [],
   "series": {
     "your-god-is-sleeping": {
@@ -1079,6 +1079,10 @@
         [
           "2026-12-11T16:40:52Z",
           33
+        ],
+        [
+          "2026-12-11T17:42:13Z",
+          32.5
         ]
       ]
     }

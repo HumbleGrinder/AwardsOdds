@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-11T21:52:12.355Z",
+  "generatedAt": "2026-12-11T22:07:22.501Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -26,7 +26,7 @@
       "name": "Sophie Okonedo",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
-      "chg": 7.8
+      "chg": 7.7
     },
     {
       "contenderId": 476,
@@ -40,7 +40,7 @@
       "name": "Andrew Garfield",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
-      "chg": 6
+      "chg": 6.5
     },
     {
       "contenderId": 86,
@@ -57,13 +57,6 @@
       "chg": 4.5
     },
     {
-      "contenderId": 83,
-      "name": "The Odyssey",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": -4.5
-    },
-    {
       "contenderId": 443,
       "name": "Coyote vs. Acme",
       "cat": "Best Comedy",
@@ -76,6 +69,13 @@
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
       "chg": 4.5
+    },
+    {
+      "contenderId": 83,
+      "name": "The Odyssey",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": -3.5
     }
   ],
   "categories": [
@@ -108,24 +108,9 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 25.5,
-          "chg": -4.5,
+          "chg": -3.5,
           "kalshi": 25.5,
           "poly": 25.5,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 86,
-          "slug": "la-bola-negra",
-          "name": "La Bola Negra",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 1.8,
-          "chg": -4.9,
-          "kalshi": 3,
-          "poly": 0.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -156,6 +141,21 @@
           "chg": 0,
           "kalshi": 1.5,
           "poly": 1.65,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 86,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 1.55,
+          "chg": -4.9,
+          "kalshi": 2.5,
+          "poly": 0.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -251,7 +251,7 @@
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
           "pct": 74.5,
-          "chg": 2,
+          "chg": 1,
           "kalshi": 73.5,
           "poly": 75.5,
           "best": null,
@@ -295,10 +295,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
-          "pct": 8.6,
-          "chg": -0.6,
+          "pct": 8.43,
+          "chg": -0.2,
           "kalshi": 4,
-          "poly": 13.2,
+          "poly": 12.85,
           "best": null,
           "second": null,
           "allBooks": []
@@ -348,10 +348,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-malkovich.jpg",
-          "pct": 58.75,
-          "chg": -1,
+          "pct": 59.25,
+          "chg": 0,
           "kalshi": 57.5,
-          "poly": 60,
+          "poly": 61,
           "best": null,
           "second": null,
           "allBooks": []
@@ -378,10 +378,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/anthony-ippolito.jpg",
-          "pct": 10.83,
-          "chg": 0,
+          "pct": 10.9,
+          "chg": 0.2,
           "kalshi": 8.5,
-          "poly": 13.15,
+          "poly": 13.3,
           "best": null,
           "second": null,
           "allBooks": []
@@ -446,10 +446,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
-          "pct": 72,
-          "chg": -0.5,
-          "kalshi": 72,
-          "poly": 72,
+          "pct": 72.75,
+          "chg": 0.5,
+          "kalshi": 72.5,
+          "poly": 73,
           "best": null,
           "second": null,
           "allBooks": []
@@ -462,7 +462,7 @@
           "pic": true,
           "img": "/images/people/jeon-do-yeon.jpg",
           "pct": 13.33,
-          "chg": -2.6,
+          "chg": -2.7,
           "kalshi": 12,
           "poly": 14.65,
           "best": null,
@@ -544,10 +544,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/andrew-garfield.jpg",
-          "pct": 40.25,
-          "chg": 6,
-          "kalshi": 36.5,
-          "poly": 44,
+          "pct": 41,
+          "chg": 6.5,
+          "kalshi": 37.5,
+          "poly": 44.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -604,10 +604,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
-          "pct": 9.38,
-          "chg": -0.7,
+          "pct": 8.98,
+          "chg": -1.6,
           "kalshi": 5.5,
-          "poly": 13.25,
+          "poly": 12.45,
           "best": null,
           "second": null,
           "allBooks": []
@@ -643,7 +643,7 @@
           "pic": true,
           "img": "/images/people/amanda-seyfried.jpg",
           "pct": 48.5,
-          "chg": -3.5,
+          "chg": -3,
           "kalshi": 47.5,
           "poly": 49.5,
           "best": null,
@@ -673,7 +673,7 @@
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
           "pct": 14.18,
-          "chg": 7.8,
+          "chg": 7.7,
           "kalshi": 14,
           "poly": 14.35,
           "best": null,

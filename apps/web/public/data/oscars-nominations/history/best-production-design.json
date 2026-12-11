@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-production-design",
-  "generatedAt": "2026-12-11T18:29:20.328Z",
+  "generatedAt": "2026-12-11T18:45:31.456Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -681,6 +681,10 @@
         [
           "2026-12-11T16:26:11Z",
           11
+        ],
+        [
+          "2026-12-11T18:45:11Z",
+          10.5
         ]
       ],
       "kalshi": []
@@ -1242,6 +1246,10 @@
         [
           "2026-12-11T18:29:00Z",
           30
+        ],
+        [
+          "2026-12-11T18:45:11Z",
+          31
         ]
       ],
       "kalshi": []

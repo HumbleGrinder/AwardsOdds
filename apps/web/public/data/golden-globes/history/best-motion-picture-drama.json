@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-motion-picture-drama",
-  "generatedAt": "2026-12-11T18:29:20.328Z",
+  "generatedAt": "2026-12-11T18:45:31.456Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -631,6 +631,10 @@
         [
           "2026-12-11T18:27:53Z",
           40.5
+        ],
+        [
+          "2026-12-11T18:44:03Z",
+          40
         ]
       ],
       "kalshi": [
@@ -1447,6 +1451,10 @@
         [
           "2026-12-11T18:27:53Z",
           19.75
+        ],
+        [
+          "2026-12-11T18:44:03Z",
+          18.85
         ]
       ],
       "kalshi": [

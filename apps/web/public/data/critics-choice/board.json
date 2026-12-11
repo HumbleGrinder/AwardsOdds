@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-11T20:02:32.111Z",
+  "generatedAt": "2026-12-11T20:18:02.203Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,7 +12,7 @@
       "name": "You Can See Everything",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 16
+      "chg": 17
     },
     {
       "contenderId": 476,
@@ -22,18 +22,11 @@
       "chg": -7.5
     },
     {
-      "contenderId": 94,
-      "name": "Javier Calvo & Javier Ambrossi",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 6.5
-    },
-    {
       "contenderId": 120,
       "name": "Sophie Okonedo",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
-      "chg": 6.4
+      "chg": 6.7
     },
     {
       "contenderId": 113,
@@ -43,18 +36,18 @@
       "chg": 5.6
     },
     {
+      "contenderId": 112,
+      "name": "Sam Rockwell",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 5.1
+    },
+    {
       "contenderId": 459,
       "name": "The Odyssey",
       "cat": "Cinematography",
       "catSlug": "best-cinematography",
       "chg": 5
-    },
-    {
-      "contenderId": 112,
-      "name": "Sam Rockwell",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "chg": 4.7
     },
     {
       "contenderId": 441,
@@ -76,6 +69,13 @@
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": -4.5
+    },
+    {
+      "contenderId": 132,
+      "name": "The Invite",
+      "cat": "Adapted Screenplay",
+      "catSlug": "best-adapted-screenplay",
+      "chg": 4
     }
   ],
   "categories": [
@@ -93,7 +93,7 @@
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
           "pct": 70.75,
-          "chg": 16,
+          "chg": 17,
           "kalshi": 71,
           "poly": 70.5,
           "best": null,
@@ -250,25 +250,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
-          "pct": 75,
-          "chg": 3,
+          "pct": 75.25,
+          "chg": 3.5,
           "kalshi": 73.5,
-          "poly": 76.5,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 94,
-          "slug": "javier-calvo-javier-ambrossi",
-          "name": "Javier Calvo & Javier Ambrossi",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 11.85,
-          "chg": 6.5,
-          "kalshi": 2,
-          "poly": 21.7,
+          "poly": 77,
           "best": null,
           "second": null,
           "allBooks": []
@@ -280,10 +265,25 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/nathan-fielder-lance-oppenheim.jpg",
-          "pct": 11.73,
-          "chg": -1.1,
+          "pct": 11.63,
+          "chg": -1.3,
           "kalshi": 13.5,
-          "poly": 9.95,
+          "poly": 9.75,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 94,
+          "slug": "javier-calvo-javier-ambrossi",
+          "name": "Javier Calvo & Javier Ambrossi",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
+          "pct": 10.45,
+          "chg": -0.2,
+          "kalshi": 2,
+          "poly": 18.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -296,7 +296,7 @@
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
           "pct": 8.68,
-          "chg": 1.9,
+          "chg": 1.4,
           "kalshi": 1.5,
           "poly": 15.85,
           "best": null,
@@ -311,7 +311,7 @@
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
           "pct": 8.6,
-          "chg": 0.1,
+          "chg": -0.6,
           "kalshi": 4,
           "poly": 13.2,
           "best": null,
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.1,
-          "chg": -1,
+          "pct": 7.43,
+          "chg": -0.3,
           "kalshi": 3.5,
-          "poly": 10.7,
+          "poly": 11.35,
           "best": null,
           "second": null,
           "allBooks": []
@@ -363,10 +363,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
-          "pct": 21.25,
-          "chg": -1,
+          "pct": 20.5,
+          "chg": -4,
           "kalshi": 25.5,
-          "poly": 17,
+          "poly": 15.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -446,9 +446,9 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
-          "pct": 72.5,
-          "chg": 0.5,
-          "kalshi": 72.5,
+          "pct": 72.25,
+          "chg": -1,
+          "kalshi": 72,
           "poly": 72.5,
           "best": null,
           "second": null,
@@ -492,7 +492,7 @@
           "pic": true,
           "img": "/images/people/sandra-huller.jpg",
           "pct": 3.88,
-          "chg": -1.8,
+          "chg": -1.1,
           "kalshi": 2.5,
           "poly": 5.25,
           "best": null,
@@ -545,9 +545,9 @@
           "pic": true,
           "img": "/images/people/andrew-garfield.jpg",
           "pct": 37.75,
-          "chg": 0,
-          "kalshi": 37.5,
-          "poly": 38,
+          "chg": 1,
+          "kalshi": 36.5,
+          "poly": 39,
           "best": null,
           "second": null,
           "allBooks": []
@@ -574,10 +574,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
-          "pct": 15.85,
-          "chg": 4.7,
+          "pct": 16.02,
+          "chg": 5.1,
           "kalshi": 17,
-          "poly": 14.7,
+          "poly": 15.05,
           "best": null,
           "second": null,
           "allBooks": []
@@ -672,10 +672,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
-          "pct": 13.48,
-          "chg": 6.4,
+          "pct": 13.65,
+          "chg": 6.7,
           "kalshi": 14,
-          "poly": 12.95,
+          "poly": 13.3,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1035,7 +1035,7 @@
           "pic": false,
           "img": "/images/movies/wildwood.jpg",
           "pct": 81,
-          "chg": -2,
+          "chg": -1,
           "kalshi": 81,
           "poly": null,
           "best": null,
@@ -1246,7 +1246,7 @@
           "pic": false,
           "img": "/images/movies/dune-part-three.jpg",
           "pct": 23.5,
-          "chg": -2.5,
+          "chg": -3,
           "kalshi": 23.5,
           "poly": null,
           "best": null,

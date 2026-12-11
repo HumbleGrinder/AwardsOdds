@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-actress",
-  "generatedAt": "2026-12-11T20:03:30.693Z",
+  "generatedAt": "2026-12-11T20:18:59.870Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -334,6 +334,10 @@
         [
           "2026-12-11T19:47:22Z",
           72.5
+        ],
+        [
+          "2026-12-11T20:18:02Z",
+          72
         ]
       ]
     },

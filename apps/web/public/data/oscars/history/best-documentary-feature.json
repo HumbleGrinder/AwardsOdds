@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-documentary-feature",
-  "generatedAt": "2026-12-11T20:03:30.693Z",
+  "generatedAt": "2026-12-11T20:18:59.870Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -736,6 +736,10 @@
         [
           "2026-12-11T19:31:46Z",
           3
+        ],
+        [
+          "2026-12-11T20:18:16Z",
+          2.65
         ]
       ],
       "kalshi": [

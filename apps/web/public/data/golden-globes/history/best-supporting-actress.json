@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-supporting-actress",
-  "generatedAt": "2026-12-11T15:55:17.675Z",
+  "generatedAt": "2026-12-11T16:07:12.319Z",
   "catalysts": [],
   "series": {
     "anne-hathaway": {
@@ -257,6 +257,10 @@
         [
           "2026-12-11T15:29:02Z",
           24.5
+        ],
+        [
+          "2026-12-11T16:06:02Z",
+          25
         ]
       ]
     },
@@ -841,6 +845,10 @@
         [
           "2026-12-11T15:29:02Z",
           8.5
+        ],
+        [
+          "2026-12-11T16:06:02Z",
+          8
         ]
       ]
     },

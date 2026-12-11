@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-actress-musical-or-comedy",
-  "generatedAt": "2026-12-11T15:55:17.675Z",
+  "generatedAt": "2026-12-11T16:07:12.319Z",
   "catalysts": [],
   "series": {
     "julianne-moore": {
@@ -367,6 +367,10 @@
         [
           "2026-12-11T15:53:50Z",
           10.7
+        ],
+        [
+          "2026-12-11T16:05:52Z",
+          11.05
         ]
       ],
       "kalshi": [
@@ -841,6 +845,10 @@
         [
           "2026-12-11T12:24:12Z",
           3.5
+        ],
+        [
+          "2026-12-11T16:06:02Z",
+          3
         ]
       ]
     },

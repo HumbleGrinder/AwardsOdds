@@ -10,9 +10,7 @@ import { renderExchangeSplitsHtml } from "../lib/books.js";
 import { esc } from "../lib/escape.js";
 import { getFavoritesCount, onFavoritesChange } from "../lib/favorites.js";
 import {
-  formatCeremonyDate,
   formatLiveHubCountdown,
-  formatSmartAge,
 } from "../lib/time.js";
 import { registerRouteCleanup } from "../router.js";
 
@@ -22,18 +20,20 @@ const HUB_LOGOS: Record<string, { src: string; cls: string }> = {
   oscars: { src: "/images/logos/oscars.png", cls: "logo-osc" },
 };
 
+const CEREMONY_DATE_OVERRIDES: Record<string, string> = {
+  "critics-choice": "2027-01-03",
+  "golden-globes": "2027-01-10",
+};
+
+function getShowCeremonyDate(show: ShowSummary): string {
+  return CEREMONY_DATE_OVERRIDES[show.slug] ?? show.ceremonyDate;
+}
+
 function cleanShowTitle(show: ShowSummary): string {
   if (show.slug === "critics-choice") return "Critics Choice";
   if (show.slug === "golden-globes") return "Golden Globes";
   if (show.slug === "oscars") return "Oscars";
   return show.shortName || show.name;
-}
-
-function statusLabel(status: ShowSummary["status"], isOscars: boolean): string {
-  if (isOscars && status === "live") return "MAIN EVENT";
-  if (status === "live") return "LIVE";
-  if (status === "archived") return "FINAL";
-  return "SOON";
 }
 
 interface LiquidDiscrepancy {
@@ -158,9 +158,8 @@ function renderShowCard(
   const isEnterable = show.status !== "upcoming";
   const isOscars = show.slug === "oscars";
   const isGg = show.slug === "golden-globes";
-  const countdownText = formatLiveHubCountdown(show.ceremonyDate, now);
-  const ceremonyStr = formatCeremonyDate(show.ceremonyDate);
-  const updatedAge = formatSmartAge(board?.generatedAt ?? show.generatedAt, now);
+  const ceremonyDate = getShowCeremonyDate(show);
+  const countdownText = formatLiveHubCountdown(ceremonyDate, now);
   const logo = HUB_LOGOS[show.slug];
   const logoHtml = logo
     ? `<img class="card-logo-bg ${logo.cls}" src="${esc(logo.src)}" alt="" aria-hidden="true" />`
@@ -188,8 +187,7 @@ function renderShowCard(
   } else if (board) {
     const bp =
       board.categories.find((c) => c.slug === "best-picture") ?? board.categories[0];
-    const limit = isOscars ? 4 : 3;
-    const rows = (bp?.contenders ?? []).slice(0, limit);
+    const rows = (bp?.contenders ?? []).slice(0, 3);
     racePanelHtml = `
       <div class="hub-race-panel">
         <div class="hub-panel-kicker">${esc(bp?.name ?? "Best Picture")}</div>
@@ -244,21 +242,14 @@ function renderShowCard(
 
         <div class="card-content">
           <div class="show-card-head">
-            <div>
-              <h2 class="show-card-title">${esc(cleanShowTitle(show))}</h2>
-              <div class="card-meta-row num-tab">Updated ${esc(updatedAge)}</div>
-            </div>
-            <span class="status-tag is-gold">${statusLabel(show.status, true)}</span>
+            <h2 class="show-card-title">${esc(cleanShowTitle(show))}</h2>
           </div>
 
           <div class="marquee-split">
             ${racePanelHtml}
             <div class="marquee-right-col">
               <div class="countdown-box num-tab">
-                <div>
-                  <div class="cd-label">Ceremony — ${esc(ceremonyStr)}</div>
-                  <span class="countdown-val" data-countdown-date="${esc(show.ceremonyDate)}">${esc(countdownText)}</span>
-                </div>
+                <span class="countdown-val" data-countdown-date="${esc(ceremonyDate)}">${esc(countdownText)}</span>
               </div>
               ${renderDiscrepancyBar(disc)}
               ${actionHtml}
@@ -279,16 +270,11 @@ function renderShowCard(
 
       <div class="card-content">
         <div class="show-card-head">
-          <div>
-            <h2 class="show-card-title">${esc(cleanShowTitle(show))}</h2>
-            <div class="card-meta-row num-tab">Updated ${esc(updatedAge)}</div>
-          </div>
-          <span class="status-tag ${esc(show.status)}">${statusLabel(show.status, false)}</span>
+          <h2 class="show-card-title">${esc(cleanShowTitle(show))}</h2>
         </div>
 
         <div class="countdown-box num-tab">
-          <span class="countdown-val" data-countdown-date="${esc(show.ceremonyDate)}">${esc(countdownText)}</span>
-          <span class="countdown-date">${esc(ceremonyStr)}</span>
+          <span class="countdown-val" data-countdown-date="${esc(ceremonyDate)}">${esc(countdownText)}</span>
         </div>
 
         ${racePanelHtml}
@@ -309,7 +295,7 @@ export function renderHubView(
   const now = new Date();
   const soonestLive = [...showsIndex.shows]
     .filter((s) => s.status === "live")
-    .sort((a, b) => a.ceremonyDate.localeCompare(b.ceremonyDate))[0];
+    .sort((a, b) => getShowCeremonyDate(a).localeCompare(getShowCeremonyDate(b)))[0];
 
   const orderedHubShows = [
     ...showsIndex.shows.filter((s) => s.slug !== "oscars"),
@@ -328,7 +314,6 @@ export function renderHubView(
             <a class="brand" href="/" data-nav id="hubBrandLink">awards odds dot com<span class="cursor-block">▮</span></a>
           </div>
           <div class="topbar-right">
-            <span class="meta-pill muted">99th Season</span>
             <a class="watchlist-nav-pill" href="/favorites" data-nav id="hubWatchlistLink">★ Watchlist <span class="num-tab" data-fav-count>${getFavoritesCount()}</span></a>
             ${quickJumpHtml}
           </div>

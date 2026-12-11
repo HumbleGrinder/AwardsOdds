@@ -257,10 +257,14 @@ if [[ "${SKIP_NODE}" -eq 0 ]]; then
   fi
 fi
 
-# 10. Install easy-to-remember `ao-update` command on PATH
+# 10. Install easy-to-remember `ao-update` & `ao-scrape` commands on PATH
 if [[ -f "${SCRIPT_DIR}/update-pi.sh" ]]; then
   sudo ln -sf "${SCRIPT_DIR}/update-pi.sh" /usr/local/bin/ao-update
   log "Installed global command: ao-update -> ${SCRIPT_DIR}/update-pi.sh"
+fi
+if [[ -f "${SCRIPT_DIR}/run-poll-and-sync.sh" ]]; then
+  sudo ln -sf "${SCRIPT_DIR}/run-poll-and-sync.sh" /usr/local/bin/ao-scrape
+  log "Installed global command: ao-scrape -> ${SCRIPT_DIR}/run-poll-and-sync.sh"
 fi
 
 # 11. Optionally install nightly compressed backup cron job

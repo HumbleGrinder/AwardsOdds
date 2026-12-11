@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-11T17:11:52.261Z",
+  "generatedAt": "2026-12-11T17:26:56.183Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -19,7 +19,7 @@
       "name": "Sophie Okonedo",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
-      "chg": 15
+      "chg": 8.5
     },
     {
       "contenderId": 451,
@@ -34,6 +34,13 @@
       "cat": "Best Actor",
       "catSlug": "best-actor",
       "chg": -8
+    },
+    {
+      "contenderId": 115,
+      "name": "Andrew Garfield",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 7
     },
     {
       "contenderId": 443,
@@ -57,13 +64,6 @@
       "chg": -4.5
     },
     {
-      "contenderId": 118,
-      "name": "Anne Hathaway",
-      "cat": "Best Supp. Actress",
-      "catSlug": "best-supporting-actress",
-      "chg": -4.5
-    },
-    {
       "contenderId": 86,
       "name": "La Bola Negra",
       "cat": "Best Picture",
@@ -71,11 +71,11 @@
       "chg": -4.3
     },
     {
-      "contenderId": 110,
-      "name": "Jeon Do-yeon",
-      "cat": "Best Actress",
-      "catSlug": "best-actress",
-      "chg": -4.1
+      "contenderId": 132,
+      "name": "The Invite",
+      "cat": "Adapted Screenplay",
+      "catSlug": "best-adapted-screenplay",
+      "chg": 4
     }
   ],
   "categories": [
@@ -251,7 +251,7 @@
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
           "pct": 74.75,
-          "chg": 4,
+          "chg": 2,
           "kalshi": 73.5,
           "poly": 76,
           "best": null,
@@ -280,10 +280,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 11.3,
-          "chg": 0.4,
+          "pct": 10,
+          "chg": -2.2,
           "kalshi": 2,
-          "poly": 20.6,
+          "poly": 18,
           "best": null,
           "second": null,
           "allBooks": []
@@ -310,10 +310,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
-          "pct": 8.25,
-          "chg": -0.7,
+          "pct": 8,
+          "chg": 0.6,
           "kalshi": 1.5,
-          "poly": 15,
+          "poly": 14.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.25,
-          "chg": -0.8,
+          "pct": 7.1,
+          "chg": -1.2,
           "kalshi": 3.5,
-          "poly": 11,
+          "poly": 10.7,
           "best": null,
           "second": null,
           "allBooks": []
@@ -446,9 +446,9 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
-          "pct": 72.25,
+          "pct": 72.5,
           "chg": 2,
-          "kalshi": 72,
+          "kalshi": 72.5,
           "poly": 72.5,
           "best": null,
           "second": null,
@@ -461,10 +461,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/jeon-do-yeon.jpg",
-          "pct": 13.53,
-          "chg": -4.1,
+          "pct": 13.68,
+          "chg": -3.8,
           "kalshi": 12.5,
-          "poly": 14.55,
+          "poly": 14.85,
           "best": null,
           "second": null,
           "allBooks": []
@@ -485,21 +485,6 @@
           "allBooks": []
         },
         {
-          "id": 108,
-          "slug": "olivia-wilde",
-          "name": "Olivia Wilde",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/olivia-wilde.jpg",
-          "pct": 4.15,
-          "chg": -0.6,
-          "kalshi": 3.5,
-          "poly": 4.8,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 106,
           "slug": "sandra-huller",
           "name": "Sandra Hüller",
@@ -510,6 +495,21 @@
           "chg": -2.1,
           "kalshi": 2.5,
           "poly": 5.25,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 108,
+          "slug": "olivia-wilde",
+          "name": "Olivia Wilde",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/olivia-wilde.jpg",
+          "pct": 3.83,
+          "chg": -1.2,
+          "kalshi": 3.5,
+          "poly": 4.15,
           "best": null,
           "second": null,
           "allBooks": []
@@ -544,10 +544,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/andrew-garfield.jpg",
-          "pct": 38.25,
-          "chg": 0.5,
+          "pct": 41.5,
+          "chg": 7,
           "kalshi": 37.5,
-          "poly": 39,
+          "poly": 45.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -604,10 +604,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
-          "pct": 9.4,
-          "chg": -0.5,
+          "pct": 8.95,
+          "chg": -0.8,
           "kalshi": 5.5,
-          "poly": 13.3,
+          "poly": 12.4,
           "best": null,
           "second": null,
           "allBooks": []
@@ -657,10 +657,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/anne-hathaway.jpg",
-          "pct": 20.25,
-          "chg": -4.5,
-          "kalshi": 21.5,
-          "poly": 19,
+          "pct": 22,
+          "chg": -1.5,
+          "kalshi": 22,
+          "poly": 22,
           "best": null,
           "second": null,
           "allBooks": []
@@ -672,10 +672,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
-          "pct": 19.05,
-          "chg": 15,
-          "kalshi": 16.5,
-          "poly": 21.6,
+          "pct": 14.53,
+          "chg": 8.5,
+          "kalshi": 14,
+          "poly": 15.05,
           "best": null,
           "second": null,
           "allBooks": []
@@ -696,6 +696,21 @@
           "allBooks": []
         },
         {
+          "id": 117,
+          "slug": "samantha-morton",
+          "name": "Samantha Morton",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/samantha-morton.jpg",
+          "pct": 3.93,
+          "chg": 3.3,
+          "kalshi": 1.5,
+          "poly": 6.35,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
           "id": 122,
           "slug": "tao-okamoto",
           "name": "Tao Okamoto",
@@ -706,21 +721,6 @@
           "chg": 0.4,
           "kalshi": 4,
           "poly": 3.3,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 117,
-          "slug": "samantha-morton",
-          "name": "Samantha Morton",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/samantha-morton.jpg",
-          "pct": 3.6,
-          "chg": 2.6,
-          "kalshi": 1.5,
-          "poly": 5.7,
           "best": null,
           "second": null,
           "allBooks": []

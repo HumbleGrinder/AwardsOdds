@@ -1,6 +1,6 @@
 {
   "version": "5.2",
-  "generatedAt": "2026-12-09T04:14:53.944Z",
+  "generatedAt": "2026-12-11T15:55:17.675Z",
   "shows": [
     {
       "slug": "critics-choice",
@@ -10,11 +10,11 @@
       "ceremonyDate": "2027-01-10",
       "status": "live",
       "categoryCount": 18,
-      "generatedAt": "2026-12-09T03:55:52.956Z",
+      "generatedAt": "2026-12-11T15:54:19.533Z",
       "headline": {
         "category": "Best Picture",
         "leader": "You Can See Everything",
-        "pct": 55.25
+        "pct": 70
       },
       "topOutlier": null
     },
@@ -26,11 +26,11 @@
       "ceremonyDate": "2027-01-10",
       "status": "live",
       "categoryCount": 15,
-      "generatedAt": "2026-12-09T03:55:33.517Z",
+      "generatedAt": "2026-12-11T15:54:00.006Z",
       "headline": {
         "category": "Best Motion Picture – Drama",
         "leader": "La Bola Negra",
-        "pct": 52.5
+        "pct": 47.25
       },
       "topOutlier": null
     },
@@ -42,12 +42,12 @@
       "ceremonyDate": "2027-03-14",
       "status": "live",
       "categoryCount": 21,
-      "generatedAt": "2026-12-09T03:56:16.181Z",
+      "generatedAt": "2026-12-11T15:54:42.346Z",
       "hasNominations": true,
       "headline": {
         "category": "Best Picture",
         "leader": "The Odyssey",
-        "pct": 44
+        "pct": 43
       },
       "topOutlier": null
     }

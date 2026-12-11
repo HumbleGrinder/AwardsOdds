@@ -5,9 +5,8 @@ import {
   type ShowsIndex,
 } from "@awardsodds/shared";
 import { badge } from "../lib/books.js";
-import { copyBoardToDiscord } from "../lib/clipboard.js";
 import { esc } from "../lib/escape.js";
-import { formatShortCountdown, formatSmartAge } from "../lib/time.js";
+import { formatSmartAge } from "../lib/time.js";
 import { openChartModal } from "../modal/chart.js";
 import { navigate } from "../router.js";
 import { formatChgBadge } from "./cinema.js";
@@ -194,9 +193,7 @@ export function renderFullTablePage(
 
           <div class="topbar-right">
             <a class="watchlist-nav-pill" href="/favorites" data-nav>★ Watchlist</a>
-            <span class="meta-pill num-tab">${esc(formatShortCountdown(board.ceremonyDate, now))}</span>
             <span class="meta-pill num-tab">${esc(formatSmartAge(board.generatedAt, now))}</span>
-            <button type="button" class="goldbtn" id="matrixCopyBtn">⧉ copy board</button>
           </div>
         </div>
       </header>
@@ -246,10 +243,6 @@ export function renderFullTablePage(
     if (matrixShowSelect.value && matrixShowSelect.value !== board.showSlug) {
       navigate(`/${matrixShowSelect.value}/table`);
     }
-  });
-
-  container.querySelector<HTMLButtonElement>("#matrixCopyBtn")?.addEventListener("click", () => {
-    void copyBoardToDiscord(board, new Date());
   });
 
   container.querySelectorAll<HTMLButtonElement>("button[data-matrix-mode]").forEach((btn) => {

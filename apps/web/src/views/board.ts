@@ -1,12 +1,7 @@
 import type { BoardSnapshot, ShowsIndex } from "@awardsodds/shared";
-import { copyBoardToDiscord } from "../lib/clipboard.js";
 import { esc } from "../lib/escape.js";
 import { getFavoritesCount, onFavoritesChange } from "../lib/favorites.js";
-import {
-  formatShortCountdown,
-  formatSmartAge,
-  isSnapshotStale,
-} from "../lib/time.js";
+import { formatSmartAge, isSnapshotStale } from "../lib/time.js";
 import {
   navigate,
   registerRouteCleanup,
@@ -26,7 +21,6 @@ export function renderBoardPage(
   document.title = `${board.showName} Odds — awardsodds.com`;
 
   const now = new Date();
-  const countdownPill = formatShortCountdown(board.ceremonyDate, now);
   const ageText = formatSmartAge(board.generatedAt, now);
   const stale = isSnapshotStale(board.generatedAt, board.staleAfterHours, now);
   const exactTooltip = stale
@@ -87,9 +81,7 @@ export function renderBoardPage(
 
           <div class="topbar-right">
             <a class="watchlist-nav-pill" href="/favorites" data-nav id="boardWatchlistLink">★ Watchlist <span class="num-tab" data-fav-count>${getFavoritesCount()}</span></a>
-            <span class="meta-pill num-tab" id="boardCountdownPill" title="Ceremony: ${esc(board.ceremonyDate)}">${esc(countdownPill)}</span>
             <span class="meta-pill num-tab ${stale ? "stale" : ""}" id="boardAgePill" title="${esc(exactTooltip)}">${esc(ageText)}</span>
-            <button type="button" class="goldbtn" id="copyBoardBtn">⧉ copy board</button>
           </div>
         </div>
       </header>
@@ -144,11 +136,6 @@ export function renderBoardPage(
       });
       mountActiveVariant();
     });
-  });
-
-  const copyBtn = container.querySelector<HTMLButtonElement>("#copyBoardBtn");
-  copyBtn?.addEventListener("click", () => {
-    void copyBoardToDiscord(board, new Date());
   });
 
   const ageTimer = window.setInterval(() => {

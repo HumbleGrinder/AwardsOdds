@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-11T23:40:23.704Z",
+  "generatedAt": "2026-12-11T23:55:32.799Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -33,7 +33,7 @@
       "name": "Anthony Ippolito",
       "cat": "Best Actor",
       "catSlug": "best-actor",
-      "chg": 7.2
+      "chg": 6.8
     },
     {
       "contenderId": 86,
@@ -57,13 +57,6 @@
       "chg": 4
     },
     {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": -4
-    },
-    {
       "contenderId": 113,
       "name": "John Leguizamo",
       "cat": "Best Supp. Actor",
@@ -71,10 +64,17 @@
       "chg": 3.9
     },
     {
-      "contenderId": 461,
-      "name": "Dune: Part Three",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
+      "contenderId": 100,
+      "name": "Andrew Scott",
+      "cat": "Best Actor",
+      "catSlug": "best-actor",
+      "chg": -3.5
+    },
+    {
+      "contenderId": 446,
+      "name": "Wildwood",
+      "cat": "Animated",
+      "catSlug": "best-animated-feature",
       "chg": -3
     }
   ],
@@ -251,7 +251,7 @@
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
           "pct": 75,
-          "chg": 0.5,
+          "chg": 1,
           "kalshi": 74.5,
           "poly": 75.5,
           "best": null,
@@ -280,10 +280,25 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 10.05,
-          "chg": 2.8,
+          "pct": 9.6,
+          "chg": 1.6,
           "kalshi": 2,
-          "poly": 18.1,
+          "poly": 17.2,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 96,
+          "slug": "olivia-wilde",
+          "name": "Olivia Wilde",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/olivia-wilde.jpg",
+          "pct": 8.75,
+          "chg": 0.6,
+          "kalshi": 4,
+          "poly": 13.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -296,24 +311,9 @@
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
           "pct": 8.18,
-          "chg": 1,
+          "chg": 0.4,
           "kalshi": 1.5,
           "poly": 14.85,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 96,
-          "slug": "olivia-wilde",
-          "name": "Olivia Wilde",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/olivia-wilde.jpg",
-          "pct": 8.13,
-          "chg": -0.7,
-          "kalshi": 4,
-          "poly": 12.25,
           "best": null,
           "second": null,
           "allBooks": []
@@ -348,10 +348,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-malkovich.jpg",
-          "pct": 59.25,
-          "chg": 0,
-          "kalshi": 57.5,
-          "poly": 61,
+          "pct": 58.25,
+          "chg": -1,
+          "kalshi": 56.5,
+          "poly": 60,
           "best": null,
           "second": null,
           "allBooks": []
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 20.5,
-          "chg": -4,
+          "chg": -3.5,
           "kalshi": 25.5,
           "poly": 15.5,
           "best": null,
@@ -379,7 +379,7 @@
           "pic": true,
           "img": "/images/people/anthony-ippolito.jpg",
           "pct": 10.9,
-          "chg": 7.2,
+          "chg": 6.8,
           "kalshi": 8.5,
           "poly": 13.3,
           "best": null,
@@ -477,7 +477,7 @@
           "pic": true,
           "img": "/images/people/inde-navarrette.jpg",
           "pct": 7.98,
-          "chg": 0.3,
+          "chg": -0.1,
           "kalshi": 6.5,
           "poly": 9.45,
           "best": null,
@@ -605,7 +605,7 @@
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
           "pct": 9.48,
-          "chg": -0.6,
+          "chg": -0.4,
           "kalshi": 5.5,
           "poly": 13.45,
           "best": null,
@@ -1035,7 +1035,7 @@
           "pic": false,
           "img": "/images/movies/wildwood.jpg",
           "pct": 81,
-          "chg": -1.5,
+          "chg": -3,
           "kalshi": 81,
           "poly": null,
           "best": null,

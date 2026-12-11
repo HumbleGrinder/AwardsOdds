@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-original-score",
-  "generatedAt": "2026-12-11T20:34:31.060Z",
+  "generatedAt": "2026-12-11T20:50:05.990Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -212,6 +212,10 @@
         [
           "2026-12-11T20:18:16Z",
           63
+        ],
+        [
+          "2026-12-11T20:49:22Z",
+          62.5
         ]
       ],
       "kalshi": [

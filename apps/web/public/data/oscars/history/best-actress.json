@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-actress",
-  "generatedAt": "2026-12-11T16:26:31.269Z",
+  "generatedAt": "2026-12-11T16:42:09.821Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -847,6 +847,10 @@
         [
           "2026-12-11T12:55:37Z",
           8.5
+        ],
+        [
+          "2026-12-11T16:41:34Z",
+          9
         ]
       ]
     },

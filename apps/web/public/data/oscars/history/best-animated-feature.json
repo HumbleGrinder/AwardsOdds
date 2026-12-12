@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-animated-feature",
-  "generatedAt": "2026-12-12T13:24:20.504Z",
+  "generatedAt": "2026-12-12T13:39:41.189Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1155,6 +1155,10 @@
         [
           "2026-12-12T13:23:36Z",
           1.7
+        ],
+        [
+          "2026-12-12T13:38:57Z",
+          1.15
         ]
       ],
       "kalshi": [

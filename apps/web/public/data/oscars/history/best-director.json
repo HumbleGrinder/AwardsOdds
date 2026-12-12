@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-director",
-  "generatedAt": "2026-12-12T13:24:20.504Z",
+  "generatedAt": "2026-12-12T13:39:41.189Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -873,6 +873,10 @@
         [
           "2026-12-12T10:16:24Z",
           22.5
+        ],
+        [
+          "2026-12-12T13:39:05Z",
+          23
         ]
       ]
     },

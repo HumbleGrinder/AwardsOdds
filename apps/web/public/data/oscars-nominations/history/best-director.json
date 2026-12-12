@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-director",
-  "generatedAt": "2026-12-12T13:24:20.504Z",
+  "generatedAt": "2026-12-12T13:39:41.189Z",
   "catalysts": [],
   "series": {
     "christopher-nolan": {
@@ -1140,6 +1140,10 @@
         ],
         [
           "2026-12-12T09:29:49Z",
+          15.5
+        ],
+        [
+          "2026-12-12T13:39:30Z",
           15.5
         ]
       ]
@@ -3111,6 +3115,10 @@
         [
           "2026-12-12T13:23:59Z",
           17.5
+        ],
+        [
+          "2026-12-12T13:39:20Z",
+          18
         ]
       ],
       "kalshi": [

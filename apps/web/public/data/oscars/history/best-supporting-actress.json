@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-supporting-actress",
-  "generatedAt": "2026-12-12T08:58:30.598Z",
+  "generatedAt": "2026-12-12T09:14:23.198Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1580,6 +1580,10 @@
         [
           "2026-12-12T06:37:27Z",
           16.6
+        ],
+        [
+          "2026-12-12T09:13:38Z",
+          16.3
         ]
       ],
       "kalshi": [

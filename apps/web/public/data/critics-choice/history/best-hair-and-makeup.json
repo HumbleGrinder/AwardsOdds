@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-hair-and-makeup",
-  "generatedAt": "2026-12-12T08:58:30.598Z",
+  "generatedAt": "2026-12-12T09:14:23.198Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -464,6 +464,10 @@
         [
           "2026-12-12T08:26:57Z",
           16
+        ],
+        [
+          "2026-12-12T09:13:24Z",
+          16.5
         ]
       ]
     }

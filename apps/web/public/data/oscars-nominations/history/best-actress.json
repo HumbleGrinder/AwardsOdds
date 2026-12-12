@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-actress",
-  "generatedAt": "2026-12-12T05:20:25.295Z",
+  "generatedAt": "2026-12-12T05:36:31.135Z",
   "catalysts": [],
   "series": {
     "julianne-moore": {
@@ -3127,6 +3127,10 @@
         [
           "2026-12-12T05:20:04Z",
           3.4
+        ],
+        [
+          "2026-12-12T05:36:10Z",
+          3.9
         ]
       ],
       "kalshi": [
@@ -4774,6 +4778,10 @@
         [
           "2026-12-12T05:04:37Z",
           2.95
+        ],
+        [
+          "2026-12-12T05:36:10Z",
+          2.5
         ]
       ],
       "kalshi": [

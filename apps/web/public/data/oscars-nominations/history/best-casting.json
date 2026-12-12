@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-casting",
-  "generatedAt": "2026-12-12T05:20:25.295Z",
+  "generatedAt": "2026-12-12T05:36:31.135Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -621,6 +621,10 @@
         [
           "2026-12-12T05:20:14Z",
           83.5
+        ],
+        [
+          "2026-12-12T05:36:20Z",
+          84
         ]
       ]
     },
@@ -839,6 +843,10 @@
         [
           "2026-12-12T05:20:04Z",
           73
+        ],
+        [
+          "2026-12-12T05:36:10Z",
+          73.5
         ]
       ],
       "kalshi": [

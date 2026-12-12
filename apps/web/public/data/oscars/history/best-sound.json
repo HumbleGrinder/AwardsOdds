@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-sound",
-  "generatedAt": "2026-12-12T05:20:25.295Z",
+  "generatedAt": "2026-12-12T05:36:31.135Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -283,6 +283,10 @@
         [
           "2026-12-12T05:19:41Z",
           46
+        ],
+        [
+          "2026-12-12T05:35:46Z",
+          45.5
         ]
       ],
       "kalshi": []

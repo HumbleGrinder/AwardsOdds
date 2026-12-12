@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T05:19:27.857Z",
+  "generatedAt": "2026-12-12T05:35:32.731Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,14 +12,7 @@
       "name": "You Can See Everything",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 14
-    },
-    {
-      "contenderId": 94,
-      "name": "Javier Calvo & Javier Ambrossi",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 9.3
+      "chg": 15
     },
     {
       "contenderId": 476,
@@ -33,7 +26,7 @@
       "name": "The Odyssey",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": -8
+      "chg": -7.5
     },
     {
       "contenderId": 459,
@@ -50,6 +43,13 @@
       "chg": 5.9
     },
     {
+      "contenderId": 100,
+      "name": "Andrew Scott",
+      "cat": "Best Actor",
+      "catSlug": "best-actor",
+      "chg": -4.5
+    },
+    {
       "contenderId": 116,
       "name": "Guitarricadelafuente",
       "cat": "Best Supp. Actor",
@@ -64,10 +64,10 @@
       "chg": -4
     },
     {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
+      "contenderId": 496,
+      "name": "The Odyssey",
+      "cat": "Visual Effects",
+      "catSlug": "best-visual-effects",
       "chg": -4
     },
     {
@@ -92,10 +92,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
-          "pct": 75.75,
-          "chg": 14,
-          "kalshi": 76,
-          "poly": 75.5,
+          "pct": 76.75,
+          "chg": 15,
+          "kalshi": 77,
+          "poly": 76.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -107,10 +107,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 21.75,
-          "chg": -8,
+          "pct": 22,
+          "chg": -7.5,
           "kalshi": 22.5,
-          "poly": 21,
+          "poly": 21.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -250,25 +250,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
-          "pct": 72.25,
-          "chg": -3,
+          "pct": 72.5,
+          "chg": -2.5,
           "kalshi": 73,
-          "poly": 71.5,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 94,
-          "slug": "javier-calvo-javier-ambrossi",
-          "name": "Javier Calvo & Javier Ambrossi",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 13.8,
-          "chg": 9.3,
-          "kalshi": 2,
-          "poly": 25.6,
+          "poly": 72,
           "best": null,
           "second": null,
           "allBooks": []
@@ -284,6 +269,21 @@
           "chg": -1.2,
           "kalshi": 13.5,
           "poly": 9.85,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 94,
+          "slug": "javier-calvo-javier-ambrossi",
+          "name": "Javier Calvo & Javier Ambrossi",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
+          "pct": 11.4,
+          "chg": 3.6,
+          "kalshi": 2,
+          "poly": 20.8,
           "best": null,
           "second": null,
           "allBooks": []
@@ -310,10 +310,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
-          "pct": 8.45,
-          "chg": -0.3,
+          "pct": 8.3,
+          "chg": -0.7,
           "kalshi": 4,
-          "poly": 12.9,
+          "poly": 12.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 20.5,
-          "chg": -4,
+          "chg": -4.5,
           "kalshi": 25.5,
           "poly": 15.5,
           "best": null,
@@ -673,7 +673,7 @@
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
           "pct": 14.45,
-          "chg": 3.2,
+          "chg": 2.8,
           "kalshi": 14.5,
           "poly": 14.4,
           "best": null,
@@ -1050,7 +1050,7 @@
           "pic": false,
           "img": "/images/movies/coyote-vs-acme.jpg",
           "pct": 11,
-          "chg": 0,
+          "chg": 0.5,
           "kalshi": 11,
           "poly": null,
           "best": null,
@@ -1849,7 +1849,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 6.5,
-          "chg": -2.5,
+          "chg": -4,
           "kalshi": 6.5,
           "poly": null,
           "best": null,

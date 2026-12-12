@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-screenplay",
-  "generatedAt": "2026-12-12T05:20:25.295Z",
+  "generatedAt": "2026-12-12T05:36:31.135Z",
   "catalysts": [],
   "series": {
     "wild-horse-nine": {
@@ -903,6 +903,10 @@
         [
           "2026-12-12T05:03:33Z",
           37
+        ],
+        [
+          "2026-12-12T05:35:03Z",
+          37.5
         ]
       ],
       "kalshi": [
@@ -1131,6 +1135,10 @@
         [
           "2026-12-12T05:18:58Z",
           8.5
+        ],
+        [
+          "2026-12-12T05:35:03Z",
+          8
         ]
       ],
       "kalshi": [

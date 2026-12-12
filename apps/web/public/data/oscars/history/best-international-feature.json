@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-international-feature",
-  "generatedAt": "2026-12-12T09:45:31.344Z",
+  "generatedAt": "2026-12-12T10:01:33.753Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1092,6 +1092,10 @@
         [
           "2026-12-12T09:44:47Z",
           5.4
+        ],
+        [
+          "2026-12-12T10:00:50Z",
+          2.75
         ]
       ],
       "kalshi": [

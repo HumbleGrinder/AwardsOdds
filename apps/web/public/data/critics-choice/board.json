@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T09:44:21.485Z",
+  "generatedAt": "2026-12-12T10:00:35.489Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -29,13 +29,6 @@
       "chg": -9
     },
     {
-      "contenderId": 459,
-      "name": "The Odyssey",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
-      "chg": 5
-    },
-    {
       "contenderId": 86,
       "name": "La Bola Negra",
       "cat": "Best Picture",
@@ -50,18 +43,18 @@
       "chg": -4.5
     },
     {
+      "contenderId": 459,
+      "name": "The Odyssey",
+      "cat": "Cinematography",
+      "catSlug": "best-cinematography",
+      "chg": 4.5
+    },
+    {
       "contenderId": 113,
       "name": "John Leguizamo",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
       "chg": 4.3
-    },
-    {
-      "contenderId": 95,
-      "name": "Martin McDonagh",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 4.1
     },
     {
       "contenderId": 116,
@@ -76,6 +69,13 @@
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
       "chg": 3.8
+    },
+    {
+      "contenderId": 93,
+      "name": "Christopher Nolan",
+      "cat": "Best Director",
+      "catSlug": "best-director",
+      "chg": -3.5
     }
   ],
   "categories": [
@@ -289,21 +289,6 @@
           "allBooks": []
         },
         {
-          "id": 95,
-          "slug": "martin-mcdonagh",
-          "name": "Martin McDonagh",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 9.57,
-          "chg": 4.1,
-          "kalshi": 3.5,
-          "poly": 15.65,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 96,
           "slug": "olivia-wilde",
           "name": "Olivia Wilde",
@@ -311,9 +296,24 @@
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
           "pct": 9.45,
-          "chg": 1.3,
+          "chg": 1.8,
           "kalshi": 4,
           "poly": 14.9,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 95,
+          "slug": "martin-mcdonagh",
+          "name": "Martin McDonagh",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/martin-mcdonagh.jpg",
+          "pct": 9.25,
+          "chg": 3.4,
+          "kalshi": 3.5,
+          "poly": 15,
           "best": null,
           "second": null,
           "allBooks": []
@@ -492,7 +492,7 @@
           "pic": true,
           "img": "/images/people/sandra-huller.jpg",
           "pct": 3.73,
-          "chg": -0.1,
+          "chg": -0.3,
           "kalshi": 2.5,
           "poly": 4.95,
           "best": null,
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 16.1,
-          "chg": 0.4,
+          "chg": 1.3,
           "kalshi": 16.5,
           "poly": 15.7,
           "best": null,
@@ -657,10 +657,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/anne-hathaway.jpg",
-          "pct": 22,
-          "chg": -0.5,
+          "pct": 21.75,
+          "chg": -1,
           "kalshi": 22,
-          "poly": 22,
+          "poly": 21.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1230,9 +1230,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 63.5,
-          "chg": 5,
-          "kalshi": 63.5,
+          "pct": 63,
+          "chg": 4.5,
+          "kalshi": 63,
           "poly": null,
           "best": null,
           "second": null,

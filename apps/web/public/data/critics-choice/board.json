@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T08:26:57.959Z",
+  "generatedAt": "2026-12-12T08:42:02.238Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -29,11 +29,18 @@
       "chg": -8.5
     },
     {
+      "contenderId": 446,
+      "name": "Wildwood",
+      "cat": "Animated",
+      "catSlug": "best-animated-feature",
+      "chg": -4.5
+    },
+    {
       "contenderId": 459,
       "name": "The Odyssey",
       "cat": "Cinematography",
       "catSlug": "best-cinematography",
-      "chg": 5
+      "chg": 4.5
     },
     {
       "contenderId": 116,
@@ -50,13 +57,6 @@
       "chg": -4.2
     },
     {
-      "contenderId": 446,
-      "name": "Wildwood",
-      "cat": "Animated",
-      "catSlug": "best-animated-feature",
-      "chg": -4
-    },
-    {
       "contenderId": 496,
       "name": "The Odyssey",
       "cat": "Visual Effects",
@@ -71,11 +71,11 @@
       "chg": 3.9
     },
     {
-      "contenderId": 124,
-      "name": "Obsession",
-      "cat": "Orig. Screenplay",
-      "catSlug": "best-original-screenplay",
-      "chg": -3.5
+      "contenderId": 93,
+      "name": "Christopher Nolan",
+      "cat": "Best Director",
+      "catSlug": "best-director",
+      "chg": -3
     }
   ],
   "categories": [
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 21.5,
-          "chg": -2,
+          "chg": -2.5,
           "kalshi": 25.5,
           "poly": 17.5,
           "best": null,
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 14.95,
-          "chg": -1.9,
+          "chg": -1.5,
           "kalshi": 16.5,
           "poly": 13.4,
           "best": null,
@@ -756,7 +756,7 @@
           "pic": false,
           "img": "/images/movies/obsession.jpg",
           "pct": 6.5,
-          "chg": -3.5,
+          "chg": -2,
           "kalshi": 6.5,
           "poly": null,
           "best": null,
@@ -771,7 +771,7 @@
           "pic": false,
           "img": "/images/movies/i-play-rocky.jpg",
           "pct": 4.5,
-          "chg": -1,
+          "chg": -0.5,
           "kalshi": 4.5,
           "poly": null,
           "best": null,
@@ -854,7 +854,7 @@
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
           "pct": 30,
-          "chg": 0.5,
+          "chg": 0,
           "kalshi": 30,
           "poly": null,
           "best": null,
@@ -1035,7 +1035,7 @@
           "pic": false,
           "img": "/images/movies/wildwood.jpg",
           "pct": 81,
-          "chg": -4,
+          "chg": -4.5,
           "kalshi": 81,
           "poly": null,
           "best": null,
@@ -1050,7 +1050,7 @@
           "pic": false,
           "img": "/images/movies/coyote-vs-acme.jpg",
           "pct": 10.5,
-          "chg": 0,
+          "chg": 0.5,
           "kalshi": 10.5,
           "poly": null,
           "best": null,
@@ -1132,9 +1132,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 59,
-          "chg": 1.5,
-          "kalshi": 59,
+          "pct": 58.5,
+          "chg": 1,
+          "kalshi": 58.5,
           "poly": null,
           "best": null,
           "second": null,
@@ -1231,7 +1231,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 63,
-          "chg": 5,
+          "chg": 4.5,
           "kalshi": 63,
           "poly": null,
           "best": null,
@@ -1457,7 +1457,7 @@
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
           "pct": 6,
-          "chg": 0,
+          "chg": 0.5,
           "kalshi": 6,
           "poly": null,
           "best": null,
@@ -1540,7 +1540,7 @@
           "pic": false,
           "img": "/images/movies/digger.jpg",
           "pct": 16,
-          "chg": 0.5,
+          "chg": 1,
           "kalshi": 16,
           "poly": null,
           "best": null,

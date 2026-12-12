@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-casting",
-  "generatedAt": "2026-12-12T12:53:10.481Z",
+  "generatedAt": "2026-12-12T13:08:19.912Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -849,6 +849,10 @@
         [
           "2026-12-12T12:52:26Z",
           2.75
+        ],
+        [
+          "2026-12-12T13:07:35Z",
+          5.75
         ]
       ],
       "kalshi": []

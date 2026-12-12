@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-original-song",
-  "generatedAt": "2026-12-12T04:02:21.417Z",
+  "generatedAt": "2026-12-12T04:17:50.656Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -409,6 +409,10 @@
         ],
         [
           "2026-12-12T00:11:28Z",
+          18.5
+        ],
+        [
+          "2026-12-12T04:17:07Z",
           18.5
         ]
       ],

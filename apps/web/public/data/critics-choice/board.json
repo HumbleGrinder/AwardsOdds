@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T09:29:02.406Z",
+  "generatedAt": "2026-12-12T09:44:21.485Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -29,25 +29,18 @@
       "chg": -9
     },
     {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": -8
-    },
-    {
-      "contenderId": 95,
-      "name": "Martin McDonagh",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 5.6
-    },
-    {
       "contenderId": 459,
       "name": "The Odyssey",
       "cat": "Cinematography",
       "catSlug": "best-cinematography",
       "chg": 5
+    },
+    {
+      "contenderId": 86,
+      "name": "La Bola Negra",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": -4.9
     },
     {
       "contenderId": 446,
@@ -57,11 +50,18 @@
       "chg": -4.5
     },
     {
-      "contenderId": 86,
-      "name": "La Bola Negra",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": -4.4
+      "contenderId": 113,
+      "name": "John Leguizamo",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 4.3
+    },
+    {
+      "contenderId": 95,
+      "name": "Martin McDonagh",
+      "cat": "Best Director",
+      "catSlug": "best-director",
+      "chg": 4.1
     },
     {
       "contenderId": 116,
@@ -71,11 +71,11 @@
       "chg": -4.1
     },
     {
-      "contenderId": 113,
-      "name": "John Leguizamo",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "chg": 3.9
+      "contenderId": 120,
+      "name": "Sophie Okonedo",
+      "cat": "Best Supp. Actress",
+      "catSlug": "best-supporting-actress",
+      "chg": 3.8
     }
   ],
   "categories": [
@@ -116,21 +116,6 @@
           "allBooks": []
         },
         {
-          "id": 86,
-          "slug": "la-bola-negra",
-          "name": "La Bola Negra",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 1.55,
-          "chg": -4.4,
-          "kalshi": 2,
-          "poly": 1.1,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 85,
           "slug": "wild-horse-nine",
           "name": "Wild Horse Nine",
@@ -141,6 +126,21 @@
           "chg": -0.6,
           "kalshi": 1.5,
           "poly": 1.1,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 86,
+          "slug": "la-bola-negra",
+          "name": "La Bola Negra",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/la-bola-negra.jpg",
+          "pct": 1.3,
+          "chg": -4.9,
+          "kalshi": 2,
+          "poly": 0.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -281,7 +281,7 @@
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
           "pct": 11.15,
-          "chg": 3.8,
+          "chg": 2.8,
           "kalshi": 2,
           "poly": 20.3,
           "best": null,
@@ -295,10 +295,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 9.93,
-          "chg": 5.6,
+          "pct": 9.57,
+          "chg": 4.1,
           "kalshi": 3.5,
-          "poly": 16.35,
+          "poly": 15.65,
           "best": null,
           "second": null,
           "allBooks": []
@@ -310,10 +310,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
-          "pct": 9.6,
-          "chg": 1.6,
+          "pct": 9.45,
+          "chg": 1.3,
           "kalshi": 4,
-          "poly": 15.2,
+          "poly": 14.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
-          "pct": 8.55,
-          "chg": 1.5,
+          "pct": 8.7,
+          "chg": 1.8,
           "kalshi": 1.5,
-          "poly": 15.6,
+          "poly": 15.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 21.5,
-          "chg": -8,
+          "chg": -1,
           "kalshi": 25.5,
           "poly": 17.5,
           "best": null,
@@ -393,10 +393,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-turturro.jpg",
-          "pct": 4.13,
-          "chg": 0.1,
+          "pct": 3.98,
+          "chg": -0.2,
           "kalshi": 3.5,
-          "poly": 4.75,
+          "poly": 4.45,
           "best": null,
           "second": null,
           "allBooks": []
@@ -462,7 +462,7 @@
           "pic": true,
           "img": "/images/people/jeon-do-yeon.jpg",
           "pct": 13.9,
-          "chg": 0,
+          "chg": 0.5,
           "kalshi": 12.5,
           "poly": 15.3,
           "best": null,
@@ -590,7 +590,7 @@
           "pic": true,
           "img": "/images/people/john-leguizamo.jpg",
           "pct": 13.5,
-          "chg": 3.9,
+          "chg": 4.3,
           "kalshi": 13,
           "poly": 14,
           "best": null,
@@ -605,7 +605,7 @@
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
           "pct": 9.85,
-          "chg": 2,
+          "chg": 0.8,
           "kalshi": 5.5,
           "poly": 14.2,
           "best": null,
@@ -642,10 +642,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/amanda-seyfried.jpg",
-          "pct": 51,
-          "chg": 2,
+          "pct": 51.25,
+          "chg": 2.5,
           "kalshi": 50.5,
-          "poly": 51.5,
+          "poly": 52,
           "best": null,
           "second": null,
           "allBooks": []
@@ -658,7 +658,7 @@
           "pic": true,
           "img": "/images/people/anne-hathaway.jpg",
           "pct": 22,
-          "chg": -1,
+          "chg": -0.5,
           "kalshi": 22,
           "poly": 22,
           "best": null,
@@ -1163,7 +1163,7 @@
           "pic": false,
           "img": "/images/movies/all-of-a-sudden.jpg",
           "pct": 4.5,
-          "chg": -1.5,
+          "chg": -1,
           "kalshi": 4.5,
           "poly": null,
           "best": null,
@@ -1329,7 +1329,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 68,
-          "chg": 2.5,
+          "chg": 0,
           "kalshi": 68,
           "poly": null,
           "best": null,

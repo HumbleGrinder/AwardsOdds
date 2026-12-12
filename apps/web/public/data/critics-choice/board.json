@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T00:11:13.835Z",
+  "generatedAt": "2026-12-12T00:26:23.007Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -13,6 +13,13 @@
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": 9.5
+    },
+    {
+      "contenderId": 100,
+      "name": "Andrew Scott",
+      "cat": "Best Actor",
+      "catSlug": "best-actor",
+      "chg": -9
     },
     {
       "contenderId": 476,
@@ -29,25 +36,25 @@
       "chg": 7.7
     },
     {
-      "contenderId": 104,
-      "name": "Anthony Ippolito",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": 6.7
-    },
-    {
       "contenderId": 86,
       "name": "La Bola Negra",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": -4.9
+      "chg": -5.4
     },
     {
       "contenderId": 459,
       "name": "The Odyssey",
       "cat": "Cinematography",
       "catSlug": "best-cinematography",
-      "chg": 4.5
+      "chg": 5
+    },
+    {
+      "contenderId": 441,
+      "name": "The Invite",
+      "cat": "Best Comedy",
+      "catSlug": "best-comedy",
+      "chg": 4
     },
     {
       "contenderId": 113,
@@ -57,18 +64,11 @@
       "chg": 3.9
     },
     {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": -3.5
-    },
-    {
-      "contenderId": 94,
-      "name": "Javier Calvo & Javier Ambrossi",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 3.2
+      "contenderId": 112,
+      "name": "Sam Rockwell",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": -3.6
     },
     {
       "contenderId": 446,
@@ -153,7 +153,7 @@
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
           "pct": 1.55,
-          "chg": -4.9,
+          "chg": -5.4,
           "kalshi": 2.5,
           "poly": 0.6,
           "best": null,
@@ -280,10 +280,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 10.4,
-          "chg": 3.2,
+          "pct": 9.93,
+          "chg": 2.3,
           "kalshi": 2,
-          "poly": 18.8,
+          "poly": 17.85,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.48,
-          "chg": 0.1,
+          "pct": 7.2,
+          "chg": -0.4,
           "kalshi": 3.5,
-          "poly": 11.45,
+          "poly": 10.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 20.5,
-          "chg": -3.5,
+          "chg": -9,
           "kalshi": 25.5,
           "poly": 15.5,
           "best": null,
@@ -379,7 +379,7 @@
           "pic": true,
           "img": "/images/people/anthony-ippolito.jpg",
           "pct": 10.85,
-          "chg": 6.7,
+          "chg": -0.3,
           "kalshi": 8.5,
           "poly": 13.2,
           "best": null,
@@ -462,7 +462,7 @@
           "pic": true,
           "img": "/images/people/jeon-do-yeon.jpg",
           "pct": 13.45,
-          "chg": -2.5,
+          "chg": -0.7,
           "kalshi": 12,
           "poly": 14.9,
           "best": null,
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 15.7,
-          "chg": -2.7,
+          "chg": -3.6,
           "kalshi": 16.5,
           "poly": 14.9,
           "best": null,
@@ -604,10 +604,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
-          "pct": 9.23,
-          "chg": -0.9,
+          "pct": 9.43,
+          "chg": -0.5,
           "kalshi": 5.5,
-          "poly": 12.95,
+          "poly": 13.35,
           "best": null,
           "second": null,
           "allBooks": []
@@ -643,7 +643,7 @@
           "pic": true,
           "img": "/images/people/amanda-seyfried.jpg",
           "pct": 51,
-          "chg": -0.5,
+          "chg": -1,
           "kalshi": 50,
           "poly": 52,
           "best": null,
@@ -936,9 +936,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-invite.jpg",
-          "pct": 46,
-          "chg": 3,
-          "kalshi": 46,
+          "pct": 47,
+          "chg": 4,
+          "kalshi": 47,
           "poly": null,
           "best": null,
           "second": null,
@@ -1230,9 +1230,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 60,
-          "chg": 4.5,
-          "kalshi": 60,
+          "pct": 60.5,
+          "chg": 5,
+          "kalshi": 60.5,
           "poly": null,
           "best": null,
           "second": null,
@@ -1623,7 +1623,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 52,
-          "chg": -0.5,
+          "chg": 0,
           "kalshi": 52,
           "poly": null,
           "best": null,

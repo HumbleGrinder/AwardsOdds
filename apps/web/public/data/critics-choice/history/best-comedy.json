@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-comedy",
-  "generatedAt": "2026-12-12T00:12:12.281Z",
+  "generatedAt": "2026-12-12T00:27:21.852Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -275,6 +275,10 @@
         [
           "2026-12-12T00:11:13Z",
           46
+        ],
+        [
+          "2026-12-12T00:26:23Z",
+          47
         ]
       ]
     },

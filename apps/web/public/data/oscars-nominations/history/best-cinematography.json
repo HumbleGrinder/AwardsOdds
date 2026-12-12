@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-cinematography",
-  "generatedAt": "2026-12-12T00:12:12.281Z",
+  "generatedAt": "2026-12-12T00:27:21.852Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -2046,6 +2046,10 @@
         [
           "2026-12-12T00:11:51Z",
           8.5
+        ],
+        [
+          "2026-12-12T00:27:01Z",
+          9
         ]
       ],
       "kalshi": [

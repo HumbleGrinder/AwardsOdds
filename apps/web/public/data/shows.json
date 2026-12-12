@@ -1,6 +1,6 @@
 {
   "version": "5.2",
-  "generatedAt": "2026-12-12T06:38:11.175Z",
+  "generatedAt": "2026-12-12T06:54:30.292Z",
   "shows": [
     {
       "slug": "critics-choice",
@@ -10,7 +10,7 @@
       "ceremonyDate": "2027-01-10",
       "status": "live",
       "categoryCount": 18,
-      "generatedAt": "2026-12-12T06:37:12.373Z",
+      "generatedAt": "2026-12-12T06:53:31.705Z",
       "headline": {
         "category": "Best Picture",
         "leader": "You Can See Everything",
@@ -26,11 +26,11 @@
       "ceremonyDate": "2027-01-10",
       "status": "live",
       "categoryCount": 15,
-      "generatedAt": "2026-12-12T06:36:52.671Z",
+      "generatedAt": "2026-12-12T06:53:12.366Z",
       "headline": {
         "category": "Best Motion Picture – Drama",
         "leader": "La Bola Negra",
-        "pct": 39.5
+        "pct": 45.75
       },
       "topOutlier": null
     },
@@ -42,12 +42,12 @@
       "ceremonyDate": "2027-03-14",
       "status": "live",
       "categoryCount": 21,
-      "generatedAt": "2026-12-12T06:37:35.803Z",
+      "generatedAt": "2026-12-12T06:53:54.597Z",
       "hasNominations": true,
       "headline": {
         "category": "Best Picture",
         "leader": "You Can See Everything",
-        "pct": 43.38
+        "pct": 43.53
       },
       "topOutlier": null
     }

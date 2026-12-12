@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-film-editing",
-  "generatedAt": "2026-12-12T07:41:27.961Z",
+  "generatedAt": "2026-12-12T07:56:51.240Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -526,6 +526,10 @@
         [
           "2026-12-12T06:06:47Z",
           54.95
+        ],
+        [
+          "2026-12-12T07:56:07Z",
+          55.25
         ]
       ],
       "kalshi": []

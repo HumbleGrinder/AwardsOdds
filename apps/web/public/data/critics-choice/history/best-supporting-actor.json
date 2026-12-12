@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-supporting-actor",
-  "generatedAt": "2026-12-12T07:41:27.961Z",
+  "generatedAt": "2026-12-12T07:56:51.240Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1488,6 +1488,10 @@
         [
           "2026-12-12T03:45:11Z",
           1.25
+        ],
+        [
+          "2026-12-12T07:55:41Z",
+          1.2
         ]
       ],
       "kalshi": [

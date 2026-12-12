@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-actor-drama",
-  "generatedAt": "2026-12-12T07:41:27.961Z",
+  "generatedAt": "2026-12-12T07:56:51.240Z",
   "catalysts": [],
   "series": {
     "andrew-scott": {
@@ -411,6 +411,10 @@
         [
           "2026-12-12T07:24:03Z",
           65.5
+        ],
+        [
+          "2026-12-12T07:55:23Z",
+          66.5
         ]
       ],
       "kalshi": [
@@ -1739,6 +1743,10 @@
         [
           "2026-12-12T07:40:03Z",
           25.75
+        ],
+        [
+          "2026-12-12T07:55:23Z",
+          26.35
         ]
       ],
       "kalshi": [

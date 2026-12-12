@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T07:40:32.604Z",
+  "generatedAt": "2026-12-12T07:55:41.443Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,7 +12,7 @@
       "name": "You Can See Everything",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 16.5
+      "chg": 15.5
     },
     {
       "contenderId": 476,
@@ -29,18 +29,11 @@
       "chg": -8.5
     },
     {
-      "contenderId": 86,
-      "name": "La Bola Negra",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": -4.5
-    },
-    {
-      "contenderId": 113,
-      "name": "John Leguizamo",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "chg": 4.4
+      "contenderId": 459,
+      "name": "The Odyssey",
+      "cat": "Cinematography",
+      "catSlug": "best-cinematography",
+      "chg": 5
     },
     {
       "contenderId": 116,
@@ -64,17 +57,24 @@
       "chg": -4
     },
     {
-      "contenderId": 459,
-      "name": "The Odyssey",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
-      "chg": 3.5
+      "contenderId": 113,
+      "name": "John Leguizamo",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 3.9
     },
     {
       "contenderId": 124,
       "name": "Obsession",
       "cat": "Orig. Screenplay",
       "catSlug": "best-original-screenplay",
+      "chg": -3.5
+    },
+    {
+      "contenderId": 86,
+      "name": "La Bola Negra",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
       "chg": -3.5
     }
   ],
@@ -93,7 +93,7 @@
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
           "pct": 77,
-          "chg": 16.5,
+          "chg": 15.5,
           "kalshi": 77,
           "poly": 77,
           "best": null,
@@ -122,10 +122,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 1.5,
-          "chg": -4.5,
+          "pct": 2,
+          "chg": -3.5,
           "kalshi": 2,
-          "poly": 1,
+          "poly": 2,
           "best": null,
           "second": null,
           "allBooks": []
@@ -250,10 +250,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
-          "pct": 73.5,
-          "chg": -2.5,
+          "pct": 73.25,
+          "chg": -3,
           "kalshi": 75,
-          "poly": 72,
+          "poly": 71.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -310,10 +310,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
-          "pct": 8.75,
-          "chg": 1.6,
+          "pct": 8.6,
+          "chg": 1.3,
           "kalshi": 1.5,
-          "poly": 16,
+          "poly": 15.7,
           "best": null,
           "second": null,
           "allBooks": []
@@ -326,7 +326,7 @@
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
           "pct": 7.03,
-          "chg": -1,
+          "chg": -0.6,
           "kalshi": 3.5,
           "poly": 10.55,
           "best": null,
@@ -590,7 +590,7 @@
           "pic": true,
           "img": "/images/people/john-leguizamo.jpg",
           "pct": 13.5,
-          "chg": 4.4,
+          "chg": 3.9,
           "kalshi": 13,
           "poly": 14,
           "best": null,
@@ -619,10 +619,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/guitarricadelafuente.jpg",
-          "pct": 1.38,
+          "pct": 1.35,
           "chg": -4.4,
           "kalshi": 1.5,
-          "poly": 1.25,
+          "poly": 1.2,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1231,7 +1231,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 63,
-          "chg": 3.5,
+          "chg": 5,
           "kalshi": 63,
           "poly": null,
           "best": null,

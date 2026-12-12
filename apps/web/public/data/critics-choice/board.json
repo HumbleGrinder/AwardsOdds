@@ -4,9 +4,16 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T05:04:02.620Z",
+  "generatedAt": "2026-12-12T05:19:27.857Z",
   "staleAfterHours": 30,
   "movers": [
+    {
+      "contenderId": 92,
+      "name": "You Can See Everything",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": 14
+    },
     {
       "contenderId": 94,
       "name": "Javier Calvo & Javier Ambrossi",
@@ -22,11 +29,11 @@
       "chg": -9
     },
     {
-      "contenderId": 92,
-      "name": "You Can See Everything",
+      "contenderId": 83,
+      "name": "The Odyssey",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 8
+      "chg": -8
     },
     {
       "contenderId": 459,
@@ -64,18 +71,11 @@
       "chg": -4
     },
     {
-      "contenderId": 467,
-      "name": "I Love Boosters",
-      "cat": "Costume Design",
-      "catSlug": "best-costume-design",
-      "chg": 3.5
-    },
-    {
-      "contenderId": 124,
-      "name": "Obsession",
-      "cat": "Orig. Screenplay",
-      "catSlug": "best-original-screenplay",
-      "chg": -3.5
+      "contenderId": 86,
+      "name": "La Bola Negra",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": -3.8
     }
   ],
   "categories": [
@@ -92,10 +92,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
-          "pct": 70.5,
-          "chg": 8,
-          "kalshi": 71.5,
-          "poly": 69.5,
+          "pct": 75.75,
+          "chg": 14,
+          "kalshi": 76,
+          "poly": 75.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -107,10 +107,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 26.25,
-          "chg": -3,
-          "kalshi": 26.5,
-          "poly": 26,
+          "pct": 21.75,
+          "chg": -8,
+          "kalshi": 22.5,
+          "poly": 21,
           "best": null,
           "second": null,
           "allBooks": []
@@ -122,10 +122,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 2.48,
-          "chg": -3,
-          "kalshi": 2.5,
-          "poly": 2.45,
+          "pct": 1.85,
+          "chg": -3.8,
+          "kalshi": 2,
+          "poly": 1.7,
           "best": null,
           "second": null,
           "allBooks": []
@@ -137,25 +137,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/project-hail-mary.jpg",
-          "pct": 1.8,
-          "chg": 0,
-          "kalshi": 2.5,
-          "poly": 1.1,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 85,
-          "slug": "wild-horse-nine",
-          "name": "Wild Horse Nine",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/wild-horse-nine.jpg",
-          "pct": 1.58,
-          "chg": 0,
-          "kalshi": 1.5,
-          "poly": 1.65,
+          "pct": 1.3,
+          "chg": -0.5,
+          "kalshi": 2,
+          "poly": 0.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -171,6 +156,21 @@
           "chg": -1.6,
           "kalshi": 1.5,
           "poly": 0.85,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 85,
+          "slug": "wild-horse-nine",
+          "name": "Wild Horse Nine",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/wild-horse-nine.jpg",
+          "pct": 1.15,
+          "chg": -0.9,
+          "kalshi": 1.5,
+          "poly": 0.8,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.1,
-          "chg": -0.9,
+          "pct": 7.3,
+          "chg": -0.1,
           "kalshi": 3.5,
-          "poly": 10.7,
+          "poly": 11.1,
           "best": null,
           "second": null,
           "allBooks": []
@@ -348,10 +348,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-malkovich.jpg",
-          "pct": 58,
-          "chg": -1.5,
+          "pct": 58.5,
+          "chg": -0.5,
           "kalshi": 56.5,
-          "poly": 59.5,
+          "poly": 60.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -544,10 +544,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/andrew-garfield.jpg",
-          "pct": 37.75,
-          "chg": -1.5,
+          "pct": 38,
+          "chg": -0.5,
           "kalshi": 37.5,
-          "poly": 38,
+          "poly": 38.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -574,10 +574,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
-          "pct": 14.6,
-          "chg": -2.6,
+          "pct": 14.78,
+          "chg": -2.2,
           "kalshi": 16.5,
-          "poly": 12.7,
+          "poly": 13.05,
           "best": null,
           "second": null,
           "allBooks": []
@@ -658,7 +658,7 @@
           "pic": true,
           "img": "/images/people/anne-hathaway.jpg",
           "pct": 22,
-          "chg": 0,
+          "chg": -0.5,
           "kalshi": 22,
           "poly": 22,
           "best": null,

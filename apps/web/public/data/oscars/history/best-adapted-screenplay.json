@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-adapted-screenplay",
-  "generatedAt": "2026-12-12T01:43:40.497Z",
+  "generatedAt": "2026-12-12T01:59:10.937Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1150,6 +1150,10 @@
         [
           "2026-12-12T01:43:05Z",
           35.5
+        ],
+        [
+          "2026-12-12T01:58:36Z",
+          35
         ]
       ]
     },

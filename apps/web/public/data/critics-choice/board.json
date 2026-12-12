@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T11:33:51.937Z",
+  "generatedAt": "2026-12-12T11:49:10.753Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -15,18 +15,18 @@
       "chg": 15
     },
     {
+      "contenderId": 113,
+      "name": "John Leguizamo",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 9.6
+    },
+    {
       "contenderId": 476,
       "name": "Wicker",
       "cat": "Hair & Makeup",
       "catSlug": "best-hair-and-makeup",
       "chg": -9
-    },
-    {
-      "contenderId": 113,
-      "name": "John Leguizamo",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "chg": 8.8
     },
     {
       "contenderId": 83,
@@ -50,6 +50,13 @@
       "chg": 4.5
     },
     {
+      "contenderId": 86,
+      "name": "La Bola Negra",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": -4.3
+    },
+    {
       "contenderId": 116,
       "name": "Guitarricadelafuente",
       "cat": "Best Supp. Actor",
@@ -62,13 +69,6 @@
       "cat": "Best Director",
       "catSlug": "best-director",
       "chg": -4
-    },
-    {
-      "contenderId": 86,
-      "name": "La Bola Negra",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": -3.6
     },
     {
       "contenderId": 496,
@@ -122,10 +122,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 1.95,
-          "chg": -3.6,
+          "pct": 1.58,
+          "chg": -4.3,
           "kalshi": 2,
-          "poly": 1.9,
+          "poly": 1.15,
           "best": null,
           "second": null,
           "allBooks": []
@@ -281,7 +281,7 @@
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
           "pct": 10.95,
-          "chg": -2.2,
+          "chg": 0.9,
           "kalshi": 2,
           "poly": 19.9,
           "best": null,
@@ -296,7 +296,7 @@
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
           "pct": 9.15,
-          "chg": 1.7,
+          "chg": 2.1,
           "kalshi": 4,
           "poly": 14.3,
           "best": null,
@@ -311,7 +311,7 @@
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
           "pct": 8.5,
-          "chg": 2.3,
+          "chg": 1.9,
           "kalshi": 1.5,
           "poly": 15.5,
           "best": null,
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.5,
-          "chg": 0.8,
+          "pct": 7.1,
+          "chg": 0,
           "kalshi": 3.5,
-          "poly": 11.5,
+          "poly": 10.7,
           "best": null,
           "second": null,
           "allBooks": []
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 22,
-          "chg": -2,
+          "chg": 1,
           "kalshi": 25.5,
           "poly": 18.5,
           "best": null,
@@ -379,7 +379,7 @@
           "pic": true,
           "img": "/images/people/anthony-ippolito.jpg",
           "pct": 10.85,
-          "chg": 0.5,
+          "chg": 0.2,
           "kalshi": 8.5,
           "poly": 13.2,
           "best": null,
@@ -446,10 +446,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
-          "pct": 71.75,
-          "chg": -1,
+          "pct": 71.5,
+          "chg": -1.5,
           "kalshi": 72,
-          "poly": 71.5,
+          "poly": 71,
           "best": null,
           "second": null,
           "allBooks": []
@@ -477,7 +477,7 @@
           "pic": true,
           "img": "/images/people/inde-navarrette.jpg",
           "pct": 7.28,
-          "chg": -1.4,
+          "chg": -1.1,
           "kalshi": 6.5,
           "poly": 8.05,
           "best": null,
@@ -568,31 +568,31 @@
           "allBooks": []
         },
         {
-          "id": 112,
-          "slug": "sam-rockwell",
-          "name": "Sam Rockwell",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/sam-rockwell.jpg",
-          "pct": 17.05,
-          "chg": 2.4,
-          "kalshi": 16.5,
-          "poly": 17.6,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 113,
           "slug": "john-leguizamo",
           "name": "John Leguizamo",
           "sub": "",
           "pic": true,
           "img": "/images/people/john-leguizamo.jpg",
-          "pct": 15.6,
-          "chg": 8.8,
+          "pct": 16,
+          "chg": 9.6,
           "kalshi": 13,
-          "poly": 18.2,
+          "poly": 19,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 112,
+          "slug": "sam-rockwell",
+          "name": "Sam Rockwell",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/sam-rockwell.jpg",
+          "pct": 15.65,
+          "chg": -0.4,
+          "kalshi": 16.5,
+          "poly": 14.8,
           "best": null,
           "second": null,
           "allBooks": []
@@ -642,10 +642,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/amanda-seyfried.jpg",
-          "pct": 50.25,
-          "chg": 0,
+          "pct": 51,
+          "chg": 1.5,
           "kalshi": 50.5,
-          "poly": 50,
+          "poly": 51.5,
           "best": null,
           "second": null,
           "allBooks": []

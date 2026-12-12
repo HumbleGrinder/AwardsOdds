@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-actor",
-  "generatedAt": "2026-12-12T04:17:50.656Z",
+  "generatedAt": "2026-12-12T04:33:31.130Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -226,6 +226,10 @@
         [
           "2026-12-12T04:16:52Z",
           56.5
+        ],
+        [
+          "2026-12-12T04:32:32Z",
+          57.5
         ]
       ]
     },

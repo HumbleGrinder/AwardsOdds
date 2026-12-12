@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-makeup-and-hairstyling",
-  "generatedAt": "2026-12-12T04:17:50.656Z",
+  "generatedAt": "2026-12-12T04:33:31.130Z",
   "catalysts": [],
   "series": {
     "werwulf": {
@@ -1567,6 +1567,10 @@
         [
           "2026-12-12T03:15:19Z",
           21.5
+        ],
+        [
+          "2026-12-12T04:33:10Z",
+          22
         ]
       ],
       "kalshi": [

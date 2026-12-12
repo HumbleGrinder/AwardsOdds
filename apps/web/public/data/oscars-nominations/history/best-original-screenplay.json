@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-original-screenplay",
-  "generatedAt": "2026-12-12T04:17:50.656Z",
+  "generatedAt": "2026-12-12T04:33:31.130Z",
   "catalysts": [],
   "series": {
     "wild-horse-nine": {
@@ -1347,6 +1347,10 @@
         [
           "2026-12-12T04:02:00Z",
           73.5
+        ],
+        [
+          "2026-12-12T04:33:10Z",
+          74.5
         ]
       ],
       "kalshi": [
@@ -1903,6 +1907,10 @@
         [
           "2026-12-12T00:42:09Z",
           19.5
+        ],
+        [
+          "2026-12-12T04:33:10Z",
+          19
         ]
       ],
       "kalshi": [

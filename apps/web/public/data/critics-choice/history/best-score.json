@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-score",
-  "generatedAt": "2026-12-12T08:12:20.530Z",
+  "generatedAt": "2026-12-12T08:27:56.960Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -155,6 +155,10 @@
         ],
         [
           "2026-12-12T04:16:52Z",
+          4.5
+        ],
+        [
+          "2026-12-12T08:26:57Z",
           4.5
         ]
       ]

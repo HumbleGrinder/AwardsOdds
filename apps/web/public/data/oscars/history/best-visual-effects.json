@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-visual-effects",
-  "generatedAt": "2026-12-12T08:12:20.530Z",
+  "generatedAt": "2026-12-12T08:27:56.960Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -834,6 +834,10 @@
         [
           "2026-12-12T08:11:36Z",
           3.1
+        ],
+        [
+          "2026-12-12T08:27:12Z",
+          4.55
         ]
       ],
       "kalshi": []

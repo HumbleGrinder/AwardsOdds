@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-adapted-screenplay",
-  "generatedAt": "2026-12-12T09:14:23.198Z",
+  "generatedAt": "2026-12-12T09:30:00.008Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -239,6 +239,10 @@
         [
           "2026-12-12T08:26:57Z",
           30
+        ],
+        [
+          "2026-12-12T09:29:02Z",
+          27
         ]
       ]
     },

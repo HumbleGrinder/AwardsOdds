@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-non-english-film",
-  "generatedAt": "2026-12-12T09:14:23.198Z",
+  "generatedAt": "2026-12-12T09:30:00.008Z",
   "catalysts": [],
   "series": {
     "la-bola-negra": {
@@ -395,6 +395,10 @@
         [
           "2026-12-12T08:41:33Z",
           67.5
+        ],
+        [
+          "2026-12-12T09:28:33Z",
+          68
         ]
       ],
       "kalshi": [
@@ -1383,6 +1387,10 @@
         [
           "2026-12-12T08:10:53Z",
           23.85
+        ],
+        [
+          "2026-12-12T09:28:33Z",
+          23.2
         ]
       ],
       "kalshi": [

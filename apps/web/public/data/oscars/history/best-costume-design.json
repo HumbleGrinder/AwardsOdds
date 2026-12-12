@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-costume-design",
-  "generatedAt": "2026-12-12T10:16:59.703Z",
+  "generatedAt": "2026-12-12T10:32:29.896Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -617,6 +617,10 @@
         [
           "2026-12-12T10:16:15Z",
           4.75
+        ],
+        [
+          "2026-12-12T10:31:45Z",
+          3.85
         ]
       ],
       "kalshi": []

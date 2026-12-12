@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-original-score",
-  "generatedAt": "2026-12-12T01:12:55.967Z",
+  "generatedAt": "2026-12-12T01:28:31.162Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -847,6 +847,10 @@
         [
           "2026-12-12T01:11:29Z",
           23.5
+        ],
+        [
+          "2026-12-12T01:27:03Z",
+          30
         ]
       ],
       "kalshi": [
@@ -1235,6 +1239,10 @@
         [
           "2026-12-12T01:11:29Z",
           23
+        ],
+        [
+          "2026-12-12T01:27:03Z",
+          22.5
         ]
       ],
       "kalshi": [

@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-original-screenplay",
-  "generatedAt": "2026-12-12T02:29:31.320Z",
+  "generatedAt": "2026-12-12T02:44:59.666Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1628,6 +1628,10 @@
         [
           "2026-12-12T02:28:47Z",
           2.7
+        ],
+        [
+          "2026-12-12T02:44:16Z",
+          2
         ]
       ],
       "kalshi": [

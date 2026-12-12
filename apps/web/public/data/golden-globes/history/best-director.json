@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-director",
-  "generatedAt": "2026-12-12T02:29:31.320Z",
+  "generatedAt": "2026-12-12T02:44:59.666Z",
   "catalysts": [],
   "series": {
     "christopher-nolan": {
@@ -799,6 +799,10 @@
         [
           "2026-12-12T02:12:53Z",
           1.2
+        ],
+        [
+          "2026-12-12T02:43:33Z",
+          1.5
         ]
       ],
       "kalshi": [

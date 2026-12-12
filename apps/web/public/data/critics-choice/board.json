@@ -4,15 +4,15 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T04:48:32.832Z",
+  "generatedAt": "2026-12-12T05:04:02.620Z",
   "staleAfterHours": 30,
   "movers": [
     {
-      "contenderId": 92,
-      "name": "You Can See Everything",
-      "cat": "Best Picture",
-      "catSlug": "best-picture",
-      "chg": 9.5
+      "contenderId": 94,
+      "name": "Javier Calvo & Javier Ambrossi",
+      "cat": "Best Director",
+      "catSlug": "best-director",
+      "chg": 9.3
     },
     {
       "contenderId": 476,
@@ -20,6 +20,13 @@
       "cat": "Hair & Makeup",
       "catSlug": "best-hair-and-makeup",
       "chg": -9
+    },
+    {
+      "contenderId": 92,
+      "name": "You Can See Everything",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": 8
     },
     {
       "contenderId": 459,
@@ -36,20 +43,6 @@
       "chg": 5.9
     },
     {
-      "contenderId": 94,
-      "name": "Javier Calvo & Javier Ambrossi",
-      "cat": "Best Director",
-      "catSlug": "best-director",
-      "chg": 5.7
-    },
-    {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": -5
-    },
-    {
       "contenderId": 116,
       "name": "Guitarricadelafuente",
       "cat": "Best Supp. Actor",
@@ -61,6 +54,13 @@
       "name": "Wildwood",
       "cat": "Animated",
       "catSlug": "best-animated-feature",
+      "chg": -4
+    },
+    {
+      "contenderId": 100,
+      "name": "Andrew Scott",
+      "cat": "Best Actor",
+      "catSlug": "best-actor",
       "chg": -4
     },
     {
@@ -93,7 +93,7 @@
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
           "pct": 70.5,
-          "chg": 9.5,
+          "chg": 8,
           "kalshi": 71.5,
           "poly": 69.5,
           "best": null,
@@ -266,7 +266,7 @@
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
           "pct": 13.8,
-          "chg": 5.7,
+          "chg": 9.3,
           "kalshi": 2,
           "poly": 25.6,
           "best": null,
@@ -364,7 +364,7 @@
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
           "pct": 20.5,
-          "chg": -5,
+          "chg": -4,
           "kalshi": 25.5,
           "poly": 15.5,
           "best": null,
@@ -477,7 +477,7 @@
           "pic": true,
           "img": "/images/people/inde-navarrette.jpg",
           "pct": 7.53,
-          "chg": -0.9,
+          "chg": -0.6,
           "kalshi": 6.5,
           "poly": 8.55,
           "best": null,
@@ -981,9 +981,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/club-kid.jpg",
-          "pct": 8,
-          "chg": -1.5,
-          "kalshi": 8,
+          "pct": 7.5,
+          "chg": -2,
+          "kalshi": 7.5,
           "poly": null,
           "best": null,
           "second": null,
@@ -996,9 +996,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-debut.jpg",
-          "pct": 4,
-          "chg": -1,
-          "kalshi": 4,
+          "pct": 3.5,
+          "chg": -1.5,
+          "kalshi": 3.5,
           "poly": null,
           "best": null,
           "second": null,
@@ -1133,7 +1133,7 @@
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
           "pct": 59.5,
-          "chg": -1.5,
+          "chg": 0,
           "kalshi": 59.5,
           "poly": null,
           "best": null,

@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-documentary-feature",
-  "generatedAt": "2026-12-12T04:49:28.940Z",
+  "generatedAt": "2026-12-12T05:04:58.535Z",
   "catalysts": [],
   "series": {
     "you-can-see-everything": {
@@ -955,6 +955,10 @@
         [
           "2026-12-12T03:46:01Z",
           65
+        ],
+        [
+          "2026-12-12T05:04:37Z",
+          65.5
         ]
       ],
       "kalshi": [
@@ -1879,6 +1883,10 @@
         [
           "2026-12-12T03:46:01Z",
           15
+        ],
+        [
+          "2026-12-12T05:04:37Z",
+          14
         ]
       ],
       "kalshi": [

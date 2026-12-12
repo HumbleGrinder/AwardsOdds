@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-film-editing",
-  "generatedAt": "2026-12-12T00:42:29.598Z",
+  "generatedAt": "2026-12-12T00:57:50.453Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -535,6 +535,10 @@
         [
           "2026-12-12T00:11:51Z",
           18.35
+        ],
+        [
+          "2026-12-12T00:57:30Z",
+          19
         ]
       ],
       "kalshi": []
@@ -758,6 +762,10 @@
         [
           "2026-12-12T00:42:09Z",
           54.5
+        ],
+        [
+          "2026-12-12T00:57:30Z",
+          55
         ]
       ],
       "kalshi": []

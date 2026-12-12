@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-visual-effects",
-  "generatedAt": "2026-12-12T00:42:29.598Z",
+  "generatedAt": "2026-12-12T00:57:50.453Z",
   "catalysts": [],
   "series": {
     "dune-part-three": {
@@ -1395,6 +1395,10 @@
         [
           "2026-12-12T00:27:01Z",
           30.5
+        ],
+        [
+          "2026-12-12T00:57:30Z",
+          30
         ]
       ],
       "kalshi": [

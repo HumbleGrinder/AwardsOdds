@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-actress-drama",
-  "generatedAt": "2026-12-12T05:52:10.500Z",
+  "generatedAt": "2026-12-12T06:07:30.779Z",
   "catalysts": [],
   "series": {
     "sandra-huller": {
@@ -311,6 +311,10 @@
         [
           "2026-12-12T05:35:03Z",
           17.5
+        ],
+        [
+          "2026-12-12T06:06:03Z",
+          19
         ]
       ],
       "kalshi": [
@@ -417,6 +421,10 @@
         [
           "2026-12-12T05:03:43Z",
           15
+        ],
+        [
+          "2026-12-12T06:06:12Z",
+          14
         ]
       ]
     },

@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-actor-musical-or-comedy",
-  "generatedAt": "2026-12-12T08:43:00.028Z",
+  "generatedAt": "2026-12-12T08:58:30.598Z",
   "catalysts": [],
   "series": {
     "john-malkovich": {
@@ -508,6 +508,10 @@
         ],
         [
           "2026-12-12T04:48:13Z",
+          2.5
+        ],
+        [
+          "2026-12-12T08:57:13Z",
           2.5
         ]
       ]
@@ -1755,6 +1759,10 @@
         [
           "2026-12-12T07:24:03Z",
           1.5
+        ],
+        [
+          "2026-12-12T08:57:03Z",
+          5.45
         ]
       ],
       "kalshi": [

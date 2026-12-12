@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-animated-feature",
-  "generatedAt": "2026-12-12T08:43:00.028Z",
+  "generatedAt": "2026-12-12T08:58:30.598Z",
   "catalysts": [],
   "series": {
     "wildwood": {
@@ -515,6 +515,10 @@
         [
           "2026-12-12T08:42:39Z",
           11
+        ],
+        [
+          "2026-12-12T08:58:09Z",
+          10.5
         ]
       ],
       "kalshi": [
@@ -661,6 +665,10 @@
         [
           "2026-12-12T08:42:49Z",
           11
+        ],
+        [
+          "2026-12-12T08:58:20Z",
+          10
         ]
       ]
     },

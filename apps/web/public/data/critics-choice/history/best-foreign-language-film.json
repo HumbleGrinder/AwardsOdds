@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-foreign-language-film",
-  "generatedAt": "2026-12-12T08:43:00.028Z",
+  "generatedAt": "2026-12-12T08:58:30.598Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -121,6 +121,10 @@
         [
           "2026-12-12T06:53:31Z",
           29.5
+        ],
+        [
+          "2026-12-12T08:57:32Z",
+          30
         ]
       ]
     },

@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T03:29:52.881Z",
+  "generatedAt": "2026-12-12T03:45:23.722Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -26,14 +26,14 @@
       "name": "Anthony Ippolito",
       "cat": "Best Actor",
       "catSlug": "best-actor",
-      "chg": 8
+      "chg": 8.4
     },
     {
-      "contenderId": 113,
-      "name": "John Leguizamo",
-      "cat": "Best Supp. Actor",
-      "catSlug": "best-supporting-actor",
-      "chg": 7.6
+      "contenderId": 459,
+      "name": "The Odyssey",
+      "cat": "Cinematography",
+      "catSlug": "best-cinematography",
+      "chg": 6
     },
     {
       "contenderId": 100,
@@ -43,6 +43,13 @@
       "chg": -6
     },
     {
+      "contenderId": 113,
+      "name": "John Leguizamo",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": 5.6
+    },
+    {
       "contenderId": 120,
       "name": "Sophie Okonedo",
       "cat": "Best Supp. Actress",
@@ -50,11 +57,11 @@
       "chg": 5.3
     },
     {
-      "contenderId": 459,
-      "name": "The Odyssey",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
-      "chg": 5
+      "contenderId": 116,
+      "name": "Guitarricadelafuente",
+      "cat": "Best Supp. Actor",
+      "catSlug": "best-supporting-actor",
+      "chg": -4.1
     },
     {
       "contenderId": 446,
@@ -69,13 +76,6 @@
       "cat": "Costume Design",
       "catSlug": "best-costume-design",
       "chg": 3.5
-    },
-    {
-      "contenderId": 124,
-      "name": "Obsession",
-      "cat": "Orig. Screenplay",
-      "catSlug": "best-original-screenplay",
-      "chg": -3.5
     }
   ],
   "categories": [
@@ -280,10 +280,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/javier-calvo-javier-ambrossi.jpg",
-          "pct": 9.75,
-          "chg": 0.7,
+          "pct": 9.55,
+          "chg": 0.3,
           "kalshi": 2,
-          "poly": 17.5,
+          "poly": 17.1,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.45,
-          "chg": 0.3,
+          "pct": 7.08,
+          "chg": -0.1,
           "kalshi": 3.5,
-          "poly": 11.4,
+          "poly": 10.65,
           "best": null,
           "second": null,
           "allBooks": []
@@ -348,10 +348,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-malkovich.jpg",
-          "pct": 58.25,
-          "chg": -1,
+          "pct": 58.5,
+          "chg": -0.5,
           "kalshi": 56.5,
-          "poly": 60,
+          "poly": 60.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -379,7 +379,7 @@
           "pic": true,
           "img": "/images/people/anthony-ippolito.jpg",
           "pct": 10.85,
-          "chg": 8,
+          "chg": 8.4,
           "kalshi": 8.5,
           "poly": 13.2,
           "best": null,
@@ -447,7 +447,7 @@
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
           "pct": 72.25,
-          "chg": 0,
+          "chg": -0.5,
           "kalshi": 72,
           "poly": 72.5,
           "best": null,
@@ -589,10 +589,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-leguizamo.jpg",
-          "pct": 13.95,
-          "chg": 7.6,
+          "pct": 13.75,
+          "chg": 5.6,
           "kalshi": 13,
-          "poly": 14.9,
+          "poly": 14.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -619,10 +619,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/guitarricadelafuente.jpg",
-          "pct": 3.58,
-          "chg": 0.3,
+          "pct": 1.38,
+          "chg": -4.1,
           "kalshi": 1.5,
-          "poly": 5.65,
+          "poly": 1.25,
           "best": null,
           "second": null,
           "allBooks": []
@@ -952,7 +952,7 @@
           "pic": false,
           "img": "/images/movies/coyote-vs-acme.jpg",
           "pct": 21,
-          "chg": 0,
+          "chg": 1,
           "kalshi": 21,
           "poly": null,
           "best": null,
@@ -1230,9 +1230,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 60.5,
-          "chg": 5,
-          "kalshi": 60.5,
+          "pct": 61.5,
+          "chg": 6,
+          "kalshi": 61.5,
           "poly": null,
           "best": null,
           "second": null,

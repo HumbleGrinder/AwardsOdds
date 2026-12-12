@@ -4,7 +4,7 @@
   "showName": "99th Oscars",
   "showShortName": "Oscars",
   "ceremonyDate": "2027-03-14",
-  "generatedAt": "2026-12-12T02:44:25.495Z",
+  "generatedAt": "2026-12-12T02:59:56.630Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,14 +12,14 @@
       "name": "You Can See Everything",
       "cat": "Orig. Score",
       "catSlug": "best-original-score",
-      "chg": 14.5
+      "chg": 15
     },
     {
-      "contenderId": 520,
-      "name": "Fatherland",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
-      "chg": -12.1
+      "contenderId": 562,
+      "name": "Godzilla Minus Zero",
+      "cat": "Visual Effects",
+      "catSlug": "best-visual-effects",
+      "chg": 11
     },
     {
       "contenderId": 564,
@@ -36,17 +36,17 @@
       "chg": 5.5
     },
     {
+      "contenderId": 164,
+      "name": "All of a Sudden",
+      "cat": "Adapted Screenplay",
+      "catSlug": "best-adapted-screenplay",
+      "chg": 4.8
+    },
+    {
       "contenderId": 747,
       "name": "Lance Oppenheim & Nathan Fielder",
       "cat": "Best Director",
       "catSlug": "best-director",
-      "chg": 4.5
-    },
-    {
-      "contenderId": 515,
-      "name": "Dune: Part Three",
-      "cat": "Casting",
-      "catSlug": "best-casting",
       "chg": 4.5
     },
     {
@@ -64,18 +64,18 @@
       "chg": -4
     },
     {
-      "contenderId": 164,
-      "name": "All of a Sudden",
-      "cat": "Adapted Screenplay",
-      "catSlug": "best-adapted-screenplay",
-      "chg": 4
-    },
-    {
       "contenderId": 152,
       "name": "Sandra Hüller",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
       "chg": -3.6
+    },
+    {
+      "contenderId": 552,
+      "name": "The Odyssey",
+      "cat": "Sound",
+      "catSlug": "best-sound",
+      "chg": -3.5
     }
   ],
   "categories": [
@@ -235,9 +235,9 @@
           "sub": "The Odyssey",
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
-          "pct": 67.75,
+          "pct": 68,
           "chg": 1.5,
-          "kalshi": 66.5,
+          "kalshi": 67,
           "poly": 69,
           "best": null,
           "second": null,
@@ -663,10 +663,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/guitarricadelafuente.jpg",
-          "pct": 9.18,
-          "chg": 1.1,
+          "pct": 8.73,
+          "chg": -0.2,
           "kalshi": 9.5,
-          "poly": 8.85,
+          "poly": 7.95,
           "best": null,
           "second": null,
           "allBooks": []
@@ -702,21 +702,6 @@
           "allBooks": []
         },
         {
-          "id": 147,
-          "slug": "edward-norton",
-          "name": "Edward Norton",
-          "sub": "",
-          "pic": true,
-          "img": "/images/people/edward-norton.jpg",
-          "pct": 1.4,
-          "chg": -1,
-          "kalshi": 1,
-          "poly": 1.8,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 146,
           "slug": "tom-holland",
           "name": "Tom Holland",
@@ -727,6 +712,21 @@
           "chg": -0.1,
           "kalshi": 1,
           "poly": 1.6,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 147,
+          "slug": "edward-norton",
+          "name": "Edward Norton",
+          "sub": "",
+          "pic": true,
+          "img": "/images/people/edward-norton.jpg",
+          "pct": 1.25,
+          "chg": -1.9,
+          "kalshi": 1,
+          "poly": 1.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -822,7 +822,7 @@
           "pic": true,
           "img": "/images/people/samantha-morton.jpg",
           "pct": 13.8,
-          "chg": -0.7,
+          "chg": -0.3,
           "kalshi": 10.5,
           "poly": 17.1,
           "best": null,
@@ -1018,6 +1018,21 @@
           "allBooks": []
         },
         {
+          "id": 161,
+          "slug": "elsinore",
+          "name": "Elsinore",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/elsinore.jpg",
+          "pct": 2.1,
+          "chg": 1.3,
+          "kalshi": 1.5,
+          "poly": 2.7,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
           "id": 77,
           "slug": "digger",
           "name": "Digger",
@@ -1043,21 +1058,6 @@
           "chg": 0.7,
           "kalshi": 1,
           "poly": 2.5,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 161,
-          "slug": "elsinore",
-          "name": "Elsinore",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/elsinore.jpg",
-          "pct": 1.75,
-          "chg": 0.6,
-          "kalshi": 1.5,
-          "poly": 2,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1146,6 +1146,21 @@
           "allBooks": []
         },
         {
+          "id": 164,
+          "slug": "all-of-a-sudden",
+          "name": "All of a Sudden",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/all-of-a-sudden.jpg",
+          "pct": 6.6,
+          "chg": 4.8,
+          "kalshi": 3.5,
+          "poly": 9.7,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
           "id": 78,
           "slug": "the-odyssey",
           "name": "The Odyssey",
@@ -1156,21 +1171,6 @@
           "chg": 0,
           "kalshi": 5.5,
           "poly": 7.5,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 164,
-          "slug": "all-of-a-sudden",
-          "name": "All of a Sudden",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/all-of-a-sudden.jpg",
-          "pct": 6.2,
-          "chg": 4,
-          "kalshi": 3.5,
-          "poly": 8.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1289,21 +1289,6 @@
           "allBooks": []
         },
         {
-          "id": 736,
-          "slug": "ray-gunn",
-          "name": "Ray Gunn",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/ray-gunn.jpg",
-          "pct": 1.8,
-          "chg": 0.2,
-          "kalshi": 1.5,
-          "poly": 2.1,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 501,
           "slug": "tangles",
           "name": "Tangles",
@@ -1314,6 +1299,21 @@
           "chg": 0,
           "kalshi": 1,
           "poly": 2.2,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 736,
+          "slug": "ray-gunn",
+          "name": "Ray Gunn",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/ray-gunn.jpg",
+          "pct": 1.55,
+          "chg": 0.1,
+          "kalshi": 1.5,
+          "poly": 1.6,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1408,10 +1408,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/minotaur.jpg",
-          "pct": 2.1,
-          "chg": 1.3,
+          "pct": 2.75,
+          "chg": 2.6,
           "kalshi": 1,
-          "poly": 3.2,
+          "poly": 4.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1529,10 +1529,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 49.5,
-          "chg": 0.5,
+          "pct": 50,
+          "chg": 1,
           "kalshi": null,
-          "poly": 49.5,
+          "poly": 50,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1553,21 +1553,6 @@
           "allBooks": []
         },
         {
-          "id": 515,
-          "slug": "dune-part-three",
-          "name": "Dune: Part Three",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/dune-part-three.jpg",
-          "pct": 6.15,
-          "chg": 4.5,
-          "kalshi": null,
-          "poly": 6.15,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
           "id": 514,
           "slug": "wild-horse-nine",
           "name": "Wild Horse Nine",
@@ -1578,6 +1563,21 @@
           "chg": 1.6,
           "kalshi": null,
           "poly": 4.8,
+          "best": null,
+          "second": null,
+          "allBooks": []
+        },
+        {
+          "id": 515,
+          "slug": "dune-part-three",
+          "name": "Dune: Part Three",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/dune-part-three.jpg",
+          "pct": 1.55,
+          "chg": -1.7,
+          "kalshi": null,
+          "poly": 1.55,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1673,7 +1673,7 @@
           "pic": false,
           "img": "/images/movies/fatherland.jpg",
           "pct": 0.78,
-          "chg": -12.1,
+          "chg": 0,
           "kalshi": 1,
           "poly": 0.55,
           "best": null,
@@ -1740,10 +1740,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/i-love-boosters.jpg",
-          "pct": 6.7,
-          "chg": -2.3,
+          "pct": 7.3,
+          "chg": -1.7,
           "kalshi": null,
-          "poly": 6.7,
+          "poly": 7.3,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1759,21 +1759,6 @@
           "chg": 1.1,
           "kalshi": null,
           "poly": 6,
-          "best": null,
-          "second": null,
-          "allBooks": []
-        },
-        {
-          "id": 526,
-          "slug": "sense-and-sensibility",
-          "name": "Sense and Sensibility",
-          "sub": "",
-          "pic": false,
-          "img": "/images/movies/sense-and-sensibility.jpg",
-          "pct": 4.55,
-          "chg": 3.4,
-          "kalshi": null,
-          "poly": 4.55,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1822,6 +1807,21 @@
           "best": null,
           "second": null,
           "allBooks": []
+        },
+        {
+          "id": 526,
+          "slug": "sense-and-sensibility",
+          "name": "Sense and Sensibility",
+          "sub": "",
+          "pic": false,
+          "img": "/images/movies/sense-and-sensibility.jpg",
+          "pct": 1.15,
+          "chg": -2.4,
+          "kalshi": null,
+          "poly": 1.15,
+          "best": null,
+          "second": null,
+          "allBooks": []
         }
       ]
     },
@@ -1838,10 +1838,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
-          "pct": 55.05,
-          "chg": 0.9,
+          "pct": 55.4,
+          "chg": 1.3,
           "kalshi": null,
-          "poly": 55.05,
+          "poly": 55.4,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1853,10 +1853,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 30,
-          "chg": -1,
+          "pct": 31,
+          "chg": 0,
           "kalshi": null,
-          "poly": 30,
+          "poly": 31,
           "best": null,
           "second": null,
           "allBooks": []
@@ -1868,10 +1868,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/la-bola-negra.jpg",
-          "pct": 14,
-          "chg": 0,
+          "pct": 14.5,
+          "chg": 0.5,
           "kalshi": null,
-          "poly": 14,
+          "poly": 14.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -2011,10 +2011,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/clayface.jpg",
-          "pct": 2.25,
-          "chg": 0.4,
+          "pct": 2.1,
+          "chg": 0.1,
           "kalshi": 3.5,
-          "poly": 1,
+          "poly": 0.7,
           "best": null,
           "second": null,
           "allBooks": []
@@ -2042,7 +2042,7 @@
           "pic": false,
           "img": "/images/movies/madden.jpg",
           "pct": 0.98,
-          "chg": -1.5,
+          "chg": -0.6,
           "kalshi": 1,
           "poly": 0.95,
           "best": null,
@@ -2080,7 +2080,7 @@
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
           "pct": 18,
-          "chg": 14.5,
+          "chg": 15,
           "kalshi": 18,
           "poly": null,
           "best": null,
@@ -2192,7 +2192,7 @@
           "sub": "",
           "pic": false,
           "pct": 66.5,
-          "chg": -0.5,
+          "chg": 0.5,
           "kalshi": null,
           "poly": 66.5,
           "best": null,
@@ -2340,10 +2340,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/dune-part-three.jpg",
-          "pct": 43,
-          "chg": 0.5,
+          "pct": 44,
+          "chg": 1.5,
           "kalshi": null,
-          "poly": 43,
+          "poly": 44,
           "best": null,
           "second": null,
           "allBooks": []
@@ -2483,10 +2483,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/project-hail-mary.jpg",
-          "pct": 30,
-          "chg": 0,
+          "pct": 31,
+          "chg": 1.5,
           "kalshi": null,
-          "poly": 30,
+          "poly": 31,
           "best": null,
           "second": null,
           "allBooks": []
@@ -2498,10 +2498,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/godzilla-minus-zero.jpg",
-          "pct": 5.45,
-          "chg": 0.7,
+          "pct": 13.45,
+          "chg": 11,
           "kalshi": null,
-          "poly": 5.45,
+          "poly": 13.45,
           "best": null,
           "second": null,
           "allBooks": []
@@ -2513,10 +2513,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
-          "pct": 3.5,
-          "chg": 0.3,
+          "pct": 3.1,
+          "chg": -0.8,
           "kalshi": null,
-          "poly": 3.5,
+          "poly": 3.1,
           "best": null,
           "second": null,
           "allBooks": []

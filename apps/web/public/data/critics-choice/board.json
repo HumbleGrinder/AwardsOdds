@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T02:44:02.312Z",
+  "generatedAt": "2026-12-12T02:59:33.254Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,14 +12,14 @@
       "name": "You Can See Everything",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 8.5
+      "chg": 9
     },
     {
       "contenderId": 476,
       "name": "Wicker",
       "cat": "Hair & Makeup",
       "catSlug": "best-hair-and-makeup",
-      "chg": -8.5
+      "chg": -9
     },
     {
       "contenderId": 104,
@@ -40,7 +40,7 @@
       "name": "Sophie Okonedo",
       "cat": "Best Supp. Actress",
       "catSlug": "best-supporting-actress",
-      "chg": 5.8
+      "chg": 5.4
     },
     {
       "contenderId": 459,
@@ -48,20 +48,6 @@
       "cat": "Cinematography",
       "catSlug": "best-cinematography",
       "chg": 5
-    },
-    {
-      "contenderId": 472,
-      "name": "The Odyssey",
-      "cat": "Editing",
-      "catSlug": "best-editing",
-      "chg": 5
-    },
-    {
-      "contenderId": 100,
-      "name": "Andrew Scott",
-      "cat": "Best Actor",
-      "catSlug": "best-actor",
-      "chg": -4.5
     },
     {
       "contenderId": 446,
@@ -76,6 +62,20 @@
       "cat": "Costume Design",
       "catSlug": "best-costume-design",
       "chg": 3.5
+    },
+    {
+      "contenderId": 124,
+      "name": "Obsession",
+      "cat": "Orig. Screenplay",
+      "catSlug": "best-original-screenplay",
+      "chg": -3.5
+    },
+    {
+      "contenderId": 83,
+      "name": "The Odyssey",
+      "cat": "Best Picture",
+      "catSlug": "best-picture",
+      "chg": -3
     }
   ],
   "categories": [
@@ -93,7 +93,7 @@
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
           "pct": 70.75,
-          "chg": 8.5,
+          "chg": 9,
           "kalshi": 71.5,
           "poly": 70,
           "best": null,
@@ -250,10 +250,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/christopher-nolan.jpg",
-          "pct": 74.25,
-          "chg": -0.5,
+          "pct": 74.75,
+          "chg": 0.5,
           "kalshi": 74.5,
-          "poly": 74,
+          "poly": 75,
           "best": null,
           "second": null,
           "allBooks": []
@@ -325,10 +325,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/martin-mcdonagh.jpg",
-          "pct": 7.38,
-          "chg": 0.1,
+          "pct": 7.08,
+          "chg": -0.5,
           "kalshi": 3.5,
-          "poly": 11.25,
+          "poly": 10.65,
           "best": null,
           "second": null,
           "allBooks": []
@@ -363,10 +363,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/andrew-scott.jpg",
-          "pct": 20.5,
-          "chg": -4.5,
+          "pct": 21.25,
+          "chg": -3,
           "kalshi": 25.5,
-          "poly": 15.5,
+          "poly": 17,
           "best": null,
           "second": null,
           "allBooks": []
@@ -491,10 +491,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sandra-huller.jpg",
-          "pct": 3.88,
-          "chg": -0.1,
+          "pct": 3.7,
+          "chg": -0.4,
           "kalshi": 2.5,
-          "poly": 5.25,
+          "poly": 4.9,
           "best": null,
           "second": null,
           "allBooks": []
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 16.45,
-          "chg": 1.7,
+          "chg": 1.4,
           "kalshi": 16.5,
           "poly": 16.4,
           "best": null,
@@ -604,10 +604,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/robert-pattinson.jpg",
-          "pct": 8.55,
-          "chg": -1.8,
+          "pct": 8.75,
+          "chg": -1.4,
           "kalshi": 5.5,
-          "poly": 11.6,
+          "poly": 12,
           "best": null,
           "second": null,
           "allBooks": []
@@ -643,7 +643,7 @@
           "pic": true,
           "img": "/images/people/amanda-seyfried.jpg",
           "pct": 51,
-          "chg": -0.5,
+          "chg": 0,
           "kalshi": 50,
           "poly": 52,
           "best": null,
@@ -672,10 +672,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/sophie-okonedo.jpg",
-          "pct": 15.33,
-          "chg": 5.8,
+          "pct": 15.13,
+          "chg": 5.4,
           "kalshi": 14.5,
-          "poly": 16.15,
+          "poly": 15.75,
           "best": null,
           "second": null,
           "allBooks": []
@@ -839,7 +839,7 @@
           "pic": false,
           "img": "/images/movies/the-invite.jpg",
           "pct": 54,
-          "chg": 0.5,
+          "chg": 0,
           "kalshi": 54,
           "poly": null,
           "best": null,
@@ -936,9 +936,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/the-invite.jpg",
-          "pct": 47,
-          "chg": 2,
-          "kalshi": 47,
+          "pct": 46,
+          "chg": 0.5,
+          "kalshi": 46,
           "poly": null,
           "best": null,
           "second": null,
@@ -1442,7 +1442,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 29,
-          "chg": 5,
+          "chg": 0,
           "kalshi": 29,
           "poly": null,
           "best": null,
@@ -1554,9 +1554,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/wicker.jpg",
-          "pct": 10,
-          "chg": -8.5,
-          "kalshi": 10,
+          "pct": 9.5,
+          "chg": -9,
+          "kalshi": 9.5,
           "poly": null,
           "best": null,
           "second": null,
@@ -1750,9 +1750,9 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/project-hail-mary.jpg",
-          "pct": 9.5,
-          "chg": 0.5,
-          "kalshi": 9.5,
+          "pct": 9,
+          "chg": 0,
+          "kalshi": 9,
           "poly": null,
           "best": null,
           "second": null,

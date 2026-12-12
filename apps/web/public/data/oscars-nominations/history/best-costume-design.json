@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-costume-design",
-  "generatedAt": "2026-12-12T10:01:33.753Z",
+  "generatedAt": "2026-12-12T10:16:59.703Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -1063,6 +1063,10 @@
         [
           "2026-12-12T09:45:11Z",
           17
+        ],
+        [
+          "2026-12-12T10:16:39Z",
+          16.5
         ]
       ],
       "kalshi": []

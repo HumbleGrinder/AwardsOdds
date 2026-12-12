@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-international-feature",
-  "generatedAt": "2026-12-12T11:19:19.694Z",
+  "generatedAt": "2026-12-12T11:34:48.922Z",
   "catalysts": [],
   "series": {
     "la-bola-negra": {
@@ -681,6 +681,10 @@
         [
           "2026-12-12T11:04:00Z",
           76.5
+        ],
+        [
+          "2026-12-12T11:34:37Z",
+          76
         ]
       ]
     },

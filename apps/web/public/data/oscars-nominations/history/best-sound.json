@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-sound",
-  "generatedAt": "2026-12-12T11:19:19.694Z",
+  "generatedAt": "2026-12-12T11:34:48.922Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -115,6 +115,10 @@
         [
           "2026-12-12T10:48:09Z",
           88.5
+        ],
+        [
+          "2026-12-12T11:34:27Z",
+          89
         ]
       ],
       "kalshi": []

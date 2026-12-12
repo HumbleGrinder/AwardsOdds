@@ -1,7 +1,7 @@
 {
   "showSlug": "golden-globes",
   "categorySlug": "best-animated-feature",
-  "generatedAt": "2026-12-12T07:09:54.686Z",
+  "generatedAt": "2026-12-12T07:25:31.819Z",
   "catalysts": [],
   "series": {
     "wildwood": {
@@ -700,6 +700,10 @@
         ],
         [
           "2026-12-12T03:14:23Z",
+          3
+        ],
+        [
+          "2026-12-12T07:24:12Z",
           3
         ]
       ]

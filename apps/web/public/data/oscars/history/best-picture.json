@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-picture",
-  "generatedAt": "2026-12-12T07:09:54.686Z",
+  "generatedAt": "2026-12-12T07:25:31.819Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -201,6 +201,10 @@
         ],
         [
           "2026-12-12T03:15:05Z",
+          40.5
+        ],
+        [
+          "2026-12-12T07:24:56Z",
           40.5
         ]
       ]

@@ -4,7 +4,7 @@
   "showName": "32nd Critics Choice Awards",
   "showShortName": "Critics Choice",
   "ceremonyDate": "2027-01-10",
-  "generatedAt": "2026-12-12T05:35:32.731Z",
+  "generatedAt": "2026-12-12T05:51:12.236Z",
   "staleAfterHours": 30,
   "movers": [
     {
@@ -12,7 +12,7 @@
       "name": "You Can See Everything",
       "cat": "Best Picture",
       "catSlug": "best-picture",
-      "chg": 15
+      "chg": 13.5
     },
     {
       "contenderId": 476,
@@ -29,18 +29,11 @@
       "chg": -7.5
     },
     {
-      "contenderId": 459,
-      "name": "The Odyssey",
-      "cat": "Cinematography",
-      "catSlug": "best-cinematography",
-      "chg": 6
-    },
-    {
       "contenderId": 113,
       "name": "John Leguizamo",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
-      "chg": 5.9
+      "chg": 5.5
     },
     {
       "contenderId": 100,
@@ -54,7 +47,7 @@
       "name": "Guitarricadelafuente",
       "cat": "Best Supp. Actor",
       "catSlug": "best-supporting-actor",
-      "chg": -4.1
+      "chg": -4.4
     },
     {
       "contenderId": 446,
@@ -76,6 +69,13 @@
       "cat": "Best Picture",
       "catSlug": "best-picture",
       "chg": -3.8
+    },
+    {
+      "contenderId": 94,
+      "name": "Javier Calvo & Javier Ambrossi",
+      "cat": "Best Director",
+      "catSlug": "best-director",
+      "chg": 3.6
     }
   ],
   "categories": [
@@ -92,10 +92,10 @@
           "sub": "",
           "pic": false,
           "img": "/images/movies/you-can-see-everything.jpg",
-          "pct": 76.75,
-          "chg": 15,
-          "kalshi": 77,
-          "poly": 76.5,
+          "pct": 74.75,
+          "chg": 13.5,
+          "kalshi": 75.5,
+          "poly": 74,
           "best": null,
           "second": null,
           "allBooks": []
@@ -295,10 +295,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/denis-villeneuve.jpg",
-          "pct": 9.25,
-          "chg": 2.7,
+          "pct": 9.07,
+          "chg": 2.3,
           "kalshi": 1.5,
-          "poly": 17,
+          "poly": 16.65,
           "best": null,
           "second": null,
           "allBooks": []
@@ -311,7 +311,7 @@
           "pic": true,
           "img": "/images/people/olivia-wilde.jpg",
           "pct": 8.3,
-          "chg": -0.7,
+          "chg": -0.2,
           "kalshi": 4,
           "poly": 12.6,
           "best": null,
@@ -446,9 +446,9 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/julianne-moore.jpg",
-          "pct": 72,
+          "pct": 72.25,
           "chg": -0.5,
-          "kalshi": 71.5,
+          "kalshi": 72,
           "poly": 72.5,
           "best": null,
           "second": null,
@@ -559,10 +559,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/paul-giamatti.jpg",
-          "pct": 27.5,
-          "chg": 1,
+          "pct": 26.75,
+          "chg": -0.5,
           "kalshi": 27,
-          "poly": 28,
+          "poly": 26.5,
           "best": null,
           "second": null,
           "allBooks": []
@@ -575,7 +575,7 @@
           "pic": true,
           "img": "/images/people/sam-rockwell.jpg",
           "pct": 14.78,
-          "chg": -2.2,
+          "chg": -1.4,
           "kalshi": 16.5,
           "poly": 13.05,
           "best": null,
@@ -589,10 +589,10 @@
           "sub": "",
           "pic": true,
           "img": "/images/people/john-leguizamo.jpg",
-          "pct": 13.9,
-          "chg": 5.9,
+          "pct": 13.73,
+          "chg": 5.5,
           "kalshi": 13,
-          "poly": 14.8,
+          "poly": 14.45,
           "best": null,
           "second": null,
           "allBooks": []
@@ -620,7 +620,7 @@
           "pic": true,
           "img": "/images/people/guitarricadelafuente.jpg",
           "pct": 1.38,
-          "chg": -4.1,
+          "chg": -4.4,
           "kalshi": 1.5,
           "poly": 1.25,
           "best": null,
@@ -1231,7 +1231,7 @@
           "pic": false,
           "img": "/images/movies/the-odyssey.jpg",
           "pct": 61.5,
-          "chg": 6,
+          "chg": 2,
           "kalshi": 61.5,
           "poly": null,
           "best": null,
@@ -1834,7 +1834,7 @@
           "pic": false,
           "img": "/images/movies/project-hail-mary.jpg",
           "pct": 21,
-          "chg": 1,
+          "chg": -0.5,
           "kalshi": 21,
           "poly": null,
           "best": null,
@@ -1864,7 +1864,7 @@
           "pic": false,
           "img": "/images/movies/coyote-vs-acme.jpg",
           "pct": 4,
-          "chg": 0.5,
+          "chg": 0,
           "kalshi": 4,
           "poly": null,
           "best": null,
@@ -1879,7 +1879,7 @@
           "pic": false,
           "img": "/images/movies/wildwood.jpg",
           "pct": 4,
-          "chg": 0.5,
+          "chg": 0,
           "kalshi": 4,
           "poly": null,
           "best": null,

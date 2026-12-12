@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-supporting-actor",
-  "generatedAt": "2026-12-12T05:36:31.135Z",
+  "generatedAt": "2026-12-12T05:52:10.500Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1828,6 +1828,10 @@
         [
           "2026-12-12T05:35:46Z",
           8.55
+        ],
+        [
+          "2026-12-12T05:51:26Z",
+          7.5
         ]
       ],
       "kalshi": [

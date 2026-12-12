@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-animated-feature",
-  "generatedAt": "2026-12-12T06:22:40.709Z",
+  "generatedAt": "2026-12-12T06:38:11.175Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -105,6 +105,10 @@
         [
           "2026-12-12T04:16:52Z",
           11
+        ],
+        [
+          "2026-12-12T06:37:12Z",
+          10.5
         ]
       ]
     },

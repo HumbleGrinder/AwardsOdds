@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-picture",
-  "generatedAt": "2026-12-12T06:22:40.709Z",
+  "generatedAt": "2026-12-12T06:38:11.175Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -688,6 +688,10 @@
         [
           "2026-12-12T05:19:16Z",
           1.7
+        ],
+        [
+          "2026-12-12T06:37:01Z",
+          1
         ]
       ],
       "kalshi": [

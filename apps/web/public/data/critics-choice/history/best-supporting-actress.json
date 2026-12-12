@@ -1,7 +1,7 @@
 {
   "showSlug": "critics-choice",
   "categorySlug": "best-supporting-actress",
-  "generatedAt": "2026-12-12T06:22:40.709Z",
+  "generatedAt": "2026-12-12T06:38:11.175Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -1134,6 +1134,10 @@
         [
           "2026-12-12T04:48:32Z",
           50.5
+        ],
+        [
+          "2026-12-12T06:37:12Z",
+          50
         ]
       ]
     },

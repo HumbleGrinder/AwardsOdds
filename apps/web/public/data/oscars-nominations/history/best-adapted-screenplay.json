@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-adapted-screenplay",
-  "generatedAt": "2026-12-12T03:46:21.463Z",
+  "generatedAt": "2026-12-12T04:02:21.417Z",
   "catalysts": [],
   "series": {
     "the-odyssey": {
@@ -941,6 +941,10 @@
         [
           "2026-12-12T03:15:30Z",
           92
+        ],
+        [
+          "2026-12-12T04:02:11Z",
+          92.5
         ]
       ]
     },
@@ -3679,6 +3683,10 @@
         [
           "2026-12-12T03:46:01Z",
           5.8
+        ],
+        [
+          "2026-12-12T04:02:00Z",
+          5.5
         ]
       ],
       "kalshi": [

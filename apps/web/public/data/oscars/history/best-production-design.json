@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars",
   "categorySlug": "best-production-design",
-  "generatedAt": "2026-12-12T12:06:19.987Z",
+  "generatedAt": "2026-12-12T12:22:08.796Z",
   "catalysts": [
     {
       "date": "2026-10-18",
@@ -107,6 +107,10 @@
         ],
         [
           "2026-12-12T08:11:36Z",
+          71
+        ],
+        [
+          "2026-12-12T12:21:25Z",
           71
         ]
       ],

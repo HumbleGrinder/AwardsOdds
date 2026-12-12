@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-original-song",
-  "generatedAt": "2026-12-12T11:50:20.187Z",
+  "generatedAt": "2026-12-12T12:06:19.987Z",
   "catalysts": [],
   "series": {
     "la-nieve-la-bola-negra": {
@@ -883,6 +883,10 @@
         [
           "2026-12-12T11:49:59Z",
           66
+        ],
+        [
+          "2026-12-12T12:05:59Z",
+          67.5
         ]
       ],
       "kalshi": []
@@ -1953,6 +1957,10 @@
         [
           "2026-12-12T11:49:59Z",
           28.05
+        ],
+        [
+          "2026-12-12T12:05:59Z",
+          27.15
         ]
       ],
       "kalshi": []

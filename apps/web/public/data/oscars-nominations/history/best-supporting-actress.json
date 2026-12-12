@@ -1,7 +1,7 @@
 {
   "showSlug": "oscars-nominations",
   "categorySlug": "best-supporting-actress",
-  "generatedAt": "2026-12-12T11:50:20.187Z",
+  "generatedAt": "2026-12-12T12:06:19.987Z",
   "catalysts": [],
   "series": {
     "anne-hathaway": {
@@ -2015,6 +2015,10 @@
         [
           "2026-12-12T11:49:59Z",
           15.5
+        ],
+        [
+          "2026-12-12T12:05:59Z",
+          16
         ]
       ],
       "kalshi": [
@@ -2831,6 +2835,10 @@
         [
           "2026-12-12T11:49:59Z",
           3.2
+        ],
+        [
+          "2026-12-12T12:05:59Z",
+          2.75
         ]
       ],
       "kalshi": [
